@@ -6,11 +6,12 @@ import ImageLightbox from '../components/ImageLightbox.astro';
 import SiteNav from '../components/SiteNav.astro';
 import ArticleHero from '../components/ArticleHero.astro';
 import PostCard from '../components/PostCard.astro';
+import ScoreCaseFile from '../components/ScoreCaseFile.astro';
 import { SITE_CONFIG } from '../config';
 
 interface Props { post: CollectionEntry<'posts'>; }
 const { post } = Astro.props;
-const { title, cover, tags = [], author, date, description, subclass, disqus } = post.data;
+const { title, cover, tags = [], author, date, description, subclass, disqus, score } = post.data;
 const authorEntry = await getEntry(author);
 const recentPosts = (await getCollection('posts'))
     .filter(p => p.id !== post.id)
@@ -26,7 +27,7 @@ const isDisqusEnabled = disqus !== false && SITE_CONFIG.disqus;
         <article class={`leota-article ${subclass || ''}`}>
             <ArticleHero title={title} cover={cover} description={description} primaryTag={tags[0]} />
             <!-- The publication hid its byline. Author/date remain in document metadata. -->
-            <section class="leota-content leota-canvas"><slot /></section>
+            <section class="leota-content leota-canvas">{score && <ScoreCaseFile score={score} tags={tags} />}<slot /></section>
                 {isDisqusEnabled && (
                     <section class="post-full-comments">
                         <div id="disqus_thread"></div>

@@ -203,6 +203,42 @@ Markdown headings get IDs automatically, used for links like `/dm-resources/#map
 <h2 id="magic-items-monsters">Magic Items &amp; Monsters</h2>
 ```
 
+## Score debriefs (Blades in the Dark)
+
+A Blades post can open with a **Case File**: the score's facts in a fixed order (the job, the approach, payoff and fallout), drawn above the prose by `src/components/ScoreCaseFile.astro`. Add a `score` block to the frontmatter; nothing goes in the body, and plain `.md` works. The post must be tagged for a Blades campaign (`Blades in the Dark` or `Rite and Riot`) to get the skin the Case File is styled for.
+
+```yaml
+score:
+  number: 3                    # optional; "Score № 3" in the title bar
+  outcome: messy               # clean | messy | botched | abandoned
+  target: "The Gilded Lantern"
+  faction: "The Hive"          # optional; links to its Scoundrels dossier if it has one
+  tier: 2                      # optional; shown as Tier II
+  where: "Silkshore · Lady Ashby's gallery"
+  client: "Adelaide Phroaig"
+  situation: "What the crew knew going in. Player knowledge only: the repo is public."
+  crew: [Hop-To, Luna]         # the name on their Crew card (alias, else name); each links to its Crew card if it has one
+  plan: Deception
+  detail: "Posing as caterers"
+  engagement: risky            # desperate | risky | controlled | critical
+  payoff:
+    coin: 6
+    tithe: 1
+    rep: 2
+    heat: 3                    # marked on the crew sheet, after reduction
+    heatReduced: 1
+    heatReducedBy: "the Gondoliers"
+    wanted: 0                  # optional; leave out to hide the cell
+  factions:
+    - faction: "The Hive"
+      change: -1
+      now: -2                  # optional; status after the change
+      why: "We walked off with their lantern."
+  entanglement: "Rivals: the Lampblacks want a cut"   # optional; "None called" when left out
+```
+
+Every field except `outcome`, `target` and `plan` is optional. Payoff follows Deep Cuts' crew phase (Rep from base, Tier and infamy; Heat after reduction; an entanglement only at Heat 6+ or when the fiction calls for one). Development and Hold are standing crew state, not one score's result, so they belong on the Crew page instead.
+
 ## Typography and syntax notes
 
 - Text inside components gets the same smart punctuation as the rest of the post: straight quotes become curly, `...` becomes `…`, and `--` becomes `–`. Raw HTML blocks skip this, which is why converted posts may show curlier punctuation than before.

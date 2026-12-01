@@ -1,0 +1,127 @@
+---
+// Blades in the Dark score debrief: the Case File drawn above a post's prose when the
+// post has `score` frontmatter (schema in src/content.config.ts, how-to in
+// docs/post-authoring.md). Three parts in the order the game plays them: the job, the
+// approach, then payoff and fallout. Factions link to their dossier on the campaign's
+// Scoundrels page and crew to their card on its Crew page, when one exists and isn't hidden.
+// Styles live in src/styles/skins/blades.css (.case-file).
+import type { CollectionEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
+import { campaignForPost, getAssetUrl } from '../config';
+
+type Score = NonNullable<CollectionEntry<'posts'>['data']['score']>;
+interface Props { score: Score; tags: string[]; }
+const { score, tags } = Astro.props;
+
+const slug = (text: string) => text.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const signed = (n: number) => (n > 0 ? `+${n}` : n < 0 ? `−${Math.abs(n)}` : '±0');
+const ROMAN = ['0', 'I', 'II', 'III', 'IV', 'V', 'VI'];
+const OUTCOME = { clean: 'Clean', messy: 'Messy', botched: 'Botched', abandoned: 'Abandoned' } as const;
+const ENGAGEMENT = { desperate: 'Desperate', risky: 'Risky', controlled: 'Controlled', critical: 'Critical' } as const;
+
+// Where faction and crew links point: this campaign's Scoundrels and Crew pages.
+const campaign = campaignForPost(tags);
+const pages = campaign ? await getCollection('pages', ({ data }) => data.campaign === campaign && (data.template === 'scoundrels' || data.template === 'crew')) : [];
+const scoundrelsPage = pages.find(p => p.data.template === 'scoundrels');
+const crewPage = pages.find(p => p.data.template === 'crew');
+
+// A faction's dossier is filed under the person who represents it.
+const factionRep = new Map((scoundrelsPage?.data.scoundrels ?? []).flatMap(e => (e.kind === 'faction' && !e.hidden ? [[e.faction, e.name] as const] : [])));
+const factionHref = (faction?: string) => {
+    const rep = faction && factionRep.get(faction);
+    return rep && scoundrelsPage ? `${getAssetUrl(`/${scoundrelsPage.id}/`)}#scoundrel-${slug(rep)}` : null;
+};
+const crewNames = new Set(campaign && crewPage
+    ? (await getCollection('characters', ({ data }) => !data.hidden && data.campaigns.includes(campaign))).map(c => c.data.alias ?? c.data.name)
+    : []);
+const crewHref = (name: string) => (crewPage && crewNames.has(name) ? `${getAssetUrl(`/${crewPage.id}/`)}#crew-${slug(name)}` : null);
+
+const title = score.number ? `Case File · Score № ${score.number}` : 'Case File';
+const targetFactionHref = factionHref(score.faction);
+const p = score.payoff;
+const ledger = p ? [
+    { label: 'Coin', value: signed(p.coin), note: p.tithe ? `tithe −${p.tithe}` : null },
+    { label: 'Rep', value: signed(p.rep), note: null },
+    { label: 'Heat', value: signed(p.heat), note: p.heatReduced ? `reduced −${p.heatReduced}${p.heatReducedBy ? ` by ${p.heatReducedBy}` : ''}` : null },
+    ...(p.wanted !== undefined ? [{ label: 'Wanted', value: String(p.wanted), note: null }] : []),
+] : [];
+const factions = score.factions.map(f => ({
+    ...f,
+    href: factionHref(f.faction),
+    delta: signed(f.change),
+    tone: f.change > 0 ? 'up' : f.change < 0 ? 'down' : 'flat',
+}));
+---
+<section class="case-file" aria-labelledby="case-file-title">
+    <header class="case-file-head">
+        <h2 class="case-file-title" id="case-file-title">{title}</h2>
+        <span class:list={['case-file-stamp', `is-${score.outcome}`]}>{OUTCOME[score.outcome]}</span>
+    </header>
+
+    <div class="case-file-part">
+        <p class="case-file-kicker">I · The Job</p>
+        <dl class="case-file-facts">
+            <dt>Target</dt>
+            <dd>
+                <strong>{score.target}</strong>
+                {score.faction && <> · {targetFactionHref ? <a href={targetFactionHref}>{score.faction}</a> : score.faction}</>}
+                {score.tier !== undefined && <> · Tier {ROMAN[score.tier]}</>}
+            </dd>
+            {score.where && <><dt>Where</dt><dd>{score.where}</dd></>}
+            {score.client && <><dt>Client</dt><dd>{score.client}</dd></>}
+            {score.situation && <><dt>Situation</dt><dd class="case-file-prose">{score.situation}</dd></>}
+            {score.crew.length > 0 && <>
+                <dt>Crew</dt>
+                <dd>
+                    <ul class="case-file-chips">
+                        {score.crew.map(name => {
+                            const href = crewHref(name);
+                            return <li>{href ? <a href={href}>{name}</a> : name}</li>;
+                        })}
+                    </ul>
+                </dd>
+            </>}
+        </dl>
+    </div>
+
+    <div class="case-file-part">
+        <p class="case-file-kicker">II · The Approach</p>
+        <dl class="case-file-cells">
+            <div><dt>Plan</dt><dd>{score.plan}</dd></div>
+            {score.detail && <div><dt>Detail</dt><dd>{score.detail}</dd></div>}
+            {score.engagement && <div><dt>Engagement</dt><dd class="is-accent">{ENGAGEMENT[score.engagement]}</dd></div>}
+        </dl>
+    </div>
+
+    <div class="case-file-part">
+        <p class="case-file-kicker">III · Payoff &amp; Fallout</p>
+        {ledger.length > 0 && (
+            <dl class="case-file-cells">
+                {ledger.map(l => (
+                    <div>
+                        <dt>{l.label}</dt>
+                        <dd class="case-file-big">{l.value}</dd>
+                        {l.note && <dd class="case-file-note">{l.note}</dd>}
+                    </div>
+                ))}
+            </dl>
+        )}
+        {factions.length > 0 && <>
+            <p class="case-file-label" id="case-file-factions">Faction status</p>
+            <ul class="case-file-factions" aria-labelledby="case-file-factions">
+                {factions.map(f => (
+                    <li>
+                        <span class="case-file-faction-name">{f.href ? <a href={f.href}>{f.faction}</a> : f.faction}</span>
+                        <span class:list={['case-file-delta', `is-${f.tone}`]}>{f.delta}</span>
+                        {f.now !== undefined && <span class="case-file-now">now {signed(f.now).replace('±', '')}</span>}
+                        {f.why && <span class="case-file-why">{f.why}</span>}
+                    </li>
+                ))}
+            </ul>
+        </>}
+        <dl class="case-file-facts case-file-entanglement">
+            <dt>Entanglement</dt>
+            <dd>{score.entanglement ?? 'None called'}</dd>
+        </dl>
+    </div>
+</section>
