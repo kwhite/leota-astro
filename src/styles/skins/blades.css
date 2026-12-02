@@ -105,3 +105,154 @@ html[data-skin="blades"] .leota-recent { border-top-color: var(--color-border); 
 html[data-skin="blades"] .leota .feed-pagination a { color: var(--ghost-accent-color); }
 html[data-skin="blades"] .leota .post-card-content-link:hover .post-card-title { color: var(--ghost-accent-color); opacity: 1; }
 html[data-skin="blades"] .image-lightbox button:hover { color: var(--color-on-accent); }
+
+/* Score debrief: the Case File above a post's prose (src/components/ScoreCaseFile.astro).
+   Every selector carries html[data-skin] .leota so it outranks the skin's Kirsty heading
+   rule and the global dt/dd/li defaults (dt floats at 120px in global.css). */
+html[data-skin="blades"] .leota .case-file {
+    border: 1px solid var(--color-border);
+    color: var(--color-text);
+    font-family: var(--font-body), Georgia, serif;
+}
+html[data-skin="blades"] .leota .case-file :is(dl, dt, dd, ul, li, p) {
+    float: none;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    list-style: none;
+}
+html[data-skin="blades"] .leota .case-file :is(.case-file-title, .case-file-stamp, .case-file-kicker, .case-file-label, dt, .case-file-note, .case-file-chips li, .case-file-delta, .case-file-now) {
+    font-family: var(--font-label);
+    text-transform: uppercase;
+    font-weight: 400;
+}
+html[data-skin="blades"] .leota .case-file-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.2rem;
+    padding: 1.6rem 2rem;
+    border-bottom: 1px solid var(--color-border);
+}
+html[data-skin="blades"] .leota .case-file .case-file-title {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 600;
+    letter-spacing: .22em;
+    line-height: 1.4;
+    color: var(--color-heading);
+}
+html[data-skin="blades"] .leota .case-file .case-file-stamp {
+    padding: .6rem 1rem;
+    border: 2px solid var(--color-secondary-text);
+    color: var(--color-secondary-text);
+    font-size: 1.3rem;
+    font-weight: 600;
+    letter-spacing: .2em;
+    transform: rotate(-2deg);
+}
+html[data-skin="blades"] .leota .case-file .case-file-stamp.is-clean {
+    border-color: var(--ghost-accent-color);
+    color: var(--ghost-accent-color);
+}
+html[data-skin="blades"] .leota .case-file-part {
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+    padding: 2rem;
+}
+html[data-skin="blades"] .leota .case-file-part + .case-file-part { border-top: 1px solid var(--color-border); }
+html[data-skin="blades"] .leota .case-file :is(.case-file-kicker, .case-file-label) {
+    font-size: 1.1rem;
+    letter-spacing: .2em;
+    color: var(--color-secondary-text);
+}
+html[data-skin="blades"] .leota .case-file .case-file-label { margin-top: .6rem; font-size: 1.2rem; letter-spacing: .14em; }
+html[data-skin="blades"] .leota .case-file dt {
+    font-size: 1.2rem;
+    letter-spacing: .14em;
+    line-height: 1.5;
+    color: var(--color-secondary-text);
+}
+
+/* I: label/value rows. */
+html[data-skin="blades"] .leota .case-file-facts {
+    display: grid;
+    grid-template-columns: 14rem 1fr;
+    gap: 1.2rem 2rem;
+}
+html[data-skin="blades"] .leota .case-file-facts dt { padding-top: .4rem; }
+html[data-skin="blades"] .leota .case-file-facts dd { font-size: 1.8rem; line-height: 1.5; }
+html[data-skin="blades"] .leota .case-file-facts dd.case-file-prose { line-height: 1.6; }
+html[data-skin="blades"] .leota .case-file-chips { display: flex; flex-wrap: wrap; gap: .8rem; }
+html[data-skin="blades"] .leota .case-file .case-file-chips li {
+    padding: .4rem 1rem;
+    border: 1px solid var(--color-border);
+    font-size: 1.2rem;
+    letter-spacing: .1em;
+    line-height: 1.5;
+    color: var(--color-heading);
+}
+html[data-skin="blades"] .leota .case-file-entanglement { padding-top: 1.4rem; border-top: 1px solid var(--color-border); }
+
+/* II and III: hairline-ruled cells. */
+html[data-skin="blades"] .leota .case-file-cells {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+    gap: 1px;
+    background: var(--color-panel);
+    border: 1px solid var(--color-border);
+}
+/* Outlines rule the cells, so an empty slot at the end of a row reads as blank panel, not a grey block. */
+html[data-skin="blades"] .leota .case-file-cells > div {
+    display: flex;
+    flex-direction: column;
+    gap: .6rem;
+    padding: 1.4rem 1.6rem;
+    outline: 1px solid var(--color-border);
+}
+html[data-skin="blades"] .leota .case-file-cells dd { font-size: 1.8rem; font-weight: 600; line-height: 1.3; color: var(--color-heading); }
+html[data-skin="blades"] .leota .case-file-cells dd.case-file-big { font-size: 2.6rem; line-height: 1.1; }
+html[data-skin="blades"] .leota .case-file-cells dd.case-file-note {
+    font-size: 1.2rem;
+    font-weight: 400;
+    letter-spacing: .04em;
+    text-transform: none;
+    color: var(--color-secondary-text);
+}
+html[data-skin="blades"] .leota .case-file .is-accent { color: var(--ghost-accent-color); }
+
+/* III: faction status changes. Up is orange, down is bone, unchanged is fog; the sign carries it too. */
+html[data-skin="blades"] .leota .case-file-factions {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    background: var(--color-border);
+    border: 1px solid var(--color-border);
+}
+html[data-skin="blades"] .leota .case-file .case-file-factions li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .6rem 1.6rem;
+    padding: 1.2rem 1.6rem;
+    background: var(--color-panel);
+    font-size: 1.5rem;
+    line-height: 1.5;
+}
+html[data-skin="blades"] .leota .case-file-faction-name { min-width: 16rem; font-size: 1.7rem; font-weight: 600; color: var(--color-heading); }
+html[data-skin="blades"] .leota .case-file .case-file-delta { font-size: 1.4rem; font-weight: 600; letter-spacing: .06em; }
+html[data-skin="blades"] .leota .case-file-delta.is-up { color: var(--ghost-accent-color); }
+html[data-skin="blades"] .leota .case-file-delta.is-down { color: var(--color-heading); }
+html[data-skin="blades"] .leota .case-file-delta.is-flat { color: var(--color-secondary-text); }
+html[data-skin="blades"] .leota .case-file .case-file-now { font-size: 1.2rem; letter-spacing: .1em; color: var(--color-secondary-text); }
+html[data-skin="blades"] .leota .case-file-why { flex: 1 1 20rem; color: var(--color-text); }
+
+@media (max-width: 600px) {
+    html[data-skin="blades"] .leota .case-file-facts { grid-template-columns: 1fr; gap: .4rem; }
+    html[data-skin="blades"] .leota .case-file-facts dd + dt { margin-top: 1rem; }
+    html[data-skin="blades"] .leota .case-file-part,
+    html[data-skin="blades"] .leota .case-file-head { padding: 1.6rem; }
+}

@@ -29,6 +29,47 @@ const posts = defineCollection({
     navigation: z.union([z.boolean(), z.string()]).optional(),
     layout: z.string().optional(),
     disqus: z.boolean().optional(),
+    // Blades in the Dark score debrief: the Case File drawn above the post's prose
+    // (src/components/ScoreCaseFile.astro; how-to in docs/post-authoring.md). Only what
+    // this one score changed. Standing crew state (Tier, hold, upgrades) belongs on the
+    // Crew page. Payoff and fallout follow Deep Cuts' crew phase.
+    score: z.object({
+      number: z.number().int().positive().optional(),
+      outcome: z.enum(['clean', 'messy', 'botched', 'abandoned']),
+      target: z.string(),
+      // The target's faction; linked to its dossier on the campaign's Scoundrels page if it has one.
+      faction: z.string().optional(),
+      tier: z.number().int().min(0).max(6).optional(),
+      where: z.string().optional(),
+      client: z.string().optional(),
+      // What the crew knew going in: player knowledge only, the repo is public.
+      situation: z.string().optional(),
+      // The scoundrels on the job, by the name the table uses (alias, else name).
+      crew: z.array(z.string()).default([]),
+      plan: z.string(),
+      detail: z.string().optional(),
+      engagement: z.enum(['desperate', 'risky', 'controlled', 'critical']).optional(),
+      payoff: z.object({
+        coin: z.number().int().min(0).default(0),
+        tithe: z.number().int().min(0).default(0),
+        rep: z.number().int().min(0).default(0),
+        // Heat marked on the crew sheet, after any reduction.
+        heat: z.number().int().min(0).default(0),
+        heatReduced: z.number().int().min(0).default(0),
+        heatReducedBy: z.string().optional(),
+        // Wanted level after the score; leave out to hide the cell.
+        wanted: z.number().int().min(0).max(4).optional(),
+      }).optional(),
+      // Status changes this score caused. `now` is the status after the change.
+      factions: z.array(z.object({
+        faction: z.string(),
+        change: z.number().int().min(-3).max(3),
+        now: z.number().int().min(-3).max(3).optional(),
+        why: z.string().optional(),
+      })).default([]),
+      // Deep Cuts only brings one in at Heat 6+ or when the fiction calls for it; leave out for "None called".
+      entanglement: z.string().optional(),
+    }).optional(),
   }),
 });
 
