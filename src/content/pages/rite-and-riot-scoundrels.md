@@ -86,10 +86,12 @@ scoundrels:
     image: /assets/images/2026/11/dalmore2.png
     width: 1024
     height: 1536
-  - kind: friend
+  - kind: npc
     name: "Klyra"
     title: "Tavern Owner"
-    of: "Luna"
+    relationships:
+      - { kind: friend, of: "Luna" }
+      - { kind: friend, of: "Ante" }
     description: "A quick-witted tavern keeper with a generous ear and an excellent memory for gossip."
     district: "Silkshore"
     image: /assets/images/2026/11/klyra.png
@@ -107,10 +109,12 @@ scoundrels:
     image: /assets/images/2026/11/bazso-baz.png
     width: 1024
     height: 1536
-  - kind: rival
+  - kind: npc
     name: "Nyryx"
     title: "Courtesan"
-    of: "Luna"
+    relationships:
+      - { kind: friend, of: "Jean De Luc" }
+      - { kind: rival, of: "Luna" }
     description: "A sought-after courtesan who trades in intimacies and indiscretions."
     district: "Silkshore"
     image: /assets/images/2026/11/nyryx.png
