@@ -1,0 +1,18 @@
+name: Candra Vale
+alias: Ante
+playbook: Slide
+campaigns: [rite-and-riot]
+player: Kaki
+draft: true
+concept: A Silkshore cardsharp who used to bid with the auction house’s money. She quit after winning a lot she was only meant to bid up. Now she watches the bidders more closely than the merchandise.
+personality: Charming, enigmatic
+heritage: Akoros · Raised behind a secondhand stall in Nightmarket
+background: Underworld · Cardsharp and former auction shill
+vice: Gambling · Klyra’s back-room card table in Silkshore
+look: Impeccable evening clothes with visibly mended cuffs
+actions: { study: 1, finesse: 2, prowl: 1, consort: 1, sway: 2 }
+abilities:
+  - name: Like Looking into a Mirror
+    text: She knows when someone is lying to her. What they’re hiding is another matter.
+friend: { name: Klyra, title: Tavern Owner }
+rival: { name: Harker, title: Former Bidding Partner }
