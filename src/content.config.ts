@@ -106,8 +106,9 @@ const portrait = {
   image: z.string(), width: z.number(), height: z.number(),
   hidden: z.boolean().default(false),
 };
-// A personal tie between one NPC and one player character, named in `of`.
-const relationship = z.object({ kind: z.enum(['friend', 'rival']), of: z.string().trim().min(1) });
+// A personal tie between one NPC and one player character, named in `of`. `vice` marks the
+// NPC as that character's vice purveyor.
+const relationship = z.object({ kind: z.enum(['friend', 'rival', 'vice']), of: z.string().trim().min(1) });
 
 // Standalone pages: prose in Markdown, optional structured sections in frontmatter.
 const pages = defineCollection({
