@@ -1,19 +1,19 @@
 name: Thea Arran
 alias: Varnish
-playbook: Spider
+playbook: Leech
 campaigns: [rite-and-riot]
 player: Skye
 image: /assets/images/2026/11/thea.png
 draft: false
-concept: A skilled restorer and broker of arcane antiquities whose talent for uncovering secrets is matched by her ability to keep them.
+concept: A restorer and broker of arcane antiquities who once cleaned a reliquary and found a second set of fingerprints beneath its finish. Now she makes inks and coatings that reveal what the ghost field has left behind, or cover it again before the wrong person sees.
 personality: Reckless, eccentric, irreverent
-heritage: Arkoran · South Point Traders
-background: Academic · Spectrologist who manipulates spiritual energies, echos, and ghosts
+heritage: Akoros · South Point Traders
+background: Academic · Former spectrology student turned occult materials specialist
 vice: Obligation · Circle of the Flame
-look: Slim and strking, favoring flowing Iruvian silks, soft boots, and wide belts
-actions: { tinker: 2, finesse: 1, attune: 1, consort: 2, study: 1 }
+look: Slim and striking, favoring flowing Iruvian silks, soft boots, and wide belts
+actions: { tinker: 2, prowl: 1, wreck: 1, attune: 1, command: 1, consort: 1 }
 abilities:
-  - name: Foresight
-    text: Twice per score, +1d to a teammate's roll or invoke a flashback without paying Stress.
-friend: { name: Augus, title: Master Architect }
+  - name: Alchemist
+    text: +1 result level when inventing or crafting something alchemical. Her starting formula is Ghostglass Varnish, a clear coat that makes old spirit traces visible under electroplasmic light.
+friend: { name: Malista, title: Priestess }
 rival: { name: Riven, title: Chemist }

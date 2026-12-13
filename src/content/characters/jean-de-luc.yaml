@@ -1,0 +1,17 @@
+name: Jean De Luc
+playbook: Slide
+campaigns: [rite-and-riot]
+player: Egan
+draft: true
+concept: A disgraced aristocrat, portraitist, and occasional impersonator. Jean maintains that forgery is an accusation best made by someone who can tell an original from a good copy. A bad review, on the other hand, is unforgivable.
+personality: Charming, eccentric, irreverent
+heritage: Akoros
+background: Noble · Portrait painter to Doskvol society, before society took offense
+vice: Pleasure · Private viewings and late suppers in Silkshore
+look: A waxed pencil moustache, a velvet coat, and a faint trace of paint on his cuffs
+actions: { finesse: 2, attune: 1, consort: 2, sway: 2 }
+abilities:
+  - name: Cloak & Dagger
+    text: +1d to confuse or deflect suspicion when using a disguise or covert misdirection. Throwing off the disguise gives him the initiative.
+friend: { name: Nyryx, title: Courtesan and Former Sitter }
+rival: { name: Raffello, title: Painter and Circle of Flame Member }
