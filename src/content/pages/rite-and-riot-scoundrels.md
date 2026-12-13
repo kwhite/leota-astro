@@ -196,6 +196,7 @@ scoundrels:
     image: /assets/images/2026/11/augus.png
     width: 1024
     height: 1536
+    hidden: true
   - kind: friend
     name: "Riven"
     title: "Chemist"
