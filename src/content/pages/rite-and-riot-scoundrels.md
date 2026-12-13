@@ -139,6 +139,8 @@ scoundrels:
     image: /assets/images/2026/11/slate.png
     width: 1024
     height: 1536
+    relationships:
+      - { kind: rival, of: "Varnish" }
   - kind: rival
     name: "Veldren"
     title: "Psychonaut"
@@ -194,7 +196,8 @@ scoundrels:
     image: /assets/images/2026/11/augus.png
     width: 1024
     height: 1536
-  - kind: rival
+    hidden: true
+  - kind: friend
     name: "Riven"
     title: "Chemist"
     of: "Varnish"

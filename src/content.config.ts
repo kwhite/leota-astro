@@ -106,6 +106,8 @@ const portrait = {
   image: z.string(), width: z.number(), height: z.number(),
   hidden: z.boolean().default(false),
 };
+// A personal tie between one NPC and one player character, named in `of`.
+const relationship = z.object({ kind: z.enum(['friend', 'rival']), of: z.string().trim().min(1) });
 
 // Standalone pages: prose in Markdown, optional structured sections in frontmatter.
 const pages = defineCollection({
@@ -137,9 +139,12 @@ const pages = defineCollection({
     // Blades in the Dark NPC gallery (/doskvol-scoundrels/). Faction status runs -3 (war) to +3 (allies).
     scoundrels: z.array(z.discriminatedUnion('kind', [
       // A faction, represented by one person. `via` names the contact who brought the crew to it.
+      // `status` is the crew's standing with the faction; `relationships` are the representative's
+      // own ties to player characters, which leave that standing alone.
       z.object({
         kind: z.literal('faction'), faction: z.string(), teaser: z.string(), status: z.number().int().min(-3).max(3),
         via: z.string().nullable().default(null), ...portrait,
+        relationships: z.array(relationship).default([]),
       }),
       // The crew's favorite contact, with the faction relationships that came with them.
       z.object({
@@ -149,9 +154,7 @@ const pages = defineCollection({
       // One NPC can have a different relationship with each player character.
       z.object({
         kind: z.literal('npc'), title: z.string(), ...portrait,
-        relationships: z.array(z.object({
-          kind: z.enum(['friend', 'rival']), of: z.string().trim().min(1),
-        })).min(1),
+        relationships: z.array(relationship).min(1),
       }),
       // Legacy one-relationship form; existing entries do not need to migrate.
       z.object({ kind: z.enum(['friend', 'rival']), title: z.string(), of: z.string(), ...portrait }),

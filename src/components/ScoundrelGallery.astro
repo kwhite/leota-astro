@@ -39,16 +39,18 @@ function status(value: number, who: string) {
 }
 
 const TAGS = { friend: 'Friend', rival: 'Rival', contact: 'Contact' } as const;
-type Tie = { kind: keyof typeof TAGS; label: string };
+type Tie = { kind: keyof typeof TAGS; label: string; of?: string };
 type FilterKind = Tie['kind'] | 'faction';
 const cards = sorted.map((e, i) => {
     const num = String(i + 1).padStart(3, '0');
     const common = { entry: e, id: idFor(e.name), num, headline: headline(e), image: getAssetUrl(e.image), meta: `Dossier · No. ${num} · ${e.district}` };
     if (e.kind === 'faction') {
+        // The representative's own ties: shown beside the crew's standing, never folded into it.
+        const ties: Tie[] = e.relationships.map(tie => ({ kind: tie.kind, label: `${e.name}, of ${tie.of}`, of: tie.of }));
         return { ...common, kicker: `Faction · ${e.name}`, blurb: e.teaser, status: status(e.status, e.faction),
             via: e.via, origin: e.via ? `Via ${e.via.split(' ')[0]}` : 'Direct', viaId: e.via && known.has(e.via) ? idFor(e.via) : null,
             ...(e.via && hiddenNames.has(e.via) ? { via: null, origin: null, viaId: null } : {}),
-            kinds: ['faction'] as FilterKind[], ties: [] as Tie[], associations: [] };
+            kinds: ['faction', ...new Set(ties.map(tie => tie.kind))] as FilterKind[], ties, associations: [] };
     }
     const ties: Tie[] = e.kind === 'contact'
         ? [{ kind: 'contact', label: 'of the crew' }]
@@ -122,6 +124,12 @@ const cardSizes = 'auto, (max-width: 560px) 100vw, (max-width: 1100px) 50vw, 300
                                     {c.status.pips.map(p => <span class:list={['sc-pip', { 'is-center': p.center, 'is-on': p.on, 'is-pos': p.pos }]}></span>)}
                                 </span>
                                 <span class:list={['sc-label', 'sc-status', `is-${c.status.tone}`]}>{c.status.label}</span>
+                                {c.ties.map(tie => (
+                                    <span class="sc-tie">
+                                        <span class:list={['sc-tag', `is-${tie.kind}`]}>{TAGS[tie.kind]}</span>{' '}
+                                        <span class="sc-label">{tie.label}</span>
+                                    </span>
+                                ))}
                                 {c.origin && <span class="sc-label sc-origin">Origin · {c.origin}</span>}
                             </>
                         ) : (
@@ -147,7 +155,7 @@ const cardSizes = 'auto, (max-width: 560px) 100vw, (max-width: 1100px) 50vw, 300
                             <dl class="sc-d-facts">
                                 <dt class="sc-label">District</dt>
                                 <dd>{c.entry.district}</dd>
-                                <dt class="sc-label">{c.ties.length > 1 ? 'Relationships' : 'Relationship'}</dt>
+                                <dt class="sc-label">{!c.status && c.ties.length > 1 ? 'Relationships' : 'Relationship'}</dt>
                                 <dd class="sc-d-rel">
                                     {c.status ? (
                                         <>
@@ -168,7 +176,15 @@ const cardSizes = 'auto, (max-width: 560px) 100vw, (max-width: 1100px) 50vw, 300
                                 {c.entry.kind === 'faction' && (
                                     <>
                                         <dt class="sc-label">Representative</dt>
-                                        <dd class="sc-d-rep"><strong>{c.entry.name}</strong><span>{c.entry.description}</span></dd>
+                                        <dd class="sc-d-rep">
+                                            <strong>{c.entry.name}</strong><span>{c.entry.description}</span>
+                                            {c.ties.map(tie => (
+                                                <span class="sc-tie">
+                                                    <span class:list={['sc-tag', `is-${tie.kind}`]}>{TAGS[tie.kind]}</span>{' '}
+                                                    <span class="sc-label sc-d-tie">of {tie.of}</span>
+                                                </span>
+                                            ))}
+                                        </dd>
                                         {c.origin && <dt class="sc-label">Origin</dt>}
                                         {c.origin && <dd>{c.viaId ? <a class="sc-link" href={`#${c.viaId}`} data-open={c.viaId}>Via {c.via}</a> : (c.via ? `Via ${c.via}` : 'Direct')}</dd>}
                                     </>
@@ -436,7 +452,7 @@ const cardSizes = 'auto, (max-width: 560px) 100vw, (max-width: 1100px) 50vw, 300
     .sc-d-rel { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
     .sc-d-tie { color: var(--color-heading); }
     .sc-d-rep { display: flex; flex-direction: column; gap: 4px; }
-    .sc-d-rep span { font-size: 1.6rem; line-height: 1.5; color: var(--color-secondary-text); }
+    .sc-d-rep > span:not(.sc-tie) { font-size: 1.6rem; line-height: 1.5; color: var(--color-secondary-text); }
     .sc-link { color: var(--ghost-accent-color); text-decoration: underline; text-underline-offset: .18em; }
     .sc-link:hover { color: var(--blades-accent-hover, var(--ghost-accent-color)); }
     .sc-d-assoc { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
