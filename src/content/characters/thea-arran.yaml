@@ -15,5 +15,5 @@ actions: { tinker: 2, prowl: 1, wreck: 1, attune: 1, command: 1, consort: 1 }
 abilities:
   - name: Alchemist
     text: +1 result level when inventing or crafting something alchemical. Her starting formula is Ghostglass Varnish, a clear coat that makes old spirit traces visible under electroplasmic light.
-friend: { name: Malista, title: Priestess }
-rival: { name: Riven, title: Chemist }
+friend: { name: Riven, title: Chemist }
+rival: { name: Slate, title: Gang leader }
