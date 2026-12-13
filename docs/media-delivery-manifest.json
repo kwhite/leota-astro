@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 729002344,
-  "deliveryBytes": 171480943,
-  "variantBytes": 199772598,
+  "sourceBytes": 731159371,
+  "deliveryBytes": 171849257,
+  "variantBytes": 200345786,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -30688,6 +30688,78 @@
           "delivery": "/assets/images/2026/12/flint-brace.w960.webp",
           "deliverySha256": "61100027996f632cffa73753c57915104ec5b2525f501b216c2a1317f8fae5c2",
           "deliveryBytes": 421102,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/sparks.png",
+      "delivery": "/assets/images/2026/12/sparks.webp",
+      "sourceSha256": "c7f1265bedf517f2a8ac5c02b42744144a1e617ea02485a6f965f19807107bc4",
+      "deliverySha256": "0ab30c648d9ac03756e54f707d068cb118ae2435f1cfee4662a6e48bcb53994b",
+      "sourceBytes": 2157027,
+      "deliveryBytes": 368314,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/characters/sparks.yaml"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/sparks.w320.webp",
+          "deliverySha256": "27b0a5970492deefde1dbbeb6094f452a702caffdc91b82ba066b6f9a3d8b045",
+          "deliveryBytes": 53466,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/sparks.w640.webp",
+          "deliverySha256": "caa42ec73097afc6aebe173ebde88c4f1217537a464bc280df7737b71f996164",
+          "deliveryBytes": 183884,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/sparks.w960.webp",
+          "deliverySha256": "88f1783bf8af2a6e3ab5967542d88aa04006ea1757dbb19d609257dc7ac26e35",
+          "deliveryBytes": 335838,
           "dimensions": [
             960,
             1440
