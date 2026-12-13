@@ -39,6 +39,8 @@ function status(value: number, who: string) {
 }
 
 const TAGS = { friend: 'Friend', rival: 'Rival', contact: 'Contact' } as const;
+type Tie = { kind: keyof typeof TAGS; label: string };
+type FilterKind = Tie['kind'] | 'faction';
 const cards = sorted.map((e, i) => {
     const num = String(i + 1).padStart(3, '0');
     const common = { entry: e, id: idFor(e.name), num, headline: headline(e), image: getAssetUrl(e.image), meta: `Dossier · No. ${num} · ${e.district}` };
@@ -46,17 +48,20 @@ const cards = sorted.map((e, i) => {
         return { ...common, kicker: `Faction · ${e.name}`, blurb: e.teaser, status: status(e.status, e.faction),
             via: e.via, origin: e.via ? `Via ${e.via.split(' ')[0]}` : 'Direct', viaId: e.via && known.has(e.via) ? idFor(e.via) : null,
             ...(e.via && hiddenNames.has(e.via) ? { via: null, origin: null, viaId: null } : {}),
-            tag: null, tie: null, associations: [] };
+            kinds: ['faction'] as FilterKind[], ties: [] as Tie[], associations: [] };
     }
-    return { ...common, kicker: e.title, blurb: e.description, status: null, via: null, origin: null, viaId: null, tag: TAGS[e.kind],
-        tie: e.kind === 'contact' ? 'of the crew' : `of ${e.of}`,
+    const ties: Tie[] = e.kind === 'contact'
+        ? [{ kind: 'contact', label: 'of the crew' }]
+        : (e.kind === 'npc' ? e.relationships : [e]).map(tie => ({ kind: tie.kind, label: `of ${tie.of}` }));
+    return { ...common, kicker: e.title, blurb: e.description, status: null, via: null, origin: null, viaId: null,
+        kinds: [...new Set(ties.map(tie => tie.kind))], ties,
         associations: e.kind === 'contact' ? e.associations.filter(a => !hiddenFactions.has(a.faction)).map(a => {
             const rep = repByFaction.get(a.faction);
             return { ...a, status: status(a.status, a.faction), rep, repId: rep ? idFor(rep) : null };
         }) : [] };
 });
 const ledger = cards.filter(c => c.entry.kind === 'faction');
-const count = (kind: Entry['kind']) => cards.filter(c => c.entry.kind === kind).length;
+const count = (kind: FilterKind) => cards.filter(c => c.kinds.includes(kind)).length;
 const filters = [
     { id: 'all', label: 'All', count: cards.length },
     { id: 'faction', label: 'Factions', count: count('faction') },
@@ -99,7 +104,7 @@ const cardSizes = 'auto, (max-width: 560px) 100vw, (max-width: 1100px) 50vw, 300
 
     <ul class="sc-grid" aria-labelledby="sc-gallery-title">
         {cards.map(c => (
-            <li class="sc-card" id={c.id} data-kind={c.entry.kind} data-name={c.headline} data-meta={c.meta}>
+            <li class="sc-card" id={c.id} data-kinds={c.kinds.join(' ')} data-name={c.headline} data-meta={c.meta}>
                 <a class="sc-portrait" href={c.image} data-open={c.id} aria-label={`Open dossier: ${c.headline}`}>
                     <img class="sc-base" src={c.image} alt="" width={c.entry.width} height={c.entry.height} sizes={cardSizes} loading="lazy" decoding="async" />
                     <img class="sc-tint" src={c.image} alt="" aria-hidden="true" width={c.entry.width} height={c.entry.height} sizes={cardSizes} loading="lazy" decoding="async" />
@@ -120,10 +125,12 @@ const cardSizes = 'auto, (max-width: 560px) 100vw, (max-width: 1100px) 50vw, 300
                                 {c.origin && <span class="sc-label sc-origin">Origin · {c.origin}</span>}
                             </>
                         ) : (
-                            <>
-                                <span class:list={['sc-tag', `is-${c.entry.kind}`]}>{c.tag}</span>
-                                <span class="sc-label">{c.tie}</span>
-                            </>
+                            c.ties.map(tie => (
+                                <span class="sc-tie">
+                                    <span class:list={['sc-tag', `is-${tie.kind}`]}>{TAGS[tie.kind]}</span>{' '}
+                                    <span class="sc-label">{tie.label}</span>
+                                </span>
+                            ))
                         )}
                     </div>
                 </div>
@@ -140,7 +147,7 @@ const cardSizes = 'auto, (max-width: 560px) 100vw, (max-width: 1100px) 50vw, 300
                             <dl class="sc-d-facts">
                                 <dt class="sc-label">District</dt>
                                 <dd>{c.entry.district}</dd>
-                                <dt class="sc-label">Relationship</dt>
+                                <dt class="sc-label">{c.ties.length > 1 ? 'Relationships' : 'Relationship'}</dt>
                                 <dd class="sc-d-rel">
                                     {c.status ? (
                                         <>
@@ -150,10 +157,12 @@ const cardSizes = 'auto, (max-width: 560px) 100vw, (max-width: 1100px) 50vw, 300
                                             <span class:list={['sc-label', 'sc-status', `is-${c.status.tone}`]}>{c.status.label}</span>
                                         </>
                                     ) : (
-                                        <>
-                                            <span class:list={['sc-tag', `is-${c.entry.kind}`]}>{c.tag}</span>
-                                            <span class="sc-label sc-d-tie">{c.tie}</span>
-                                        </>
+                                        c.ties.map(tie => (
+                                            <span class="sc-tie">
+                                                <span class:list={['sc-tag', `is-${tie.kind}`]}>{TAGS[tie.kind]}</span>{' '}
+                                                <span class="sc-label sc-d-tie">{tie.label}</span>
+                                            </span>
+                                        ))
                                     )}
                                 </dd>
                                 {c.entry.kind === 'faction' && (
@@ -237,7 +246,7 @@ const cardSizes = 'auto, (max-width: 560px) 100vw, (max-width: 1100px) 50vw, 300
         const visible = () => cards.filter(card => !card.hidden);
         function applyFilter(kind: string) {
             filterButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === kind)));
-            cards.forEach(card => { card.hidden = kind !== 'all' && card.dataset.kind !== kind; });
+            cards.forEach(card => { card.hidden = kind !== 'all' && !card.dataset.kinds?.split(' ').includes(kind); });
         }
         function show(card: HTMLLIElement) {
             if (card.hidden) applyFilter('all');
@@ -403,6 +412,7 @@ const cardSizes = 'auto, (max-width: 560px) 100vw, (max-width: 1100px) 50vw, 300
     .sc .sc-name { margin: 0; font-family: var(--font-heading), Georgia, serif; font-size: 3rem; font-weight: 700; line-height: 1.05; color: var(--color-heading); }
     .sc-blurb { margin: 0; font-family: var(--font-body), Georgia, serif; font-size: 1.6rem; line-height: 1.5; color: var(--color-text); }
     .sc-foot { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--color-border); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .sc-tie { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; }
     .sc-origin { flex-basis: 100%; font-size: 1.1rem; }
 
     /* Dossier */

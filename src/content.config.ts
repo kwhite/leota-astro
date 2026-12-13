@@ -146,7 +146,14 @@ const pages = defineCollection({
         kind: z.literal('contact'), title: z.string(), ...portrait,
         associations: z.array(z.object({ faction: z.string(), note: z.string(), status: z.number().int().min(-3).max(3) })).default([]),
       }),
-      // A friend or rival of one scoundrel (player character), named in `of`.
+      // One NPC can have a different relationship with each player character.
+      z.object({
+        kind: z.literal('npc'), title: z.string(), ...portrait,
+        relationships: z.array(z.object({
+          kind: z.enum(['friend', 'rival']), of: z.string().trim().min(1),
+        })).min(1),
+      }),
+      // Legacy one-relationship form; existing entries do not need to migrate.
       z.object({ kind: z.enum(['friend', 'rival']), title: z.string(), of: z.string(), ...portrait }),
     ])).default([]),
   }),
