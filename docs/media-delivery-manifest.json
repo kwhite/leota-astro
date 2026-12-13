@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 726612675,
-  "deliveryBytes": 171031333,
-  "variantBytes": 199101594,
+  "sourceBytes": 729002344,
+  "deliveryBytes": 171480943,
+  "variantBytes": 199772598,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -29053,10 +29053,10 @@
     {
       "source": "/assets/images/2026/11/hop-to.png",
       "delivery": "/assets/images/2026/11/hop-to.webp",
-      "sourceSha256": "16e08a33ec7cb8d9c2d0b342f8e5a88c73192bfe936f96e12bd2d873bf517199",
-      "deliverySha256": "9d9199373a5eaf0ad7a0a3983327a58cbe09cb0b1469bae5c8afcbc36d9e56a7",
-      "sourceBytes": 2554657,
-      "deliveryBytes": 507042,
+      "sourceSha256": "a8eae12cdac5f0ab9bc6c6272ab835649692a363002b7bbe3ac1d9b400da857c",
+      "deliverySha256": "7a1cc94ce3a016109f763f129ec2487c6d27f0e09b612a00b8055b3bd96effd5",
+      "sourceBytes": 2462546,
+      "deliveryBytes": 484120,
       "dimensions": [
         1024,
         1536
@@ -29077,8 +29077,8 @@
       "variants": [
         {
           "delivery": "/assets/images/2026/11/hop-to.w320.webp",
-          "deliverySha256": "837748f99b2bbfddb3d58357b2fb6350f0b8754b09b9b02f713bbf4c63f08424",
-          "deliveryBytes": 74242,
+          "deliverySha256": "23d3a8a7810f9c1f80f76be84e87f246ba0d01cea615c9b5392885ef9dd0f914",
+          "deliveryBytes": 74002,
           "dimensions": [
             320,
             480
@@ -29092,8 +29092,8 @@
         },
         {
           "delivery": "/assets/images/2026/11/hop-to.w640.webp",
-          "deliverySha256": "2736a8227c1ca20d25ca737dcd082092cebd89cc6c5116a76810ceeb5f47b801",
-          "deliveryBytes": 235952,
+          "deliverySha256": "92edc5eeb59b987779f79efe8874b42fb6311eca5b35be8873e9bd44fe841762",
+          "deliveryBytes": 231144,
           "dimensions": [
             640,
             960
@@ -29107,8 +29107,8 @@
         },
         {
           "delivery": "/assets/images/2026/11/hop-to.w960.webp",
-          "deliverySha256": "d507713162f948eb02738dc50b9d006759c766cb33d1799956138815a6f9488c",
-          "deliveryBytes": 456410,
+          "deliverySha256": "18621387d97dc005fe470bbebe60e045912c2c2a64846d2ba8785688f461ca85",
+          "deliveryBytes": 440212,
           "dimensions": [
             960,
             1440
@@ -30619,6 +30619,78 @@
           "dimensions": [
             1280,
             717
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/flint-brace.png",
+      "delivery": "/assets/images/2026/12/flint-brace.webp",
+      "sourceSha256": "b428fb076a4d119315080deff6b0f17bfa16be676faaba8db553999540d8c55d",
+      "deliverySha256": "29a9d163561c7dcea47a2b5f6bc9ef217e1cb64a0e608cc626a5dba7f92ce1d5",
+      "sourceBytes": 2481780,
+      "deliveryBytes": 472532,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/characters/flint.yaml"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/flint-brace.w320.webp",
+          "deliverySha256": "510edaeb90944118672bc67a33d163816976dbb0729437029797d64db7a7f893",
+          "deliveryBytes": 59812,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/flint-brace.w640.webp",
+          "deliverySha256": "1e7a4b9887e6358bcdc99e4ecd80305199ab6236f1e4ec6bde450ea00fa61662",
+          "deliveryBytes": 211336,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/flint-brace.w960.webp",
+          "deliverySha256": "61100027996f632cffa73753c57915104ec5b2525f501b216c2a1317f8fae5c2",
+          "deliveryBytes": 421102,
+          "dimensions": [
+            960,
+            1440
           ],
           "settings": {
             "encoder": "cwebp",

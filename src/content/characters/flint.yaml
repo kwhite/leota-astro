@@ -1,0 +1,18 @@
+name: Arden Strathmill
+alias: Flint
+playbook: Hound
+campaigns: [blades-in-the-dark, rite-and-riot]
+player: SpeakerScott
+image: /assets/images/2026/12/flint-brace.png
+concept: An exiled heir turned patient Hound, Flint hunts the truth behind his family’s ruin with Brace at his side and a ledger of names whose guilt he once believed he could prove.
+personality: null
+heritage: Akoros
+background: Noble
+vice: Luxury (secondhand finery) · Orlan Barrolean, Brightshore
+look: Wiry, Stern, Weathered
+actions: { hunt: 2, survey: 1, study: 1, prowl: 2, sway: 1 }
+abilities:
+  - name: Sharpshooter
+    text: You can push yourself to make a ranged attack at extreme distance beyond what’s normal for the weapon or unleash a barrage of rapid fire to suppress the enemy.
+rival: { name: Vikor Rowan, title: Ministry of Preservation }
+friend: { name: Casta, title: Bounty Hunter }
