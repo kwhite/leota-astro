@@ -92,6 +92,7 @@ scoundrels:
     relationships:
       - { kind: friend, of: "Luna" }
       - { kind: friend, of: "Ante" }
+      - { kind: vice, of: "Ante" }
     description: "A quick-witted tavern keeper with a generous ear and an excellent memory for gossip."
     district: "Silkshore"
     image: /assets/images/2026/11/klyra.png

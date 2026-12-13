@@ -38,7 +38,9 @@ function status(value: number, who: string) {
     };
 }
 
-const TAGS = { friend: 'Friend', rival: 'Rival', contact: 'Contact' } as const;
+const TAGS = { friend: 'Friend', rival: 'Rival', vice: 'Vice', contact: 'Contact' } as const;
+// "Friend of Luna", but "Vice for Ante".
+const tieTo = (kind: keyof typeof TAGS, who: string) => `${kind === 'vice' ? 'for' : 'of'} ${who}`;
 type Tie = { kind: keyof typeof TAGS; label: string; of?: string };
 type FilterKind = Tie['kind'] | 'faction';
 const cards = sorted.map((e, i) => {
@@ -46,7 +48,7 @@ const cards = sorted.map((e, i) => {
     const common = { entry: e, id: idFor(e.name), num, headline: headline(e), image: getAssetUrl(e.image), meta: `Dossier · No. ${num} · ${e.district}` };
     if (e.kind === 'faction') {
         // The representative's own ties: shown beside the crew's standing, never folded into it.
-        const ties: Tie[] = e.relationships.map(tie => ({ kind: tie.kind, label: `${e.name}, of ${tie.of}`, of: tie.of }));
+        const ties: Tie[] = e.relationships.map(tie => ({ kind: tie.kind, label: `${e.name}, ${tieTo(tie.kind, tie.of)}`, of: tie.of }));
         return { ...common, kicker: `Faction · ${e.name}`, blurb: e.teaser, status: status(e.status, e.faction),
             via: e.via, origin: e.via ? `Via ${e.via.split(' ')[0]}` : 'Direct', viaId: e.via && known.has(e.via) ? idFor(e.via) : null,
             ...(e.via && hiddenNames.has(e.via) ? { via: null, origin: null, viaId: null } : {}),
@@ -54,7 +56,7 @@ const cards = sorted.map((e, i) => {
     }
     const ties: Tie[] = e.kind === 'contact'
         ? [{ kind: 'contact', label: 'of the crew' }]
-        : (e.kind === 'npc' ? e.relationships : [e]).map(tie => ({ kind: tie.kind, label: `of ${tie.of}` }));
+        : (e.kind === 'npc' ? e.relationships : [e]).map(tie => ({ kind: tie.kind, label: tieTo(tie.kind, tie.of) }));
     return { ...common, kicker: e.title, blurb: e.description, status: null, via: null, origin: null, viaId: null,
         kinds: [...new Set(ties.map(tie => tie.kind))], ties,
         associations: e.kind === 'contact' ? e.associations.filter(a => !hiddenFactions.has(a.faction)).map(a => {
@@ -70,6 +72,7 @@ const filters = [
     { id: 'contact', label: 'Contacts', count: count('contact') },
     { id: 'friend', label: 'Friends', count: count('friend') },
     { id: 'rival', label: 'Rivals', count: count('rival') },
+    { id: 'vice', label: 'Vices', count: count('vice') },
 ].filter(f => f.count > 0);
 const cardSizes = 'auto, (max-width: 560px) 100vw, (max-width: 1100px) 50vw, 300px';
 ---
@@ -181,7 +184,7 @@ const cardSizes = 'auto, (max-width: 560px) 100vw, (max-width: 1100px) 50vw, 300
                                             {c.ties.map(tie => (
                                                 <span class="sc-tie">
                                                     <span class:list={['sc-tag', `is-${tie.kind}`]}>{TAGS[tie.kind]}</span>{' '}
-                                                    <span class="sc-label sc-d-tie">of {tie.of}</span>
+                                                    <span class="sc-label sc-d-tie">{tieTo(tie.kind, tie.of!)}</span>
                                                 </span>
                                             ))}
                                         </dd>
@@ -390,6 +393,7 @@ const cardSizes = 'auto, (max-width: 560px) 100vw, (max-width: 1100px) 50vw, 300
     .sc-status.is-neg { color: var(--color-heading); }
     .sc-tag { padding: 5px 9px; font-family: var(--font-label, ui-monospace, monospace); font-size: 1.2rem; font-weight: 600; letter-spacing: .14em; line-height: 1.2; text-transform: uppercase; border: 1px solid var(--color-border); color: var(--color-heading); }
     .sc-tag.is-friend { background: var(--color-heading); border-color: var(--color-heading); color: var(--color-darkmode); }
+    .sc-tag.is-vice { border-style: dashed; }
     .sc-tag.is-contact { border-color: var(--ghost-accent-color); color: var(--ghost-accent-color); }
 
     /* Filters */
