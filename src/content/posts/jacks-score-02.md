@@ -28,7 +28,7 @@ score:
     coin: 2
     tithe: 0
     rep: 0
-    heat: 0                           # marked on the crew sheet, after reduction
+    heat: 4                           # marked on the crew sheet, after reduction
     #heatReduced: 0
     #heatReducedBy: ""
     # wanted: 0                       # uncomment to show the Wanted cell
