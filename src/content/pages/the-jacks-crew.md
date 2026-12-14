@@ -1,15 +1,15 @@
 ---
 title: "Crew"
 description: "The scoundrels of the crew: who they are, what they're good at, and who they owe."
-campaign: blades-in-the-dark
+campaign: the-jacks
 template: crew
-image: /assets/images/2026/11/doskvol-preview.jpg
+cover: /assets/images/2026/12/doskvol-cover.png
 campaignSection: crew
-# The characters come from src/content/characters/ (any with blades-in-the-dark in `campaigns`).
+# The characters come from src/content/characters/ (any with the-jacks in `campaigns`).
 crew:
   type: Shadows
   lair: The Clermont Lyric Opera, Silkshore
   tier: 0 · Strong
   huntingGrounds: Silkshore
-  reputation: null
+  reputation: Ballsy
 ---

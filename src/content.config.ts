@@ -137,7 +137,7 @@ const pages = defineCollection({
       neighborhood: z.string().nullable(), image: z.string(), width: z.number(), height: z.number(),
       sheet: z.string().nullable(),
     })).default([]),
-    // Blades in the Dark NPC gallery (/doskvol-scoundrels/). Faction status runs -3 (war) to +3 (allies).
+    // Blades in the Dark NPC gallery (/the-jacks-scoundrels/). Faction status runs -3 (war) to +3 (allies).
     scoundrels: z.array(z.discriminatedUnion('kind', [
       // A faction, represented by one person. `via` names the contact who brought the crew to it.
       // `status` is the crew's standing with the faction; `relationships` are the representative's

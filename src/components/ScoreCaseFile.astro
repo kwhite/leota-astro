@@ -2,8 +2,9 @@
 // Blades in the Dark score debrief: the Case File drawn above a post's prose when the
 // post has `score` frontmatter (schema in src/content.config.ts, how-to in
 // docs/post-authoring.md). Three parts in the order the game plays them: the job, the
-// approach, then payoff and fallout. Factions link to their dossier on the campaign's
-// Scoundrels page and crew to their card on its Crew page, when one exists and isn't hidden.
+// approach, then payoff and fallout. People and factions named in the target, client and
+// faction lines link to their dossier on the campaign's Scoundrels page, and crew to their
+// card on its Crew page, when one exists and isn't hidden.
 // Styles live in src/styles/skins/blades.css (.case-file).
 import type { CollectionEntry } from 'astro:content';
 import { getCollection } from 'astro:content';
@@ -25,11 +26,28 @@ const pages = campaign ? await getCollection('pages', ({ data }) => data.campaig
 const scoundrelsPage = pages.find(p => p.data.template === 'scoundrels');
 const crewPage = pages.find(p => p.data.template === 'crew');
 
-// A faction's dossier is filed under the person who represents it.
-const factionRep = new Map((scoundrelsPage?.data.scoundrels ?? []).flatMap(e => (e.kind === 'faction' && !e.hidden ? [[e.faction, e.name] as const] : [])));
-const factionHref = (faction?: string) => {
-    const rep = faction && factionRep.get(faction);
-    return rep && scoundrelsPage ? `${getAssetUrl(`/${scoundrelsPage.id}/`)}#scoundrel-${slug(rep)}` : null;
+// Every dossier is filed under a person: a faction's under the person who represents it.
+// Names and factions match case-insensitively; hidden dossiers never link.
+const visible = (scoundrelsPage?.data.scoundrels ?? []).filter(e => !e.hidden);
+const dossierFor = new Map<string, string>([
+    ...visible.flatMap(e => (e.kind === 'faction' ? [[e.faction.toLowerCase(), e.name] as const] : [])),
+    ...visible.map(e => [e.name.toLowerCase(), e.name] as const),
+]);
+const dossierHref = (text?: string) => {
+    const name = text && dossierFor.get(text.trim().toLowerCase());
+    return name && scoundrelsPage ? `${getAssetUrl(`/${scoundrelsPage.id}/`)}#scoundrel-${slug(name)}` : null;
+};
+const factionHref = dossierHref;
+// "Slate, The Wraiths": each comma-separated part links to its dossier if it has one.
+// When two parts lead to the same dossier (a leader and their faction), only the first links.
+const linkParts = (text: string) => {
+    const seen = new Set<string>();
+    return text.split(/(,\s*)/).map(part => {
+        const href = dossierHref(part);
+        if (!href || seen.has(href)) return { text: part, href: null };
+        seen.add(href);
+        return { text: part, href };
+    });
 };
 const crewNames = new Set(campaign && crewPage
     ? (await getCollection('characters', ({ data }) => !data.hidden && data.campaigns.includes(campaign))).map(c => c.data.alias ?? c.data.name)
@@ -63,12 +81,12 @@ const factions = score.factions.map(f => ({
         <dl class="case-file-facts">
             <dt>Target</dt>
             <dd>
-                <strong>{score.target}</strong>
+                <strong>{linkParts(score.target).map(p => (p.href ? <a href={p.href}>{p.text}</a> : p.text))}</strong>
                 {score.faction && <> · {targetFactionHref ? <a href={targetFactionHref}>{score.faction}</a> : score.faction}</>}
                 {score.tier !== undefined && <> · Tier {ROMAN[score.tier]}</>}
             </dd>
             {score.where && <><dt>Where</dt><dd>{score.where}</dd></>}
-            {score.client && <><dt>Client</dt><dd>{score.client}</dd></>}
+            {score.client && <><dt>Client</dt><dd>{linkParts(score.client).map(p => (p.href ? <a href={p.href}>{p.text}</a> : p.text))}</dd></>}
             {score.situation && <><dt>Situation</dt><dd class="case-file-prose">{score.situation}</dd></>}
             {score.crew.length > 0 && <>
                 <dt>Crew</dt>

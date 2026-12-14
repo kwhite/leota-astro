@@ -126,3 +126,13 @@
 /steamed-buns/ /the-steamed-buns/ 301
 /the-invulnerable-vagrant-2 /the-invulnerable-vagrant/ 301
 /the-invulnerable-vagrant-2/ /the-invulnerable-vagrant/ 301
+
+# Blades in the Dark crew renamed to The Jacks.
+/blades-in-the-dark /the-jacks/ 301
+/blades-in-the-dark/ /the-jacks/ 301
+/doskvol-crew /the-jacks-crew/ 301
+/doskvol-crew/ /the-jacks-crew/ 301
+/doskvol-scoundrels /the-jacks-scoundrels/ 301
+/doskvol-scoundrels/ /the-jacks-scoundrels/ 301
+/tag/blades-in-the-dark /tag/the-jacks/ 301
+/tag/blades-in-the-dark/* /tag/the-jacks/:splat 301

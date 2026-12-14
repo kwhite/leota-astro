@@ -205,7 +205,7 @@ Markdown headings get IDs automatically, used for links like `/dm-resources/#map
 
 ## Score debriefs (Blades in the Dark)
 
-A Blades post can open with a **Case File**: the score's facts in a fixed order (the job, the approach, payoff and fallout), drawn above the prose by `src/components/ScoreCaseFile.astro`. Add a `score` block to the frontmatter; nothing goes in the body, and plain `.md` works. The post must be tagged for a Blades campaign (`Blades in the Dark` or `Rite and Riot`) to get the skin the Case File is styled for.
+A Blades post can open with a **Case File**: the score's facts in a fixed order (the job, the approach, payoff and fallout), drawn above the prose by `src/components/ScoreCaseFile.astro`. Add a `score` block to the frontmatter; nothing goes in the body, and plain `.md` works. The post must be tagged for a Blades campaign (`The Jacks` or `Rite and Riot`) to get the skin the Case File is styled for.
 
 ```yaml
 score:
@@ -215,7 +215,7 @@ score:
   faction: "The Hive"          # optional; links to its Scoundrels dossier if it has one
   tier: 2                      # optional; shown as Tier II
   where: "Silkshore · Lady Ashby's gallery"
-  client: "Adelaide Phroaig"
+  client: "Slate, The Wraiths"   # optional; each comma-separated person or faction links to its dossier
   situation: "What the crew knew going in. Player knowledge only: the repo is public."
   crew: [Hop-To, Luna]         # the name on their Crew card (alias, else name); each links to its Crew card if it has one
   plan: Deception
@@ -237,7 +237,7 @@ score:
   entanglement: "Rivals: the Lampblacks want a cut"   # optional; "None called" when left out
 ```
 
-Every field except `outcome`, `target` and `plan` is optional. Payoff follows Deep Cuts' crew phase (Rep from base, Tier and infamy; Heat after reduction; an entanglement only at Heat 6+ or when the fiction calls for one). Development and Hold are standing crew state, not one score's result, so they belong on the Crew page instead.
+Every field except `outcome`, `target` and `plan` is optional. In `target` and `client`, each comma-separated part that exactly matches a Scoundrels dossier links to it (case doesn't matter): a person's name opens their card and a faction opens its representative's. A leader followed by their own faction links once. Names with no dossier, or a hidden one, stay plain text. Payoff follows Deep Cuts' crew phase (Rep from base, Tier and infamy; Heat after reduction; an entanglement only at Heat 6+ or when the fiction calls for one). Development and Hold are standing crew state, not one score's result, so they belong on the Crew page instead.
 
 ## Typography and syntax notes
 

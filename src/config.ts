@@ -41,8 +41,7 @@ export const SITE_CONFIG = {
 // Keep the original destinations recorded while their pages await migration.
 export const PRIMARY_NAVIGATION = [
   { label: 'City of Mist', href: '/city-of-mist/', available: true },
-  // Rename to the crew name once it can be shared (CAMPAIGN_NAVIGATION label too).
-  { label: 'Blades in the Dark', href: '/blades-in-the-dark/', available: true },
+  { label: 'The Jacks', href: '/the-jacks/', available: true },
   { label: 'Freaky Gray Company', href: '/the-freaky-gray-company/', available: true },
   { label: 'The Chosen', href: '/the-chosen/', available: true },
   { label: 'About', href: '/about/', available: true },
@@ -86,17 +85,17 @@ export const CAMPAIGN_NAVIGATION = {
       { id: 'summaries', label: 'Season Summaries', href: '/tag/the-chosen/', available: true },
     ],
   },
-  // The archive is not built until a post is tagged "Blades in the Dark" (or
-  // src/content/tags/blades-in-the-dark.json exists); turn on the summaries link then.
-  'blades-in-the-dark': {
+  // The Jacks: the ongoing Blades in the Dark crew. Its summary archive is built from
+  // posts tagged "The Jacks".
+  'the-jacks': {
     skin: 'blades',
-    tag: 'blades-in-the-dark',
-    label: 'Blades in the Dark',
+    tag: 'the-jacks',
+    label: 'The Jacks',
     links: [
-      { id: 'overview', label: 'Overview', href: '/blades-in-the-dark/', available: true },
-      { id: 'crew', label: 'Crew', href: '/doskvol-crew/', available: true },
-      { id: 'scoundrels', label: 'Scoundrels', href: '/doskvol-scoundrels/', available: true },
-      { id: 'summaries', label: 'Session Summaries', href: '/tag/blades-in-the-dark/', available: false },
+      { id: 'overview', label: 'Overview', href: '/the-jacks/', available: true },
+      { id: 'crew', label: 'Crew', href: '/the-jacks-crew/', available: true },
+      { id: 'scoundrels', label: 'Scoundrels', href: '/the-jacks-scoundrels/', available: true },
+      { id: 'summaries', label: 'Session Summaries', href: '/tag/the-jacks/', available: true },
     ],
   },
   // A Blades in the Dark one-shot: same system, so same skin. Linked from the site

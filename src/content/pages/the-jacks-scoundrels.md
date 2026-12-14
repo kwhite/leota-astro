@@ -1,9 +1,9 @@
 ---
 title: "Scoundrels"
 description: "Friends, rivals and faction contacts: the people who owe the crew, the people the crew owes, and the ones who would sell everyone out for the right price."
-campaign: blades-in-the-dark
+campaign: the-jacks
 template: scoundrels
-image: /assets/images/2026/11/doskvol-preview.jpg
+cover: /assets/images/2026/12/doskvol-cover.png
 campaignSection: scoundrels
 # Card order on the page is alphabetical by headline (faction name for factions,
 # ignoring a leading "The"); the order here doesn't matter. Portraits are 2:3.
@@ -165,6 +165,16 @@ scoundrels:
     description: "A sharp-eyed young apothecary with a steady hand for remedies and the people who need them."
     district: "Charterhall"
     image: /assets/images/2026/11/stazia.png
+    width: 1024
+    height: 1536
+  - kind: faction
+    faction: "The Lampblacks"
+    teaser: "Former lamplighters who turned to organized crime when technological progress rendered their trade obsolete."
+    status: +1
+    name: "Bazso Baz"
+    description: "A charismatic working-class crime boss with excellent whiskey and an unforgiving sense of loyalty."
+    district: "Crow’s Foot"
+    image: /assets/images/2026/11/bazso-baz.png
     width: 1024
     height: 1536
 ---
