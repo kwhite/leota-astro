@@ -164,7 +164,8 @@ const pages = defineCollection({
 });
 
 // Blades in the Dark player characters (crew pages). One YAML file per scoundrel in
-// src/content/characters/; `campaigns` lists every campaign the character plays in.
+// src/content/characters/; `campaigns` lists every campaign the character plays in
+// (empty for a character who has left play: they stay on file but show on no crew page).
 // Only things that hold steady between sessions belong here: stress, harm, trauma and
 // xp are left to the real character sheets.
 const ACTIONS = ['hunt', 'study', 'survey', 'tinker', 'finesse', 'prowl', 'skirmish', 'wreck', 'attune', 'command', 'consort', 'sway'] as const;
@@ -177,7 +178,7 @@ const characters = defineCollection({
     // The shorter name the table uses. Cards, headings and links use it when set, else `name`.
     alias: z.string().nullable().default(null),
     playbook: z.enum(['Cutter', 'Hound', 'Leech', 'Lurk', 'Slide', 'Spider', 'Whisper']),
-    campaigns: z.array(z.enum(campaignIds)).min(1),
+    campaigns: z.array(z.enum(campaignIds)).default([]),
     player: z.string().nullable().default(null),
     // A character the GM drafted and the player hasn't signed off on yet.
     draft: z.boolean().default(false),

@@ -85,6 +85,7 @@ scoundrels:
     height: 1536
   - kind: friend
     name: "Flint"
+    hidden: true
     title: "Spirit Trafficker"
     of: "Nora"
     description: "A calculating black-market merchant whose inventory includes the restless dead."
@@ -122,6 +123,7 @@ scoundrels:
   - kind: rival
     name: "Quellyn"
     title: "Witch"
+    hidden: true
     of: "Nora"
     description: "An accomplished healer and occult practitioner wanted by the Spirit Wardens."
     district: "Unknown · Tycheros"
