@@ -81,7 +81,7 @@ The crew asks a number of logistical questions. There are four crates of the dru
 ## The Veil
 Well, that's two jobs on one night. Both are in Nightmarket. Surely they can pull this off, right? Right. Jacks can do anything.
 
-They decide to tackle the ledger at The Veil first, since that'll be easy to carry with them if needed when they go after the crates. They decide that Flint and Tide will infiltrate the upper office are from the roof while Luna glides right in the front door and creates a distraction on the casino floor. 
+They decide to tackle the ledger at The Veil first, since that'll be easy to carry with them if needed when they go after the crates. They decide that Flint and Tide will infiltrate the upper office are from the roof while Luna glides right in the front door and creates a distraction on the casino floor. Sparks will keep watch outside, ready to fire off a very loud and attenion-grabbing distraction if Luna's not able to get the manager to make an appearance on the main floor. She's also there in case things go sideways; Flint will signal her by shooting out one of the streetlamps if so.
 
 The guys make it to the maintenance door on the roof, but they're confronted wtih an odd kind of lock they're not used to. It takes a few minutes to pick it, but they manage. They sneak down the stairs to a servant corridor with several visible exits. They take the one closest to where the know the office to be and listen for a few moments before cautiously peeking out; there's a guard patroling on his way down the long hallway, with his back presently to them. They sneak out the door and head towards the office, ducking into a salon door and hiding under the furniture just as the guard turns at the end of the hallway and starts back down in their direction.
 
@@ -89,4 +89,8 @@ The guys make it to the maintenance door on the roof, but they're confronted wti
 
 Meanwhile Luna makes her way across the casino when she almost stops in her tracks at a grating laugh that she hasn't heard in quite some time and hoped to never hear again. It is Nyryx, a courtesan who used to work for Luna and was stealing from her patrons. They parted on very poor terms and have had it out for each other ever since. Nyryx is hanging on the arm of an older man in a uniform. Luna manages to avoid catching her notice as she works her way through the room. She finds a spot at a roulette table between two delightfully sotted gentlemen who introduce themselves as John and William, puts her bet on 31 black, and watches Nyryx from the corner of her eye.
 
-Upstairs, the two Hounds wait with their breath held as they hear the guard opening salon doors and poking his head in on his way back down the hallway. They hold their position and he doesn't see them as he gives the room an obligatory glance. Once he's been gone a moment, they peek out the door to see him back at his post at the office door, with no inclination to move. 
+Upstairs, the two Hounds wait with their breath held as they hear the guard opening salon doors and poking his head in on his way back down the hallway. They hold their position and he doesn't see them as he gives the room an obligatory glance. Once he's been gone a moment, they peek out the door to see him back at his post at the office door, with no inclination to move. The manager has also not emerged, and they can still hear the susurrus of conversation from the public rooms below. They need that distraction...
+
+Outside, Sparks keeps an eye on the lights in the office window, waiting for the woman with the tidy dark hair working quietly at the desk to get the hell up and leave. 
+
+Tide grabs a brass inkwell off the writing desk in the salon
