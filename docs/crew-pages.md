@@ -4,7 +4,7 @@ Added 2026-11-22. One Crew page per Blades campaign, next to its Scoundrels page
 
 | Campaign | Page | Content |
 | --- | --- | --- |
-| Pilot (`blades-in-the-dark`) | `/doskvol-crew/` | `src/content/pages/doskvol-crew.md` |
+| The Jacks (`the-jacks`) | `/the-jacks-crew/` | `src/content/pages/the-jacks-crew.md` |
 | Rite & Riot (`rite-and-riot`) | `/rite-and-riot-crew/` | `src/content/pages/rite-and-riot-crew.md` |
 
 ## How it fits together

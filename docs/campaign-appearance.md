@@ -23,17 +23,17 @@ export const SKINS = {
 The layout resolves one skin per page (`resolveSkin` in `src/config.ts`) and sets it as `data-skin` on `<html>`:
 
 1. **Campaign pages** pass their `campaign` frontmatter (`src/content/pages/*.md`) to the layout, and get that campaign's skin.
-2. **Posts** are matched by tag: the first tag that equals a campaign's `tag` picks the campaign. Tags compare as archive slugs, so `Blades in the Dark` and `blades-in-the-dark` are the same.
+2. **Posts** are matched by tag: the first tag that equals a campaign's `tag` picks the campaign. Tags compare as archive slugs, so `The Jacks` and `the-jacks` are the same.
 3. **Tag archives** use the campaign whose `tag` they are. Other archives (seasons, arcs) use the campaign their posts belong to, when every post agrees; archives spanning campaigns, such as Session Recaps, use the default.
 4. **Everything else** (home, About, Resources, untagged posts) uses `SITE_CONFIG.skin`, currently `com` because City of Mist is the current campaign.
 
 Each campaign in `CAMPAIGN_NAVIGATION` names its skin and archive tag:
 
 ```ts
-'blades-in-the-dark': {
+'the-jacks': {
   skin: 'blades',
-  tag: 'blades-in-the-dark',
-  label: 'Blades in the Dark',
+  tag: 'the-jacks',
+  label: 'The Jacks',
   links: [ ... ],
 },
 ```
@@ -60,7 +60,7 @@ To move a campaign to another skin, change its `skin`. To change the site defaul
 
 ## The Blades skin
 
-The Blades in the Dark campaign uses this skin. It has a placeholder overview page (`/blades-in-the-dark/`) and a primary navigation link, both labelled "Blades in the Dark" until the crew name can be shared (rename the `PRIMARY_NAVIGATION` and `CAMPAIGN_NAVIGATION` labels then). It has no tag metadata file yet, so `/tag/blades-in-the-dark/` is not built and its Session Summaries link is inactive: add `src/content/tags/blades-in-the-dark.json` (or tag a post `Blades in the Dark`) and set that link's `available: true`. The Survey Two questionnaire at `/survey/criminal-dossier/` also wears this skin; it is kept out of navigation and marked `noindex`.
+The Jacks, the ongoing Blades in the Dark crew, uses this skin. Its overview page is `/the-jacks/`, with Crew and Scoundrels pages at `/the-jacks-crew/` and `/the-jacks-scoundrels/`; the old `/blades-in-the-dark/` and `/doskvol-*` URLs redirect there. Its Session Summaries link goes to `/tag/the-jacks/`, the archive of posts tagged `The Jacks`. The Survey Two questionnaire at `/survey/criminal-dossier/` also wears this skin; it is kept out of navigation and marked `noindex`.
 
 - Palette: Ink `#0e0e0e`, Soot `#171717`, Iron `#242424`, Ash `#3a3a3a` (borders only), Fog `#a3a3a3`, Bone `#edebe6`, Hot Orange `#ff5a1f`. On Ink: Bone 16:1, Fog 7.6:1, Orange 6.2:1.
 - Type: Kirsty for headings, Source Serif 4 for prose, IBM Plex Mono for labels (tags, meta, navigation, footer).
@@ -91,7 +91,7 @@ Astro component styles are scoped with an attribute, which makes them more speci
 
 Shared palette variables control page backgrounds, prose, headings, secondary text, borders, code backgrounds and focus outlines. Article/archive cards, bookmarks, downloads, disclosures, campaign navigation and consent controls use those colors.
 
-Text over cover photographs and banners remains white, and the image viewer keeps its dark overlay. Blue/yellow callouts and green/yellow/red consent choices keep their meanings. The People directory keeps its own palette. External embedded players control their own appearance. The local email renderer uses its own palette and does not follow skins. Recent-post cards under an article show posts from every campaign in the article's skin.
+Text over cover photographs and banners remains white, and the image viewer keeps its dark overlay. Blue/yellow callouts and green/yellow/red consent choices keep their meanings. The People directory keeps its own palette. External embedded players control their own appearance. The local email renderer uses its own palette with a neutral grey accent and does not follow skins. Recent-post cards under an article show posts from every campaign in the article's skin.
 
 ## Review before publishing
 

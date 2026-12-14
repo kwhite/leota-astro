@@ -339,7 +339,7 @@ const cardSizes = 'auto, (max-width: 560px) 100vw, (max-width: 1100px) 50vw, 300
             opener = undefined;
         }, { signal });
 
-        // A link to /doskvol-scoundrels/#scoundrel-<name> opens that dossier.
+        // A link to /the-jacks-scoundrels/#scoundrel-<name> opens that dossier.
         const linked = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
         if (linked instanceof HTMLLIElement && root.contains(linked)) open(linked, linked.querySelector<HTMLElement>('.sc-portrait')!);
 

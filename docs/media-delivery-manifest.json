@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 731159371,
-  "deliveryBytes": 171849257,
-  "variantBytes": 200345786,
+  "sourceBytes": 738473644,
+  "deliveryBytes": 173102207,
+  "variantBytes": 201994320,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -28191,8 +28191,8 @@
       "status": "retained",
       "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
       "usedIn": [
-        "src/content/pages/doskvol-scoundrels.md",
-        "src/content/pages/rite-and-riot-scoundrels.md"
+        "src/content/pages/rite-and-riot-scoundrels.md",
+        "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
         {
@@ -28336,7 +28336,8 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/rite-and-riot-scoundrels.md"
+        "src/content/pages/rite-and-riot-scoundrels.md",
+        "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
         {
@@ -28408,7 +28409,7 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/doskvol-scoundrels.md"
+        "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
         {
@@ -28548,8 +28549,8 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/doskvol-scoundrels.md",
-        "src/content/pages/rite-and-riot-scoundrels.md"
+        "src/content/pages/rite-and-riot-scoundrels.md",
+        "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
         {
@@ -28621,8 +28622,8 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/doskvol-scoundrels.md",
-        "src/content/pages/rite-and-riot-scoundrels.md"
+        "src/content/pages/rite-and-riot-scoundrels.md",
+        "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
         {
@@ -28694,8 +28695,8 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/doskvol-scoundrels.md",
-        "src/content/pages/rite-and-riot-scoundrels.md"
+        "src/content/pages/rite-and-riot-scoundrels.md",
+        "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
         {
@@ -28762,12 +28763,9 @@
       "status": "retained",
       "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
       "usedIn": [
-        "src/content/pages/doskvol-crew.md",
-        "src/content/pages/doskvol-scoundrels.md",
         "src/content/pages/rite-and-riot-crew.md",
         "src/content/pages/rite-and-riot-scoundrels.md",
-        "src/content/pages/rite-and-riot.md",
-        "src/pages/blades-in-the-dark.astro"
+        "src/content/pages/rite-and-riot.md"
       ],
       "variants": [
         {
@@ -28926,8 +28924,8 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/doskvol-scoundrels.md",
-        "src/content/pages/rite-and-riot-scoundrels.md"
+        "src/content/pages/rite-and-riot-scoundrels.md",
+        "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
         {
@@ -28999,8 +28997,8 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/doskvol-scoundrels.md",
-        "src/content/pages/rite-and-riot-scoundrels.md"
+        "src/content/pages/rite-and-riot-scoundrels.md",
+        "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
         {
@@ -29144,8 +29142,8 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/doskvol-scoundrels.md",
-        "src/content/pages/rite-and-riot-scoundrels.md"
+        "src/content/pages/rite-and-riot-scoundrels.md",
+        "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
         {
@@ -29217,8 +29215,8 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/doskvol-scoundrels.md",
-        "src/content/pages/rite-and-riot-scoundrels.md"
+        "src/content/pages/rite-and-riot-scoundrels.md",
+        "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
         {
@@ -29362,7 +29360,7 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/doskvol-scoundrels.md"
+        "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
         {
@@ -29434,8 +29432,8 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/doskvol-scoundrels.md",
-        "src/content/pages/rite-and-riot-scoundrels.md"
+        "src/content/pages/rite-and-riot-scoundrels.md",
+        "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
         {
@@ -29507,7 +29505,7 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/doskvol-scoundrels.md"
+        "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
         {
@@ -29897,8 +29895,8 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/doskvol-scoundrels.md",
-        "src/content/pages/rite-and-riot-scoundrels.md"
+        "src/content/pages/rite-and-riot-scoundrels.md",
+        "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
         {
@@ -30042,8 +30040,8 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/doskvol-scoundrels.md",
-        "src/content/pages/rite-and-riot-scoundrels.md"
+        "src/content/pages/rite-and-riot-scoundrels.md",
+        "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
         {
@@ -30115,8 +30113,8 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/doskvol-scoundrels.md",
-        "src/content/pages/rite-and-riot-scoundrels.md"
+        "src/content/pages/rite-and-riot-scoundrels.md",
+        "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
         {
@@ -30404,8 +30402,8 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/doskvol-scoundrels.md",
-        "src/content/pages/rite-and-riot-scoundrels.md"
+        "src/content/pages/rite-and-riot-scoundrels.md",
+        "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
         {
@@ -30630,6 +30628,96 @@
       ]
     },
     {
+      "source": "/assets/images/2026/12/doskvol-cover.png",
+      "delivery": "/assets/images/2026/12/doskvol-cover.webp",
+      "sourceSha256": "98b656df466cf797bae50caf9913de82dbaa4b87d6b2ca1f53871bf080f5478b",
+      "deliverySha256": "b251e2dec58dbb39a9887c19035f3b3aec9c87a69961cae1945e454bb1cb6d5c",
+      "sourceBytes": 2284654,
+      "deliveryBytes": 339376,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/the-jacks-crew.md",
+        "src/content/pages/the-jacks-scoundrels.md",
+        "src/content/pages/the-jacks.md",
+        "src/content/tags/the-jacks.json"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/doskvol-cover.w320.webp",
+          "deliverySha256": "7cbfc8b97839d5f69bd43822f99e157f32bcbd9773d1fa73c36c3ae2c4262994",
+          "deliveryBytes": 21738,
+          "dimensions": [
+            320,
+            180
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/doskvol-cover.w640.webp",
+          "deliverySha256": "c37500529c215507ecb7b3f39674a70cdd436d49724c8f0b5620c1a375889865",
+          "deliveryBytes": 69102,
+          "dimensions": [
+            640,
+            360
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/doskvol-cover.w960.webp",
+          "deliverySha256": "df5c4f508199c6a57a17655a629518028071ade656ef280993fa7b86865e7ad0",
+          "deliveryBytes": 138024,
+          "dimensions": [
+            960,
+            540
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/doskvol-cover.w1280.webp",
+          "deliverySha256": "d526021bbdedaf274df80076d75ebfa74e57d6e80ddf8b045168c5604feccb03",
+          "deliveryBytes": 221212,
+          "dimensions": [
+            1280,
+            720
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
       "source": "/assets/images/2026/12/flint-brace.png",
       "delivery": "/assets/images/2026/12/flint-brace.webp",
       "sourceSha256": "b428fb076a4d119315080deff6b0f17bfa16be676faaba8db553999540d8c55d",
@@ -30702,6 +30790,93 @@
       ]
     },
     {
+      "source": "/assets/images/2026/12/red-ledger.png",
+      "delivery": "/assets/images/2026/12/red-ledger.webp",
+      "sourceSha256": "f696a8714f3c050de433026b430667a1c938876e11b768c4f8445d8ca5ec6bc5",
+      "deliverySha256": "8a4918cefb525b1fcd9dccc674d08233373e7a8e05b84558c772e9acefd3277d",
+      "sourceBytes": 2482527,
+      "deliveryBytes": 442578,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/jacks-score-02.md"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/red-ledger.w320.webp",
+          "deliverySha256": "166631e68d3c502ba8c4f48a8ff1125eea25b640ccabbfd091fd5c8bae3c59ae",
+          "deliveryBytes": 22690,
+          "dimensions": [
+            320,
+            180
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/red-ledger.w640.webp",
+          "deliverySha256": "b56caf299d1d4cba78494123ecf35cc056e6b0d612c3fa8bfb8e30a730ddc249",
+          "deliveryBytes": 81786,
+          "dimensions": [
+            640,
+            360
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/red-ledger.w960.webp",
+          "deliverySha256": "619e68158bd290da98c6c2d356deb9f6ce21d225df6869e8fceb1222e3f51931",
+          "deliveryBytes": 172812,
+          "dimensions": [
+            960,
+            540
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/red-ledger.w1280.webp",
+          "deliverySha256": "a6d76faf37fbccb1b3d19bc562b649fec29e52f312ca39da96fbe1e76e50f5b5",
+          "deliveryBytes": 288066,
+          "dimensions": [
+            1280,
+            720
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
       "source": "/assets/images/2026/12/sparks.png",
       "delivery": "/assets/images/2026/12/sparks.webp",
       "sourceSha256": "c7f1265bedf517f2a8ac5c02b42744144a1e617ea02485a6f965f19807107bc4",
@@ -30763,6 +30938,93 @@
           "dimensions": [
             960,
             1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/sword-academy.png",
+      "delivery": "/assets/images/2026/12/sword-academy.webp",
+      "sourceSha256": "8e0361d8ed605a9e1b3345db6f78912009db2b22e92227b8d5b7fa676c08ccf0",
+      "deliverySha256": "3cee84cb165c04c3ca29240fbfe00b9cdf29abd158094ad00c472449137317a8",
+      "sourceBytes": 2547092,
+      "deliveryBytes": 470996,
+      "dimensions": [
+        1671,
+        941
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/jacks-score-01.md"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/sword-academy.w320.webp",
+          "deliverySha256": "08a56770900ce62ed7dcd88bcbbb284bdec88ae950b730b953d24f12eb5d21c4",
+          "deliveryBytes": 26178,
+          "dimensions": [
+            320,
+            180
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/sword-academy.w640.webp",
+          "deliverySha256": "483f909fbecb8af024a8f5b3e9a86ce1705410e0434be2808123d1c41c802c0b",
+          "deliveryBytes": 96000,
+          "dimensions": [
+            640,
+            360
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/sword-academy.w960.webp",
+          "deliverySha256": "095246dd13a25884bf6e4832a10daa30690675a4227edb7c2a1f3dbe90046906",
+          "deliveryBytes": 197600,
+          "dimensions": [
+            960,
+            541
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/sword-academy.w1280.webp",
+          "deliverySha256": "6d6f3124c34400990e650eed4df79aea18bacf16f5e975f6f8d0e6223e20530f",
+          "deliveryBytes": 313326,
+          "dimensions": [
+            1280,
+            721
           ],
           "settings": {
             "encoder": "cwebp",

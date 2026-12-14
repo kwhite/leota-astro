@@ -5,7 +5,7 @@ One YAML file per player character. The schema is `characters` in `src/content.c
 - `name` is their full name. It's kept on record as "Full name" in their dossier.
 - `alias` (optional) is the shorter name the table uses. When set, it replaces `name` on
   cards, dossier headings and links. Scoundrels pages should use it in their `of:` lines.
-- `campaigns` lists every campaign they play in (`blades-in-the-dark` is the pilot,
+- `campaigns` lists every campaign they play in (`the-jacks` is the pilot,
   `rite-and-riot` is the one-shot). The Crew page for each campaign shows its characters.
 - `actions` are total ratings: the playbook's printed starting dots plus the points the
   player assigned. Leave out actions at 0.
