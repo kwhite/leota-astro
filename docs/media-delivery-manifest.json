@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 740982997,
-  "deliveryBytes": 173612437,
-  "variantBytes": 202688602,
+  "sourceBytes": 741061094,
+  "deliveryBytes": 173674103,
+  "variantBytes": 202766922,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -30792,10 +30792,10 @@
     {
       "source": "/assets/images/2026/12/john-william.png",
       "delivery": "/assets/images/2026/12/john-william.webp",
-      "sourceSha256": "b759142333c2d54384499991ccb314a70d9c74ff7a5a80e86da11b8d5e5b58a1",
-      "deliverySha256": "1c50a6a1b846fdf57003d826c3fe87949865452b636f65352e81e895617c0cf2",
-      "sourceBytes": 2372235,
-      "deliveryBytes": 416696,
+      "sourceSha256": "03024d5fd8d866d3884e5a3b4b598c2f3cad1e76d1a4eeee2a4e4fab79f052b8",
+      "deliverySha256": "147fd4024a1acfa9e03ea8432e4b5ae4a7037cd55fc9f2a7cf294ed6138355c3",
+      "sourceBytes": 2450332,
+      "deliveryBytes": 478362,
       "dimensions": [
         1672,
         941
@@ -30816,8 +30816,8 @@
       "variants": [
         {
           "delivery": "/assets/images/2026/12/john-william.w320.webp",
-          "deliverySha256": "b38d427c822085317ab0445d2e54258d51e578838c8293f231198da3fe12a8ed",
-          "deliveryBytes": 29724,
+          "deliverySha256": "26da913f7d6ac8e93075c8bd3c9ea04f5ecec766b62206753b53e78c1f48afea",
+          "deliveryBytes": 30864,
           "dimensions": [
             320,
             180
@@ -30831,8 +30831,8 @@
         },
         {
           "delivery": "/assets/images/2026/12/john-william.w640.webp",
-          "deliverySha256": "63acdfc9f5f43ee635108d5496611faa412f065becebfa610414b533209466c5",
-          "deliveryBytes": 93542,
+          "deliverySha256": "4b2010d9c9cbede48d8079d07682e60cbcbd9de1d1238a27a1d9dcfb6df110f4",
+          "deliveryBytes": 103252,
           "dimensions": [
             640,
             360
@@ -30846,8 +30846,8 @@
         },
         {
           "delivery": "/assets/images/2026/12/john-william.w960.webp",
-          "deliverySha256": "7e4746cf47576aa3f911cbbbf0e8a2c90209c5681ae21e237f9f08cd4ed78e36",
-          "deliveryBytes": 179986,
+          "deliverySha256": "1892de9e855859e807964a40d307c384b5395eb8fcb89b3139428317e8a955f3",
+          "deliveryBytes": 203406,
           "dimensions": [
             960,
             540
@@ -30861,8 +30861,8 @@
         },
         {
           "delivery": "/assets/images/2026/12/john-william.w1280.webp",
-          "deliverySha256": "1461a5fe61d35df19cf5ae18f81ca70a54ed78f1470bc22833d703e333ddb760",
-          "deliveryBytes": 276948,
+          "deliverySha256": "7458766ef7e0b780c77356baa7d8a83768b1f74cd30eb549e2e769c90330ca0c",
+          "deliveryBytes": 320998,
           "dimensions": [
             1280,
             720
