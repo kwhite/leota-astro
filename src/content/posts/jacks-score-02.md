@@ -3,7 +3,7 @@
 # loader skips `_*.md`). Rename it to drop the underscore when it's ready to publish,
 # or to see it in `npm run dev`. Field reference: docs/post-authoring.md.
 title: "Score 02: The Red Ledger"
-date: "2026-12-02T00:00:00.000Z"
+date: "2026-12-13T00:00:00.000Z"
 author: "kat"                         # kat | john | ghost
 tags: ["The Jacks", "Session Recaps"]   # "Rite and Riot" gives the Blades skin; must stay
 cover: "/assets/images/2026/12/red-ledger.png"
@@ -34,10 +34,63 @@ score:
     # wanted: 0                       # uncomment to show the Wanted cell
   factions:
     - faction: "The Wraiths"
-      change: 0                      # -3 to +3
-      now: -1                         # optional: status after the change
-      why: "Assuming you deliver the ledger, this will change back to 0."
+      change: +1                      # -3 to +3
+      now: 0                         # optional: status after the change
+      why: "Assuming you deliver the ledger, your status will change back to 0."
   # entanglement: "TYPE: WHAT HAPPENED"   # leave out for "None called"
 ---
 
-The session write-up goes here, as ordinary Markdown. The Case File draws itself above this from the `score` block.
+## Downtime
+The Jacks make their way immediately to the office of Baz to offload their score from the Red Sashes treasury. He's delighted with the results, passes whiskey around, and offers a toast. They tell him that they _may_ have implicated The Wraiths on their way out, and he just chuckles. Anything that keeps the Red Sashes occupied elsewhere is just fine with him. 
+
+Thanking them for a job well done, Baz mentioned that if they're interested, he may have more work for them in the future. The two crews part on good terms.
+
+Even later that night, Tide makes his way to the Silver Stag Casino in Sikshore to let off some steam. While the casino is shiny and above-board, the illegal fighting pits beneath it are definitely not. The guard recognizes Tide and nods as he enters, laying both his coat and his money down as he prepares to enter the ring.
+
+He reconvenes with old crewmates and new bruises at the lair where they discuss the night's activities and their next moves. Everyone parts ways to go home to rest and recover, whatever "home" looks like for them. 
+
+The next day Luna goes for some pampering to unwind, and then makes her way to the lair to find the others, only to discover a bottle of champagne and a note in what is supposed to be their **very hidden** secret hideout. The note reads:
+
+> Darling, if you wanted my attention, you needn't have gone to so much trouble. -S.<br />
+> Red Lamp. 10 pm. Alone.
+
+Luna's crewmates are as suprised as she is, and they spend time figuring out who "S" could be. And how they knew where to find the Jacks. They quickly realize that "S" is most likely Slate, the leader of the Wraiths -- who they framed for last night's attack on the Red Sashes. The Wraiths specialize in luxury goods and blackmail, and this is their turf; it stands to reason that if anyone could find the lair, it's probably their leader. 
+
+Sparks is really worried about Luna's safety and suggests they create a substance she can use as a back up plan if he gets aggressive. She goes to visit her friend Stazia, and they discuss possible alchemical solutions; but Sparks is reluctant to bring Bluecoat attention down on them both, and she isn't confident she has the setup or supplies to make such a thing herself. It turns out that Luna has some things in her supplies that will probably suffice, and the crew prepares for the evening's meeting.
+
+## The Red Lamp
+Luna enters the Red Lamp, Silkshore's best known brothel. The familiar smell of perfume and pipe smoke wafts over her as she's greeted by Madame Tesslyn, the proprietess, who gives her air kisses befitting an old friend.
+
+She shows Luna to a back room where a tall, lean man entirely dressed in black is propped idly against the wall. He wears a mask over the lower half of his face and a hood shadowing his gray eyes.
+
+Sure enough, this is Slate, the leader of the Wraiths. He did not appreciate the Red Sashes showing up on his doorstep, and he knows The Jacks were responsible for framing his crew. (_How_ he knows is as yet unclear.) He does, however, appreciate their creative thinking. Seeing as they're neighborly sorts, Slate offers Luna a job: there's a high-roller event happening at The Veil tomorrow night. The floor will be busy enough and their security forces will be stretched thin enough that it's a good opportunity for Luna and the Jacks to help him relieve the establishment of a ledger they keep with information about their clients and their debts, one of which is of particular interest to Slate. He has it on good authority that the ledger will be kept in the manager's office; the wrinkle is that the casino manager never _leaves_ her office unless she absolutely has to deal with a crisis.
+
+Luna digs a bit more and he tells her that the man's name is Erroll Volkriss, a Hive operative, who's wife is the money in the family. She'd be _most_ unhappy to learn about her husbands little indiscretions, and Slate can use that kind of information to his advantage. 
+
+Do the job, and their two gangs are back to square. Refuse, and, well, this conversation becomes a warning instead of an opportunity.
+
+Luna agrees to the job. Attempts to talk Slate out of his mask are wholly unsuccessful, but the wine is lovely.
+
+## Coalridge
+As Luna steps out the front door of The Veil, a figure steps into a pool of lamplight and stops her. Young, acne-scarred, and wearing a cuffed and mended shirt with a waistcoat, he waylays her and explains that "the boss" would like to talk to her. His boss, as it happens, is Baz. And Baz would like to talk to her. Now, preferably. She asks if her friends can come and the young man cheerly agrees, and the rest of the Jacks emerge from the shadows, frightening the poor fellow. 
+
+At headquarters, Baz welcomes them in and puts his offer on the table. He's just received word tonight that there's a shipment of fancy Iruvian resin called "Saffron Haze" that the Red Sashes sell in their "poncy" drug dens on the east side of Crow's Foot. They have a lock on the supplies that come in from Iruvia as well as the formula for the drug's production. Baz would like Luna and the Jacks to help him relieve the transport of it. In return, he'll cut them in for a share of the profits -- one Coin per crate. He intends to use the shipment to either distribute or imitate the drug for his own purposes.
+
+The crew asks a number of logistical questions. There are four crates of the drug, probably not more than two feet square, and the resin is packed in small tins within. The shipment will come in by train tomorrow night on the last train inbound from Iruvia, be picked up by the Sashes in Nightmarket, and transported to the drug dens in Crow's Foot. He has word that the first leg of this journey, at least, is by armored wagon with a small escort. The crew discusses the plan and agrees to take the job. Succeed, and they get a cut of the profit. Fail, and if they at least destroy the shipment there's still some coin in it for them. Fail _that_ and it'll just be a waste of an evening, really.
+
+## The Veil
+Well, that's two jobs on one night. Both are in Nightmarket. Surely they can pull this off, right? Right. Jacks can do anything.
+
+They decide to tackle the ledger at The Veil first, since that'll be easy to carry with them if needed when they go after the crates. They decide that Flint and Tide will infiltrate the upper office are from the roof while Luna glides right in the front door and creates a distraction on the casino floor. Sparks will keep watch outside, ready to fire off a very loud and attenion-grabbing distraction if Luna's not able to get the manager to make an appearance on the main floor. She's also there in case things go sideways; Flint will signal her by shooting out one of the streetlamps if so.
+
+The guys make it to the maintenance door on the roof, but they're confronted wtih an odd kind of lock they're not used to. It takes a few minutes to pick it, but they manage. They sneak down the stairs to a servant corridor with several visible exits. They take the one closest to where the know the office to be and listen for a few moments before cautiously peeking out; there's a guard patroling on his way down the long hallway, with his back presently to them. They sneak out the door and head towards the office, ducking into a salon door and hiding under the furniture just as the guard turns at the end of the hallway and starts back down in their direction.
+
+![John and William](/assets/images/2026/12/john-william.png)
+
+Meanwhile Luna makes her way across the casino when she almost stops in her tracks at a grating laugh that she hasn't heard in quite some time and hoped to never hear again. It is Nyryx, a courtesan who used to work for Luna and was stealing from her patrons. They parted on very poor terms and have had it out for each other ever since. Nyryx is hanging on the arm of an older man in a uniform. Luna manages to avoid catching her notice as she works her way through the room. She finds a spot at a roulette table between two delightfully sotted gentlemen who introduce themselves as John and William, puts her bet on 31 black, and watches Nyryx from the corner of her eye.
+
+Upstairs, the two Hounds wait with their breath held as they hear the guard opening salon doors and poking his head in on his way back down the hallway. They hold their position and he doesn't see them as he gives the room an obligatory glance. Once he's been gone a moment, they peek out the door to see him back at his post at the office door, with no inclination to move. The manager has also not emerged, and they can still hear the susurrus of conversation from the public rooms below. They need that distraction...
+
+Outside, Sparks keeps an eye on the lights in the office window, waiting for the woman with the tidy dark hair working quietly at the desk to get the hell up and leave. 
+
+Tide grabs a brass inkwell off the writing desk in the salon

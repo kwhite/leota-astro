@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 738473644,
-  "deliveryBytes": 173102207,
-  "variantBytes": 201994320,
+  "sourceBytes": 740982997,
+  "deliveryBytes": 173612437,
+  "variantBytes": 202688602,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -30790,12 +30790,99 @@
       ]
     },
     {
+      "source": "/assets/images/2026/12/john-william.png",
+      "delivery": "/assets/images/2026/12/john-william.webp",
+      "sourceSha256": "b759142333c2d54384499991ccb314a70d9c74ff7a5a80e86da11b8d5e5b58a1",
+      "deliverySha256": "1c50a6a1b846fdf57003d826c3fe87949865452b636f65352e81e895617c0cf2",
+      "sourceBytes": 2372235,
+      "deliveryBytes": 416696,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/jacks-score-02.md"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/john-william.w320.webp",
+          "deliverySha256": "b38d427c822085317ab0445d2e54258d51e578838c8293f231198da3fe12a8ed",
+          "deliveryBytes": 29724,
+          "dimensions": [
+            320,
+            180
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/john-william.w640.webp",
+          "deliverySha256": "63acdfc9f5f43ee635108d5496611faa412f065becebfa610414b533209466c5",
+          "deliveryBytes": 93542,
+          "dimensions": [
+            640,
+            360
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/john-william.w960.webp",
+          "deliverySha256": "7e4746cf47576aa3f911cbbbf0e8a2c90209c5681ae21e237f9f08cd4ed78e36",
+          "deliveryBytes": 179986,
+          "dimensions": [
+            960,
+            540
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/john-william.w1280.webp",
+          "deliverySha256": "1461a5fe61d35df19cf5ae18f81ca70a54ed78f1470bc22833d703e333ddb760",
+          "deliveryBytes": 276948,
+          "dimensions": [
+            1280,
+            720
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
       "source": "/assets/images/2026/12/red-ledger.png",
       "delivery": "/assets/images/2026/12/red-ledger.webp",
-      "sourceSha256": "f696a8714f3c050de433026b430667a1c938876e11b768c4f8445d8ca5ec6bc5",
-      "deliverySha256": "8a4918cefb525b1fcd9dccc674d08233373e7a8e05b84558c772e9acefd3277d",
-      "sourceBytes": 2482527,
-      "deliveryBytes": 442578,
+      "sourceSha256": "505f7f30f3b8e2d978e26e7b99ed89b231caa5f15707c6928d51021f97f652be",
+      "deliverySha256": "f4a38cd680f563ec5fe6e21b614c8c8abd789fc636fb27a789283948661d3b8c",
+      "sourceBytes": 2619645,
+      "deliveryBytes": 536112,
       "dimensions": [
         1672,
         941
@@ -30816,8 +30903,8 @@
       "variants": [
         {
           "delivery": "/assets/images/2026/12/red-ledger.w320.webp",
-          "deliverySha256": "166631e68d3c502ba8c4f48a8ff1125eea25b640ccabbfd091fd5c8bae3c59ae",
-          "deliveryBytes": 22690,
+          "deliverySha256": "17dfd44223c2f1b4c7b30b9514f52ee516772088390e46a644cd87762570ff68",
+          "deliveryBytes": 26482,
           "dimensions": [
             320,
             180
@@ -30831,8 +30918,8 @@
         },
         {
           "delivery": "/assets/images/2026/12/red-ledger.w640.webp",
-          "deliverySha256": "b56caf299d1d4cba78494123ecf35cc056e6b0d612c3fa8bfb8e30a730ddc249",
-          "deliveryBytes": 81786,
+          "deliverySha256": "5207db0674ecc7d32bfe7d57a1f3e2191534c258e1442f608be94a71bbcc9c7f",
+          "deliveryBytes": 97884,
           "dimensions": [
             640,
             360
@@ -30846,8 +30933,8 @@
         },
         {
           "delivery": "/assets/images/2026/12/red-ledger.w960.webp",
-          "deliverySha256": "619e68158bd290da98c6c2d356deb9f6ce21d225df6869e8fceb1222e3f51931",
-          "deliveryBytes": 172812,
+          "deliverySha256": "9b72c8c17d68c5231e3a8897fc82616beaacbd73e62250ec3eb66193627d8eed",
+          "deliveryBytes": 208148,
           "dimensions": [
             960,
             540
@@ -30861,8 +30948,8 @@
         },
         {
           "delivery": "/assets/images/2026/12/red-ledger.w1280.webp",
-          "deliverySha256": "a6d76faf37fbccb1b3d19bc562b649fec29e52f312ca39da96fbe1e76e50f5b5",
-          "deliveryBytes": 288066,
+          "deliverySha256": "f9a8e2d4898a49f281ce37317ad2132e89e05ffcf36be1f1bd25d47c2bf3457b",
+          "deliveryBytes": 346922,
           "dimensions": [
             1280,
             720
