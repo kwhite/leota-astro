@@ -32,6 +32,7 @@ export function renderEmail(page, postUrl) {
   if(n.type===2) return n.value;
   if(n.type!==1) return (n.children || []).map(c=>html(c,ctx)).join('');
   if(['script','style','svg','button','input','dialog'].includes(n.name)) return '';
+  if(cls(n,'case-file')) return caseFile(n);
   if(n.name==='iframe') { const href=url(n.attributes.src); if(!href) return ''; const name=decode(n.attributes.title||'').replace(/^Spotify Embed:\s*/,'').trim(), service=/spotify/.test(href)?' on Spotify':''; return `<p style="${styles.p}"><a style="${styles.a}" href="${esc(href.replace('/embed/','/'))}">${name?`♪ Listen to ${esc(name)}${service}`:'Open embedded media'}</a></p>`; }
   // Email disclosures stay expanded: the heading, then the full content inside the original light card boundary.
   if(n.name==='details') {
@@ -62,6 +63,41 @@ export function renderEmail(page, postUrl) {
   if(tag==='img') attrs+=' width="600"';
   return `<${tag}${attrs}${style?` style="${style}"`:''}>${children}${['img','br','hr'].includes(tag)?'':`</${tag}>`}`;
  }
+ // Blades score Case File (src/components/ScoreCaseFile.astro). Its <dl> grids and chips rely on site CSS,
+ // so email redraws it as a bordered box of label/value rows in tables, which email apps lay out reliably.
+ function caseFile(n) {
+  const els=k=>(k.children||[]).filter(c=>c.type===1), inner=k=>(k.children||[]).map(c=>html(c,{})).join('');
+  const label=`font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:${MUTED};font-weight:600;`;
+  const th=`${label}text-align:left;vertical-align:top;padding:6px 12px 6px 0;width:110px;border:0;`, td='vertical-align:top;padding:6px 0;font-size:16px;line-height:1.5em;border:0;';
+  const row=(name,value)=>`<tr><th scope="row" style="${th}">${name}</th><td style="${td}">${value}</td></tr>`;
+  const note=s=>`<div class="em-note" style="font-size:13px;line-height:1.4em;color:${MUTED};margin-top:2px;">${s}</div>`;
+  const value=dd=>cls(dd,'case-file-note')?note(inner(dd)):els(dd).some(c=>cls(c,'case-file-chips'))?els(find(dd,c=>cls(c,'case-file-chips'))).map(inner).join(', '):inner(dd);
+  const titleNode=find(n,c=>cls(c,'case-file-title')), stamp=find(n,c=>cls(c,'case-file-stamp'));
+  let out=`<h2 style="${head(24,'0 0 4px')}">${titleNode?inner(titleNode):'Case File'}</h2>${stamp?`<p style="${label}margin:0 0 8px;">Outcome: ${inner(stamp)}</p>`:''}`;
+  for(const part of els(n).filter(c=>cls(c,'case-file-part'))) {
+   let rows='';
+   for(const c of els(part)) {
+    if(cls(c,'case-file-kicker')) continue;
+    if(c.name==='dl') {
+     let name=null, values=[];
+     const flush=()=>{ if(name!==null) rows+=row(name,values.join('')); };
+     for(const k of els(c).flatMap(k=>k.name==='div'?els(k):[k])) {
+      if(k.name==='dt') { flush(); name=inner(k); values=[]; } else if(k.name==='dd') values.push(value(k));
+     }
+     flush();
+    } else if(cls(c,'case-file-factions')) {
+     for(const li of els(c)) {
+      const part=k=>{ const s=find(li,x=>cls(x,k)); return s?inner(s):''; };
+      const now=part('case-file-now'), why=part('case-file-why');
+      rows+=row(part('case-file-faction-name'),`<strong style="${styles.strong}">${part('case-file-delta')}</strong>${now?` <span style="color:${MUTED};">(${now})</span>`:''}${why?note(why):''}`);
+     }
+    } else if(cls(c,'case-file-label')) rows+=`<tr><td colspan="2" style="${label}padding:12px 0 2px;border:0;">${inner(c)}</td></tr>`;
+   }
+   const kicker=find(part,c=>cls(c,'case-file-kicker'));
+   out+=`<p style="${label}margin:20px 0 4px;padding-top:12px;border-top:1px solid ${RULE};color:${TEXT};">${kicker?inner(kicker):''}</p><table role="presentation" style="border-collapse:collapse;width:100%;margin:0;">${rows}</table>`;
+  }
+  return `<div style="border:1px solid #dee2e6;border-radius:4px;padding:20px;margin:0 0 2em;">${out}</div>`;
+ }
  const small=`font-size:13px;line-height:1.5em;color:${MUTED};text-align:center;`, muted=`color:${MUTED};text-decoration:underline;`;
  const content=`${excerpt?`<span style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">${esc(decode(text(excerpt)).trim())}</span>`:''}<p style="${small}margin:0 0 24px;">Game Notes &amp; Summaries${when?` · ${esc(when)}`:''} · <a style="${muted}" href="${esc(postUrl)}">Read on the site</a></p>${hero?html(hero):''}<h1 style="${styles.h1}">${esc(title)}</h1>${html(body)}<hr style="${styles.hr}"><p style="${small}margin:0 0 10px;">Sent to our gaming table. <a style="${muted}" href="${esc(postUrl)}">View this recap online</a></p>`;
  const output=`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title><style>${mobile}</style></head><body style="margin:0;padding:0;background:#fff;color:${TEXT};font-family:${FONT};-webkit-font-smoothing:antialiased;font-size:18px;line-height:1.4;"><table role="presentation" width="100%" style="background:#fff;"><tr><td align="center" style="font-family:${FONT};"><table role="presentation" width="600" style="width:100%;max-width:600px;"><tr><td class="em-main" style="padding:24px 20px;font-family:${FONT};font-size:18px;color:${TEXT};">${content}</td></tr></table></td></tr></table></body></html>`;
@@ -70,6 +106,9 @@ export function renderEmail(page, postUrl) {
   if(['script','style'].includes(n.name)) return '';
   let s=(n.children||[]).map(plain).join('');
   if(n.name==='a' && n.attributes.href) s+=` (${n.attributes.href})`;
+  if(n.name==='th' && n.attributes.scope==='row') s+=': ';
+  if(n.name==='td') s+=' ';
+  if(n.attributes?.class==='em-note') s='\n'+s;
   if(n.name==='img') return n.attributes.alt?`[${n.attributes.alt}]\n`:'';
   if(n.name==='span' && /display:none/.test(n.attributes.style||'')) s+='\n\n';
   if(['p','div','h1','h2','h3','h4','h5','h6','li','blockquote','hr','br','tr'].includes(n.name)) s+='\n\n';
