@@ -91,7 +91,7 @@ Astro component styles are scoped with an attribute, which makes them more speci
 
 Shared palette variables control page backgrounds, prose, headings, secondary text, borders, code backgrounds and focus outlines. Article/archive cards, bookmarks, downloads, disclosures, campaign navigation and consent controls use those colors.
 
-Text over cover photographs and banners remains white, and the image viewer keeps its dark overlay. Blue/yellow callouts and green/yellow/red consent choices keep their meanings. The People directory keeps its own palette. External embedded players control their own appearance. The local email renderer uses its own palette and does not follow skins. Recent-post cards under an article show posts from every campaign in the article's skin.
+Text over cover photographs and banners remains white, and the image viewer keeps its dark overlay. Blue/yellow callouts and green/yellow/red consent choices keep their meanings. The People directory keeps its own palette. External embedded players control their own appearance. The local email renderer uses its own palette with a neutral grey accent and does not follow skins. Recent-post cards under an article show posts from every campaign in the article's skin.
 
 ## Review before publishing
 
