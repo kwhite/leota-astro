@@ -41,3 +41,10 @@ test('each test invocation sends afresh while table sends stay deduplicated',asy
   assert.equal(calls,3);
  } finally {await fs.rm(folder,{recursive:true,force:true});}
 });
+test('score case files become labelled rows instead of run-together text',()=>{
+ const m=renderEmail('<h1 class="article-title">Score</h1><section class="leota-content"><section class="case-file"><header><h2 class="case-file-title">Case File</h2><span class="case-file-stamp">Messy</span></header><div class="case-file-part"><p class="case-file-kicker">I · The Job</p><dl class="case-file-facts"><dt>Target</dt><dd><strong>Vault</strong></dd><dt>Crew</dt><dd><ul class="case-file-chips"><li><a href="/crew/#a">Ada</a></li><li>Bo</li></ul></dd></dl></div><div class="case-file-part"><p class="case-file-kicker">III · Payoff</p><dl class="case-file-cells"><div><dt>Heat</dt><dd class="case-file-big">+5</dd><dd class="case-file-note">reduced −2</dd></div></dl><p class="case-file-label">Faction status</p><ul class="case-file-factions"><li><span class="case-file-faction-name">Wraiths</span><span class="case-file-delta">−1</span><span class="case-file-now">now −1</span><span class="case-file-why">Framed.</span></li></ul></div></section><p>Story</p></section>','https://example.com/score/');
+ assert.match(m.html,/<th scope="row"[^>]*>Target<\/th><td[^>]*><strong[^>]*>Vault<\/strong><\/td>/);
+ assert.match(m.html,/>Ada<\/a>, Bo<\/td>/);
+ assert.match(m.text,/Target: Vault/); assert.match(m.text,/Heat: \+5\s*\nreduced −2/); assert.match(m.text,/Wraiths: −1 \(now −1\)\s*\nFramed\./);
+ assert.doesNotMatch(m.html,/<dl|<dt|<dd/);
+});
