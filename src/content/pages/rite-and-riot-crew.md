@@ -3,7 +3,7 @@ title: "Rite & Riot: Crew"
 description: "The scoundrels of the crew: who they are, what they're good at, and who they owe."
 campaign: rite-and-riot
 template: crew
-image: /assets/images/2026/11/doskvol-preview.jpg
+cover: /assets/images/2026/12/doskvol-cover.png
 campaignSection: crew
 # The characters come from src/content/characters/ (any with rite-and-riot in `campaigns`).
 crew:

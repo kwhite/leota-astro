@@ -32,6 +32,10 @@ const slug = (text: string) => text.toLowerCase().normalize('NFKD').replace(/[̀
 const title = (action: string) => action.charAt(0).toUpperCase() + action.slice(1);
 const rating = (c: Character, action: Action) => c.actions[action] ?? 0;
 const dots = (n: number) => [1, 2, 3, 4].map(i => i <= n);
+// Bio paragraphs: split on blank lines, escape HTML, then allow **bold** and *italic*.
+const escapeHtml = (text: string) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const paragraphs = (text: string | null) => (text ?? '').split(/\n\s*\n/).map(p => p.trim()).filter(Boolean)
+    .map(p => escapeHtml(p).replace(/\s*\n\s*/g, ' ').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>'));
 
 // Friends and rivals link to their dossier when the campaign's Scoundrels page shows them.
 const dossierNames = new Set((scoundrels?.data.scoundrels ?? []).filter(e => !e.hidden).map(e => e.name));
@@ -65,7 +69,7 @@ const cards = sorted.map((c, i) => {
         c, num, name: callName(c), id: `crew-${slug(callName(c))}`, image: c.image ? getAssetUrl(c.image) : null,
         kicker: [c.playbook, c.player, c.draft ? 'Draft' : null].filter(Boolean).join(' · '),
         tagline: TAGLINES[c.playbook], blurb: c.concept ?? TAGLINES[c.playbook],
-        meta: `Dossier · No. ${num} · ${c.playbook}`, attributes, top, ties, facts,
+        meta: `Dossier · No. ${num} · ${c.playbook}`, attributes, top, ties, facts, bio: paragraphs(c.bio),
     };
 });
 
@@ -173,6 +177,11 @@ const cardSizes = 'auto, (max-width: 560px) 100vw, (max-width: 1100px) 50vw, 300
                                     </span>
                                 )}
                             </figure>
+                            {card.image && (
+                                <a class="cr-label cr-d-full" href={card.image} target="_blank" rel="noopener" aria-label={`View full portrait of ${card.name} (opens in a new tab)`}>
+                                    View full portrait <span aria-hidden="true">↗</span>
+                                </a>
+                            )}
                             <section class="cr-d-ties" aria-labelledby={`${card.id}-ties`}>
                                 <h3 class="cr-label cr-d-h3" id={`${card.id}-ties`}>Friend &amp; Rival</h3>
                                 {card.ties.length === 0 && <p class="cr-pending">Not chosen yet.</p>}
@@ -194,6 +203,12 @@ const cardSizes = 'auto, (max-width: 560px) 100vw, (max-width: 1100px) 50vw, 300
                                 <h2 class="cr-d-name" id="cr-dossier-title">{card.name}</h2>
                                 {card.c.concept && <p class="cr-d-blurb">{card.c.concept}</p>}
                             </div>
+                            {card.bio.length > 0 && (
+                                <section class="cr-d-bio" aria-labelledby={`${card.id}-bio`}>
+                                    <h3 class="cr-label cr-d-h3" id={`${card.id}-bio`}>Bio</h3>
+                                    {card.bio.map(p => <p set:html={p} />)}
+                                </section>
+                            )}
                             <dl class="cr-d-facts">
                                 {card.facts.map(f => (
                                     <>
@@ -438,6 +453,10 @@ const cardSizes = 'auto, (max-width: 560px) 100vw, (max-width: 1100px) 50vw, 300
     .cr-d-side { flex: 1 1 300px; max-width: 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
     .cr-d-portrait { position: relative; margin: 0; aspect-ratio: 2 / 3; overflow: hidden; background: var(--color-panel-hover); border: 1px solid var(--color-border); }
     .cr-d-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; animation: cr-develop 1.6s var(--cr-ease); }
+    .cr.cr a.cr-d-full { align-self: flex-end; margin-top: -12px; font-size: 1.1rem; color: var(--color-secondary-text); text-decoration: underline; text-underline-offset: .2em; }
+    .cr.cr a.cr-d-full:hover { color: var(--color-heading); }
+    .cr-d-bio { display: flex; flex-direction: column; gap: 12px; }
+    .cr-d-bio p { margin: 0; font-family: var(--font-body), Georgia, serif; font-size: 1.8rem; line-height: 1.65; color: var(--color-text); }
     .cr-d-ties { display: flex; flex-direction: column; gap: 10px; }
     .cr.cr .cr-d-h3 { margin: 0; font-weight: 600; letter-spacing: .18em; }
     .cr-tie { display: flex; align-items: center; gap: 12px; padding: 12px 14px; background: var(--color-panel); border: 1px solid var(--color-border); }

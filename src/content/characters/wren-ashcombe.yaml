@@ -16,4 +16,4 @@ abilities:
   - name: Ghost Mind
     text: Always aware of supernatural entities nearby. +1d whenever she gathers information about the supernatural, by any means.
 friend: { name: Quellyn, title: Witch }
-rival: { name: Flint, title: Spirit Trafficker }
+rival: { name: Lord Scurlock, title: Occult Collector }

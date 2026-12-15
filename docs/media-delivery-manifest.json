@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 741061094,
-  "deliveryBytes": 173674103,
-  "variantBytes": 202766922,
+  "sourceBytes": 742720538,
+  "deliveryBytes": 173593195,
+  "variantBytes": 202970236,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -28476,8 +28476,7 @@
       "status": "retained",
       "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
       "usedIn": [
-        "src/components/CriminalDossier.astro",
-        "src/pages/survey/criminal-dossier.astro"
+        "src/components/CriminalDossier.astro"
       ],
       "variants": [
         {
@@ -28747,90 +28746,6 @@
       ]
     },
     {
-      "source": "/assets/images/2026/11/doskvol-preview.jpg",
-      "delivery": "/assets/images/2026/11/doskvol-preview.jpg",
-      "sourceSha256": "6dc5a808dcc079a3b64201107f944bf17aa1649293e8c9a5c6f0f01403883eee",
-      "deliverySha256": "6dc5a808dcc079a3b64201107f944bf17aa1649293e8c9a5c6f0f01403883eee",
-      "sourceBytes": 288492,
-      "deliveryBytes": 288492,
-      "dimensions": [
-        1329,
-        748
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": null,
-      "status": "retained",
-      "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
-      "usedIn": [
-        "src/content/pages/rite-and-riot-crew.md",
-        "src/content/pages/rite-and-riot-scoundrels.md",
-        "src/content/pages/rite-and-riot.md"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/11/doskvol-preview.w320.webp",
-          "deliverySha256": "1bc2e543fe86ed5a9ff615a9b1a97783459428f52a22b2ca1d38bd4ad8129b79",
-          "deliveryBytes": 8010,
-          "dimensions": [
-            320,
-            180
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/11/doskvol-preview.w640.webp",
-          "deliverySha256": "5e01767abe5cea03edb05a480ea83994756c5c0c4149846a1034d86b94fe4747",
-          "deliveryBytes": 21518,
-          "dimensions": [
-            640,
-            360
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/11/doskvol-preview.w960.webp",
-          "deliverySha256": "6107b0e1dbaeb0090a4d1f6b761a02beb466f2ff19754cbcfcd4d37e9a5497cc",
-          "deliveryBytes": 38928,
-          "dimensions": [
-            960,
-            540
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/11/doskvol-preview.w1280.webp",
-          "deliverySha256": "6ad2ae9950bd00a725660a9a58e5c6dfcc5b909ebed13d173bb980ddd172deb0",
-          "deliveryBytes": 59656,
-          "dimensions": [
-            1280,
-            720
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
       "source": "/assets/images/2026/11/eckerd.png",
       "delivery": "/assets/images/2026/11/eckerd.webp",
       "sourceSha256": "51cede91802a4a948775c5c14c9b7be1a4feab94f4a32e723f5ee9a0b0a6dadf",
@@ -28997,7 +28912,6 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/rite-and-riot-scoundrels.md",
         "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
@@ -30649,10 +30563,16 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
+        "src/content/pages/rite-and-riot-crew.md",
+        "src/content/pages/rite-and-riot-resources.mdx",
+        "src/content/pages/rite-and-riot-scoundrels.md",
+        "src/content/pages/rite-and-riot.md",
         "src/content/pages/the-jacks-crew.md",
+        "src/content/pages/the-jacks-resources.mdx",
         "src/content/pages/the-jacks-scoundrels.md",
         "src/content/pages/the-jacks.md",
-        "src/content/tags/the-jacks.json"
+        "src/content/tags/the-jacks.json",
+        "src/pages/survey/criminal-dossier.astro"
       ],
       "variants": [
         {
@@ -30953,6 +30873,78 @@
           "dimensions": [
             1280,
             720
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/scurlock.png",
+      "delivery": "/assets/images/2026/12/scurlock.webp",
+      "sourceSha256": "ff0ca83877e63d464eb470c65b132880e5c3aea3c2baa90462424a38773632ad",
+      "deliverySha256": "857dd5ad68c2fa82f63a3a323f4c6cd7f569a0c14a1700f6ee7b34808aad99f8",
+      "sourceBytes": 1947936,
+      "deliveryBytes": 207584,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/rite-and-riot-scoundrels.md"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/scurlock.w320.webp",
+          "deliverySha256": "041fe67c10b3e158bfd3ce53ae1ad59766e68c47f56122f1f980fbf05e1a34a8",
+          "deliveryBytes": 35060,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/scurlock.w640.webp",
+          "deliverySha256": "11ee3df5990eca8d9849f478cc5feb817c54f6999a9ff2e57d364c980fe774c5",
+          "deliveryBytes": 102196,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/scurlock.w960.webp",
+          "deliverySha256": "8e8f68d4e652864996a70cfc1345c09048cd296ecd6b6aba93f12d138e51ee50",
+          "deliveryBytes": 194170,
+          "dimensions": [
+            960,
+            1440
           ],
           "settings": {
             "encoder": "cwebp",
