@@ -5,7 +5,7 @@ campaigns: [rite-and-riot]
 player: Skye
 image: /assets/images/2026/11/thea.png
 draft: false
-concept: A restorer and broker of arcane antiquities who makes inks and coatings that reveal what the ghost field has left behind, or cover it again before the wrong person sees.
+concept: An accomplished restorer of arcane antiquities and purveyor of alchemical solutions with a fascination for the occult.
 personality: Reckless, eccentric, irreverent
 heritage: Akoros · South Point Traders
 background: Academic · Former spectrology student turned occult materials specialist
@@ -17,3 +17,5 @@ abilities:
     text: +1 result level when inventing or crafting something alchemical. Her starting formula is Ghostglass Varnish, a clear coat that makes old spirit traces visible under electroplasmic light.
 friend: { name: Riven, title: Chemist }
 rival: { name: Slate, title: Gang leader }
+bio: |
+  Varnish left her family of restoration and repair craftsmen in South Point to pursue her passion for the occult and the supernatural at the prestigious Doskvol University. After a mysterious accident left three of her colleagues dead, Varnish was discreetly removed from the school. She assumed an alias and went underground and back to her roots, handling arcane artifacts and alchemical solutions with maximal skill and minimal questions.

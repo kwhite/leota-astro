@@ -3,10 +3,10 @@ title: "Rite & Riot"
 description: "A Blades in the Dark one-shot."
 campaign: rite-and-riot
 campaignSection: overview
-image: /assets/images/2026/11/doskvol-preview.jpg
+cover: /assets/images/2026/12/doskvol-cover.png
 ---
 
-<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/0RmUjJteEkkF5kKdhEfwNe?utm_source=generator&si=2b6b4e49466e4ee9" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/2KJW6SWq5qINaOGAoFbejT?utm_source=generator&si=637331e0d6964837" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 Welcome to Doskvol, a Victorian-era city of perpetual night, where electric lights illuminate cobblestone streets, gondolas navigate winding canals, and fortunes are made and lost behind the doors of elegant townhouses.
 

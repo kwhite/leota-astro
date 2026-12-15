@@ -55,3 +55,12 @@ Added 2026-11-22. One Crew page per Blades campaign, next to its Scoundrels page
 - Hop-To and Luna Matahari play in both campaigns (pilot is the warm-up for the one-shot). Jackie and Scott will too, once their sheets exist.
 - Look and portraits for everyone.
 - `scripts/prepare-media.py` now also scans `.yaml`/`.yml` files, so portraits referenced in character files get prepared and uploaded.
+
+## Bios, portraits and resources (2026-12-14)
+
+- `bio` on a character file shows as a "Bio" section in the dossier, under the concept (see `_README.md`).
+- When a character has an `image`, the dossier shows a small "View full portrait ↗" link under it (new tab).
+- Resources pages: `/rite-and-riot-resources/` and `/the-jacks-resources/` (each a short `.mdx` in `src/content/pages/`
+  with its own intro, plus a route in `src/pages/`). Both import the shared body, `src/content/pages/_blades-resources.mdx`,
+  so edit that file once to change both. The body links to the free official rules and sheets on bladesinthedark.com rather than re-hosting them. The Doskvol District
+  Maps are a paid Evil Hat product, not part of the free downloads, so they aren't on the (public) page.

@@ -122,7 +122,7 @@ const pages = defineCollection({
     // Pages without one are built by their own hand-written file in src/pages/.
     template: z.enum(['scoundrels', 'crew']).optional(),
     campaign: z.enum(campaignIds).default('city-of-mist'),
-    campaignSection: z.enum(['overview', 'rules', 'neighborhoods', 'people', 'gazette', 'cast', 'crew', 'scoundrels']).optional(),
+    campaignSection: z.enum(['overview', 'rules', 'neighborhoods', 'people', 'gazette', 'cast', 'crew', 'scoundrels', 'resources']).optional(),
     // Crew page (template: crew): the crew sheet facts. Leave a field null until it's decided.
     crew: z.object({
       type: z.string().nullable().default(null),
@@ -190,6 +190,9 @@ const characters = defineCollection({
     background: z.string().nullable().default(null),
     vice: z.string().nullable().default(null),
     look: z.string().nullable().default(null),
+    // A short bio in the character's dossier. Blank lines separate paragraphs; *italic* and
+    // **bold** work. Shared by every campaign the character plays in.
+    bio: z.string().nullable().default(null),
     // Total rating per action: the playbook's starting dots plus the points assigned.
     actions: z.partialRecord(z.enum(ACTIONS), z.number().int().min(0).max(4)).default({}),
     // Shown under the action ratings, e.g. when only the starting dots are known.

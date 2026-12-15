@@ -3,7 +3,7 @@ title: "Rite & Riot: Scoundrels"
 description: "Friends, rivals and faction contacts: the people who owe the crew, the people the crew owes, and the ones who would sell everyone out for the right price."
 campaign: rite-and-riot
 template: scoundrels
-image: /assets/images/2026/11/doskvol-preview.jpg
+cover: /assets/images/2026/12/doskvol-cover.png
 campaignSection: scoundrels
 # Card order on the page is alphabetical by headline (faction name for factions,
 # ignoring a leading "The"); the order here doesn't matter. Portraits are 2:3.
@@ -135,7 +135,7 @@ scoundrels:
     teaser: "An elusive network of masked thieves and spies, as protective of their identities as they are adept at uncovering secrets."
     status: 0
     name: "Slate"
-    description: "A sophisticated gentleman, daring in his exploits and guarded in his affairs."
+    description: "Sophisticated and daring, Slate guards many secrets. One of them is what truly happened during Varnish's ill-fated experiment that left someone close to him dead."
     district: "Silkshore"
     image: /assets/images/2026/11/slate.png
     width: 1024
@@ -180,12 +180,12 @@ scoundrels:
     width: 1024
     height: 1536
   - kind: rival
-    name: "Flint"
-    title: "Spirit Trafficker"
+    name: "Lord Scurlock"
+    title: "Occult Collector"
     of: "Songbird"
-    description: "A calculating black-market merchant whose inventory includes the restless dead."
+    description: "An ancient and reclusive aristocrat whose wealth and influence reach deep into Doskvol’s occult underworld."
     district: "Six Towers"
-    image: /assets/images/2026/11/flint.png
+    image: /assets/images/2026/12/scurlock.png
     width: 1024
     height: 1536
   - kind: friend
@@ -202,7 +202,7 @@ scoundrels:
     name: "Riven"
     title: "Chemist"
     of: "Varnish"
-    description: "A gifted young chemist whose considerable talents are rivaled by a talent for holding grudges."
+    description: "An ambitious and gifted young chemist who believes knowledge requires sacrifice."
     district: "Charterhall"
     image: /assets/images/2026/11/riven2.png
     width: 1024

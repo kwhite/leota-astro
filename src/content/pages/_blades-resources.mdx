@@ -1,0 +1,76 @@
+{/* Shared body of the Blades in the Dark Resources pages (Rite & Riot, The Jacks). The leading
+    underscore keeps it out of the pages collection; each campaign's page imports it and writes its own intro.
+    Props: crewPage, the URL of that campaign's Crew page. */}
+
+import LinkPreview from '../../components/LinkPreview.astro';
+import FileDownload from '../../components/FileDownload.astro';
+import Callout from '../../components/Callout.astro';
+
+## Start here
+
+<LinkPreview
+  url="https://bladesinthedark.com/basics"
+  title="The Basics"
+  description="What Blades in the Dark is, what the players and GM do, and how a session runs. The best five-minute read if you've never played."
+  author="Blades in the Dark rules"
+/>
+
+<FileDownload
+  file="https://bladesinthedark.com/sites/default/files/sheets/blades_core_playsheets.pdf"
+  title="Core Play Sheets"
+  caption="One-page cheat sheets for the core rolls. If you print one thing, print this."
+  filename="blades_core_playsheets.pdf"
+/>
+
+## How the dice work
+
+Two pages cover most of what happens during a score:
+
+- [The Action Roll](https://bladesinthedark.com/action-roll): picking an action, position and effect, and what a 6, a 4/5 or a 1–3 means.
+- [Stress & Trauma](https://bladesinthedark.com/stress-trauma): how you push yourself and shrug off bad outcomes, and what it costs you.
+
+When you want more, the [full rules](https://bladesinthedark.com/basics) are free online. [Teamwork](https://bladesinthedark.com/teamwork), [Planning & Engagement](https://bladesinthedark.com/planning-engagement) and [Progress Clocks](https://bladesinthedark.com/progress-clocks) are good next reads.
+
+## Your sheets
+
+We're a **Shadows** crew: thieves, spies and saboteurs. Your character is already on the <a href={props.crewPage}>Crew page</a>; here's the blank sheet for your playbook if you want to see the whole thing.
+
+<FileDownload
+  file="https://bladesinthedark.com/sites/default/files/sheets/blades_sheets_v8_2_Shadows.pdf"
+  title="Crew Sheet: Shadows"
+  caption="Our crew's playbook: abilities, upgrades and claims."
+  filename="blades_sheets_v8_2_Shadows.pdf"
+/>
+
+Character playbooks:
+[Cutter](https://bladesinthedark.com/sites/default/files/sheets/blades_sheets_v8_2_Cutter.pdf) ·
+[Hound](https://bladesinthedark.com/sites/default/files/sheets/blades_sheets_v8_2_Hound.pdf) ·
+[Leech](https://bladesinthedark.com/sites/default/files/sheets/blades_sheets_v8_2_Leech.pdf) ·
+[Lurk](https://bladesinthedark.com/sites/default/files/sheets/blades_sheets_v8_2_Lurk.pdf) ·
+[Slide](https://bladesinthedark.com/sites/default/files/sheets/blades_sheets_v8_2_Slide.pdf) ·
+[Spider](https://bladesinthedark.com/sites/default/files/sheets/blades_sheets_v8_2_Spider.pdf) ·
+[Whisper](https://bladesinthedark.com/sites/default/files/sheets/blades_sheets_v8_2_Whisper.pdf)
+
+## The city
+
+<FileDownload
+  file="https://bladesinthedark.com/sites/default/files/blades_playerkit_v8_2.pdf"
+  title="Player's Kit"
+  caption="Every sheet in one file, plus a map of Doskvol and the Shattered Isles, the factions, and rules reference pages."
+  filename="blades_playerkit_v8_2.pdf"
+/>
+
+<FileDownload
+  file="https://bladesinthedark.com/sites/default/files/sheets/blades_sheets_v8_2_Factions.pdf"
+  title="Factions of Doskvol"
+  caption="Who runs the city, from the Bluecoats to the Lampblacks. We're starting in Silkshore."
+  filename="blades_sheets_v8_2_Factions.pdf"
+/>
+
+{/* Files you host yourself: put the PDF in public's assets/files/YYYY/MM folder, run pnpm media:prepare
+    and pnpm media:upload, then add a FileDownload card with file set to its path (starting with a slash),
+    plus title, caption and size. See src/content/posts/play-it-again.mdx for examples. */}
+
+<Callout color="yellow" emoji="🕯️">
+All of these come free from the [Blades in the Dark downloads page](https://bladesinthedark.com/downloads). If you love the game, [buy the book](https://bladesinthedark.com/greetings-scoundrel): it's where the rest of Doskvol lives.
+</Callout>
