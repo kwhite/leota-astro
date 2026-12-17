@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 754102211,
-  "deliveryBytes": 175487271,
-  "variantBytes": 205774548,
+  "sourceBytes": 756531952,
+  "deliveryBytes": 175887877,
+  "variantBytes": 206344218,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -28409,6 +28409,7 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
+        "src/content/pages/rite-and-riot-scoundrels.md",
         "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
@@ -31464,6 +31465,78 @@
           "dimensions": [
             1280,
             721
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/viktor.png",
+      "delivery": "/assets/images/2026/12/viktor.webp",
+      "sourceSha256": "8bcd099f652c59d6d25c4d35912f9d36bc0e59ca0e187d4fe2cfb63ec429d045",
+      "deliverySha256": "fe6b1975372c4b82e0fa775fa25c7626fb62823e46c512c822f437573356dd2d",
+      "sourceBytes": 2429741,
+      "deliveryBytes": 400606,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/rite-and-riot-scoundrels.md"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/viktor.w320.webp",
+          "deliverySha256": "8aa017a5abffd7eb708513a423be8f3b02bc653c97b6cef275c447e724321ca9",
+          "deliveryBytes": 48216,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/viktor.w640.webp",
+          "deliverySha256": "7f7bc204d74812609d6e65b3c8b7e7e1d9750ddee24acc6d8632e4b9b7b1dec7",
+          "deliveryBytes": 171724,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/viktor.w960.webp",
+          "deliverySha256": "50995331aa11bb2933b9d137470c174630a145de69035ea2790bd01748cdb8cd",
+          "deliveryBytes": 349730,
+          "dimensions": [
+            960,
+            1440
           ],
           "settings": {
             "encoder": "cwebp",
