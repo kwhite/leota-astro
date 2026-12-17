@@ -1,0 +1,22 @@
+# Draft by Kat (GM) from Molly's Criminal Dossier answers; Molly asked for a fully built character.
+name: Linnet Ashcombe
+alias: Birdie
+playbook: Whisper
+campaigns: [rite-and-riot]
+player: Molly
+image: /assets/images/2026/12/birdie.png
+draft: false
+concept: Top of her Spectrology class until her mentor branded her a thief. Now she lends her ghost-sense to anyone who can offer coin and a roof.
+personality: Charming, loyal, eccentric
+heritage: Akoros
+background: Academic · Spectrology
+vice: Stupor · Hayden “Duke” Fordlow, The Hours in Silkshore
+look: Suit and vest, round spectacles, a satchel of annotated ghost-field charts
+actions: { attune: 2, study: 2, survey: 1, consort: 2 }
+abilities:
+  - name: Ghost Mind
+    text: Always aware of supernatural entities nearby. +1d whenever she gathers information about the supernatural, by any means.
+friend: { name: Quellyn, title: Witch }
+rival: { name: Lord Scurlock, title: Occult Collector }
+bio: |
+  Bookish but friendly, Linnet graduated top of her Spectrology class at Doskvol University. Her life took a sudden turn when her mentor, Lord Scurlock, accused her of stealing from his personal collection, destroying both her reputation and her career. Linnet adopted an alias and now uses her occult talents and sharp senses to benefit whoever is willing to throw shelter and coin her way.

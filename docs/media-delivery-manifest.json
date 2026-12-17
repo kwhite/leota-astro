@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 742720538,
-  "deliveryBytes": 173593195,
-  "variantBytes": 202970236,
+  "sourceBytes": 754102211,
+  "deliveryBytes": 175487271,
+  "variantBytes": 205774548,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -30542,6 +30542,150 @@
       ]
     },
     {
+      "source": "/assets/images/2026/12/ante.png",
+      "delivery": "/assets/images/2026/12/ante.webp",
+      "sourceSha256": "bae7db291d4934eeac0132fdfa18b54deaf9081e26f4b4580e5ef81d0e14545c",
+      "deliverySha256": "6bd052f885b2afcc252f97a7c46077452a9ce7339996b3919572cf9b84788276",
+      "sourceBytes": 2026660,
+      "deliveryBytes": 266330,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/characters/ante.yaml"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/ante.w320.webp",
+          "deliverySha256": "6ce5acf01c10b44028db55cb246b48002ba24d700e688940522697770a222a1d",
+          "deliveryBytes": 46100,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/ante.w640.webp",
+          "deliverySha256": "fe13c08c7891148c5fe3e0d2f0b360e999a1aba206452544f7060579a4ccac67",
+          "deliveryBytes": 139400,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/ante.w960.webp",
+          "deliverySha256": "2b42d71e09ccc9f1de2c7c79d62b9a371f85ad9fe3d71fafde82b8fa5da9310f",
+          "deliveryBytes": 234022,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/birdie.png",
+      "delivery": "/assets/images/2026/12/birdie.webp",
+      "sourceSha256": "8fdf47c0124827ad66b22baa9639ff7c5cf5f9956351726e3a563a147c15b2cb",
+      "deliverySha256": "e504835c437aa2e65ef1f7e62a01b0753c7aed68131c8065e6a64a57175c4a9f",
+      "sourceBytes": 2354400,
+      "deliveryBytes": 395894,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/characters/linnet-ashcombe.yaml"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/birdie.w320.webp",
+          "deliverySha256": "f2dacf0b08b28aa3672fff6f1be3d415b8f079a437cd59d55179146b4a497b45",
+          "deliveryBytes": 47600,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/birdie.w640.webp",
+          "deliverySha256": "f3cd188e9087edbfa95a405c03c69d9b028ae6e6bc242b6189b60d8448815cd2",
+          "deliveryBytes": 171724,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/birdie.w960.webp",
+          "deliverySha256": "73156c541c370c737348b66d1ec97ebdd3ba761e3815e338937c8220aaea602b",
+          "deliveryBytes": 346368,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
       "source": "/assets/images/2026/12/doskvol-cover.png",
       "delivery": "/assets/images/2026/12/doskvol-cover.webp",
       "sourceSha256": "98b656df466cf797bae50caf9913de82dbaa4b87d6b2ca1f53871bf080f5478b",
@@ -30710,6 +30854,150 @@
       ]
     },
     {
+      "source": "/assets/images/2026/12/harker.png",
+      "delivery": "/assets/images/2026/12/harker.webp",
+      "sourceSha256": "fbf08ae5041017b4e3ff221bd398925bde8a41532abdc583e18f4085df64c65b",
+      "deliverySha256": "72056b86c6cc3e92d1ba4f97734a276e3ed772f89a3bd74c19c8e0cc47aff090",
+      "sourceBytes": 2213740,
+      "deliveryBytes": 358132,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/rite-and-riot-scoundrels.md"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/harker.w320.webp",
+          "deliverySha256": "de16b824322dfd95382441a904fc06dee972a3b06efb90a997a3333746e813d3",
+          "deliveryBytes": 46776,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/harker.w640.webp",
+          "deliverySha256": "038998b7b414bbbc98d07d7d30601bb2597d63851169a3589b32191c6c7fc267",
+          "deliveryBytes": 157482,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/harker.w960.webp",
+          "deliverySha256": "751444133708cfd3b4b19d025e009e4b2df3e1b49d1b7ddd2257c0b4eaa99aaf",
+          "deliveryBytes": 306496,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/jeandeluc.png",
+      "delivery": "/assets/images/2026/12/jeandeluc.webp",
+      "sourceSha256": "d1b75e1af275e7520e69d2682f42b54f272f4ed31fc785114247acb5f0dd959e",
+      "deliverySha256": "e2440e435e78e2b805085624f4d5f4876441e02e77de3a0ad2f7892efeeefaa6",
+      "sourceBytes": 2171462,
+      "deliveryBytes": 352864,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/characters/jean-de-luc.yaml"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/jeandeluc.w320.webp",
+          "deliverySha256": "8d55acf7c4a4052a7a4fe5d61e82189d576ae21843ac85790d888a57eae78127",
+          "deliveryBytes": 57950,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/jeandeluc.w640.webp",
+          "deliverySha256": "cf6eb56537c638b111232664fd5d4f88f6ba62845a9470bcecc2f95923d0cdd5",
+          "deliveryBytes": 176346,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/jeandeluc.w960.webp",
+          "deliverySha256": "072b520254cc10b6a902c1aa8e2a594c72412eb42b6be53c55d90f5a18146a67",
+          "deliveryBytes": 321202,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
       "source": "/assets/images/2026/12/john-william.png",
       "delivery": "/assets/images/2026/12/john-william.webp",
       "sourceSha256": "03024d5fd8d866d3884e5a3b4b598c2f3cad1e76d1a4eeee2a4e4fab79f052b8",
@@ -30786,6 +31074,78 @@
           "dimensions": [
             1280,
             720
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/raffello.png",
+      "delivery": "/assets/images/2026/12/raffello.webp",
+      "sourceSha256": "1b4e1ad61c9b1175fe922880a9b3a5adea4ceb90304825f1db265859c6db5dcd",
+      "deliverySha256": "d84193b3dfe0a82eb6a7033cd3780215ae9c535ea4c00f04beae84a1e302a3d8",
+      "sourceBytes": 2615411,
+      "deliveryBytes": 520856,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/rite-and-riot-scoundrels.md"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/raffello.w320.webp",
+          "deliverySha256": "73398de768470b58f4b22922fa776e6d9aa9bc3af118b55edaa130c54c047c2c",
+          "deliveryBytes": 63058,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/raffello.w640.webp",
+          "deliverySha256": "a22c69add411c2e0349ba24fe9a0e25aa6090b6ee5633fe50d6dc1ad81da3ba9",
+          "deliveryBytes": 231280,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/raffello.w960.webp",
+          "deliverySha256": "20d0b51a4ad266bbddb1570de1889dc462a65e37d0f91e97d68951deca026510",
+          "deliveryBytes": 458508,
+          "dimensions": [
+            960,
+            1440
           ],
           "settings": {
             "encoder": "cwebp",

@@ -92,7 +92,6 @@ scoundrels:
     relationships:
       - { kind: friend, of: "Luna" }
       - { kind: friend, of: "Ante" }
-      - { kind: vice, of: "Ante" }
     description: "A quick-witted tavern keeper with a generous ear and an excellent memory for gossip."
     district: "Silkshore"
     image: /assets/images/2026/11/klyra.png
@@ -173,7 +172,7 @@ scoundrels:
   - kind: friend
     name: "Quellyn"
     title: "Witch"
-    of: "Songbird"
+    of: "Birdie"
     description: "An accomplished healer and occult practitioner wanted by the Spirit Wardens."
     district: "Six Towers"
     image: /assets/images/2026/11/quellyn.png
@@ -182,10 +181,28 @@ scoundrels:
   - kind: rival
     name: "Lord Scurlock"
     title: "Occult Collector"
-    of: "Songbird"
+    of: "Birdie"
     description: "An ancient and reclusive aristocrat whose wealth and influence reach deep into Doskvol’s occult underworld."
     district: "Six Towers"
     image: /assets/images/2026/12/scurlock.png
+    width: 1024
+    height: 1536
+  - kind: rival
+    name: "Raffello"
+    title: "Painter"
+    of: "Jean De Luc"
+    description: "A celebrated painter who moves in the city’s most rarefied circles, as passionate about fine antiques as he is about art."
+    district: "Brightstone"
+    image: /assets/images/2026/12/raffello.png
+    width: 1024
+    height: 1536
+  - kind: rival
+    name: "Harker"
+    title: "Jailbird"
+    of: "Ante"
+    description: "A smooth-talking hustler fresh out of Ironhook, with a long memory and a score to settle."
+    district: "Crow’s Foot"
+    image: /assets/images/2026/12/harker.png
     width: 1024
     height: 1536
   - kind: friend

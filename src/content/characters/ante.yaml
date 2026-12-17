@@ -3,16 +3,21 @@ alias: Ante
 playbook: Slide
 campaigns: [rite-and-riot]
 player: Kaki
-draft: true
-concept: A Silkshore cardsharp who used to bid with the auction house’s money. She quit after winning a lot she was only meant to bid up. Now she watches the bidders more closely than the merchandise.
+image: /assets/images/2026/12/ante.png
+draft: false
+concept: The Nightmarket pickpocket Madame Luna caught, then hired. Now a veteran gambler, she reads the table better than the cards.
 personality: Charming, enigmatic
-heritage: Akoros · Raised behind a secondhand stall in Nightmarket
-background: Underworld · Cardsharp and former auction shill
-vice: Gambling · Klyra’s back-room card table in Silkshore
-look: Impeccable evening clothes with visibly mended cuffs
+heritage: Akoros
+background: Underworld · Hustler
+vice: Gambling · Helene, Silver Stag Casino
+look: Tailored jacket, sharp trousers, subtle jewelry
 actions: { study: 1, finesse: 2, prowl: 1, consort: 1, sway: 2 }
 abilities:
   - name: Like Looking into a Mirror
     text: She knows when someone is lying to her. What they’re hiding is another matter.
 friend: { name: Klyra, title: Tavern Owner }
-rival: { name: Harker, title: Former Bidding Partner }
+rival: { name: Harker, title: Jailbird }
+bio: |
+  Candra was an orphan who learned to pick pockets and run three-card-monte hustles at a very young age. She slept behind a secondhand jewelry stall in Nightmarket. One day she tried to pick the purse of a wealthy looking, flame-haired Wren visiting the shop... and got caught. But instead of turning her in, the woman, named Madame Luna, hired her on the spot. She started working out of Luna's brothel as an information gatherer and con artist, along with a few other young urchins.
+
+  Now a veteran gambler, Candra (or "Ante" to her friends) knows how to pick a mark... and make conversation that's anything but idle.

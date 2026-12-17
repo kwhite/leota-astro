@@ -8,10 +8,12 @@ cover: /assets/images/2026/12/doskvol-cover.png
 
 <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/2KJW6SWq5qINaOGAoFbejT?utm_source=generator&si=637331e0d6964837" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
-Welcome to Doskvol, a Victorian-era city of perpetual night, where electric lights illuminate cobblestone streets, gondolas navigate winding canals, and fortunes are made and lost behind the doors of elegant townhouses.
+Welcome to Doskvol. The sun went out centuries ago, and the city never bothered to mourn it. Electric lamps buzz over wet cobblestones, gondolas slide through black canals, and fortunes change hands behind townhouse doors, usually at knifepoint.
 
-Imagine a haunted industrial world of steam engines, clockwork, alchemy and strange electrical devices. Electroplasm, refined from the blood of monstrous leviathans, powers much of the city’s remarkable technology. Ghosts are real, the invisible ghost field overlaps the physical world, and occult specialists can interact with forces most sensible people avoid.
+The city runs on electroplasm, wrung from the blood of leviathans hauled out of a demon-haunted sea. Ghosts are real, and the dead don’t stay quiet unless someone pays the Spirit Wardens to burn them. Sensible people keep clear of the occult. You aren’t sensible people.
 
-You’re members of an up-and-coming criminal crew operating out of Silkshore, a district of artists, entertainers and questionable establishments. Your lair, the shuttered Clermont Lyric Opera House, is *officially* closed for safety violations. 
+You’re a new crew in Silkshore, a district of artists, entertainers and establishments that don’t keep receipts. Your lair is the shuttered Clermont Lyric Opera House, *officially* closed for safety violations. Unofficially, it’s yours for as long as you can hold it.
 
-It's time to make a name for yourselves.
+Some of you go back years. Others washed up more recently. It doesn’t much matter now: in Doskvol, the only people you can trust are the ones under this leaky roof.
+
+It’s time to make a name for yourselves.
