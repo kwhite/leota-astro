@@ -237,12 +237,9 @@ scoundrels:
     name: "Viktor Rowan"
     title: "Ministry of Preservation"
     of: "Flint"
-    description: "A son of Rowan House, the fortress-dwelling noble family with loyalists in every corner of the Imperium, Viktor tends the family’s interests from a seat in the Ministry of Preservation."
+    description: "A son of Rowan House, Viktor tends the family’s interests from a seat in the Ministry of Preservation."
     district: "Six Towers"
-    # Placeholder image (never shown while hidden). To reveal: add viktor-rowan.png, point this at it,
-    # run media:prepare and media:upload, then remove `hidden`.
-    image: /assets/images/2026/12/doskvol-cover.png
+    image: /assets/images/2026/12/viktor.png
     width: 1024
     height: 1536
-    hidden: true
 ---
