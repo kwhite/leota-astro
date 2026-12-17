@@ -8,7 +8,7 @@ draft: false
 concept: An accomplished restorer of arcane antiquities and purveyor of alchemical solutions with a fascination for the occult.
 personality: Reckless, eccentric, irreverent
 heritage: Akoros · South Point Traders
-background: Academic · Former spectrology student turned occult materials specialist
+background: Academic · Spectrology
 vice: Obligation · Circle of the Flame
 look: Slim and striking, favoring flowing Iruvian silks, soft boots, and wide belts
 actions: { tinker: 2, prowl: 1, wreck: 1, attune: 1, command: 1, consort: 1 }
@@ -18,4 +18,4 @@ abilities:
 friend: { name: Riven, title: Chemist }
 rival: { name: Slate, title: Gang leader }
 bio: |
-  Varnish left her family of restoration and repair craftsmen in South Point to pursue her passion for the occult and the supernatural at the prestigious Doskvol University. After a mysterious accident left three of her colleagues dead, Varnish was discreetly removed from the school. She assumed an alias and went underground and back to her roots, handling arcane artifacts and alchemical solutions with maximal skill and minimal questions.
+  Thea left her family of restoration and repair craftsmen in South Point to pursue her passion for the occult and the supernatural at the prestigious Doskvol University. After a mysterious accident left three of her colleagues dead, Thea was discreetly removed from the school. She assumed an alias and went underground and back to her roots, handling arcane artifacts and alchemical solutions with maximal skill and minimal questions.

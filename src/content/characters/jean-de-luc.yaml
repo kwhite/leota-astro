@@ -2,16 +2,23 @@ name: Jean De Luc
 playbook: Slide
 campaigns: [rite-and-riot]
 player: Egan
-draft: true
+image: /assets/images/2026/12/jean-de-luc.png
+draft: false
 concept: A disgraced aristocrat, portraitist, and occasional impersonator. Jean maintains that forgery is an accusation best made by someone who can tell an original from a good copy. A bad review, on the other hand, is unforgivable.
 personality: Charming, eccentric, irreverent
 heritage: Akoros
-background: Noble · Portrait painter to Doskvol society, before society took offense
-vice: Pleasure · Private viewings and late suppers in Silkshore
-look: A waxed pencil moustache, a velvet coat, and a faint trace of paint on his cuffs
+background: Noble · Artist
+vice: Pleasure · The Veil, Nightmarket
+look: A waxed pencil moustache, a velvet coat, and boundless optimism.
 actions: { finesse: 2, attune: 1, consort: 2, sway: 2 }
 abilities:
   - name: Cloak & Dagger
-    text: +1d to confuse or deflect suspicion when using a disguise or covert misdirection. Throwing off the disguise gives him the initiative.
-friend: { name: Nyryx, title: Courtesan and Former Sitter }
-rival: { name: Raffello, title: Painter and Circle of Flame Member }
+    text: +1d to confuse or deflect suspicion while in disguise or using covert misdirection. Throwing off the disguise seizes the initiative.
+friend: { name: Nyryx, title: Courtesan }
+rival: { name: Raffello, title: Painter }
+bio: |
+  Jean De Luc is a possibly French and definitely deceptive artist. Once a respected painter and member of high society, Jean’s name is now disgraced for charges of larceny, adultery, perjury, forgery, public indecency and fraud. He denies these accusations, rather claiming that his art was too “bold” for aristocracy.
+
+  While he claims his passion for disguise, costumes and theatrics is a necessity to hide from the “debtors, critics and purists”, some wonder if he just likes to cross dress.
+
+  With his money and connections gone but his taste for fine brandy and flashy clothing fully intact, Jean is left with only his wit, his charm, his well oiled pencil mustache and his boundless optimism.

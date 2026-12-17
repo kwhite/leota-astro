@@ -1,19 +1,22 @@
 # Draft by Kat (GM) from Molly's Criminal Dossier answers; Molly asked for a fully built character.
-name: Wren Ashcombe
-alias: Songbird
+name: Linnet Ashcombe
+alias: Birdie
 playbook: Whisper
 campaigns: [rite-and-riot]
 player: Molly
-draft: true
+image: /assets/images/2026/12/birdie.png
+draft: false
 concept: Reads the dead like marginalia and keeps the crew alive mostly by noticing things first. Still owes her old teacher more than tuition.
 personality: Charming, loyal, eccentric
 heritage: Akoros
-background: Academic — dropped out of spectrology at Charterhall when the tuition ran out
-vice: Stupor · laudanum and lamplight in a back booth of a Silkshore tea house
-look: Ink-stained cuffs, borrowed spectacles, a satchel of annotated ghost-field charts
+background: Academic · Spectrology
+vice: Stupor
+look: Suit and vest, round spectacles, a satchel of annotated ghost-field charts
 actions: { attune: 2, study: 2, survey: 1, consort: 2 }
 abilities:
   - name: Ghost Mind
     text: Always aware of supernatural entities nearby. +1d whenever she gathers information about the supernatural, by any means.
 friend: { name: Quellyn, title: Witch }
 rival: { name: Lord Scurlock, title: Occult Collector }
+bio: |
+  Bookish but friendly, Linnet graduated top of her Spectrology class at Doskvol University. Her life took a sudden turn when her mentor, Lord Scurlock, accused her of stealing from his personal collection, destroying both her reputation and her career. Linnet adopted an alias and now uses her occult talents and sharp senses to benefit whoever is willing to throw shelter and coin her way.
