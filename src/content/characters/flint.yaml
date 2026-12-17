@@ -4,7 +4,7 @@ playbook: Hound
 campaigns: [the-jacks, rite-and-riot]
 player: SpeakerScott
 image: /assets/images/2026/12/flint-brace.png
-concept: An exiled heir turned patient Hound, Flint hunts the truth behind his family’s ruin with Brace at his side and a ledger of names whose guilt he once believed he could prove.
+concept: Flint hunts the truth behind his family’s ruin with Brace at his side and a ledger of names whose guilt he once believed he could prove.
 personality: null
 heritage: Akoros
 background: Noble
