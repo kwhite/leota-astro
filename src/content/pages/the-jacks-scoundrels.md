@@ -65,10 +65,12 @@ scoundrels:
     image: /assets/images/2026/11/djera-maha.png
     width: 1024
     height: 1536
-  - kind: rival
+  - kind: npc
     name: "Casta"
     title: "Bounty Hunter"
-    of: "Tide"
+    relationships:
+      - { kind: rival, of: "Tide" }
+      - { kind: friend, of: "Flint" }
     description: "A patient, relentless bounty hunter with an intimate understanding of the art of pursuit."
     district: "Nightmarket"
     image: /assets/images/2026/11/casta.png
@@ -175,6 +177,15 @@ scoundrels:
     description: "A charismatic working-class crime boss with excellent whiskey and an unforgiving sense of loyalty."
     district: "Crow’s Foot"
     image: /assets/images/2026/11/bazso-baz.png
+    width: 1024
+    height: 1536
+  - kind: rival
+    name: "Viktor Rowan"
+    title: "Ministry of Preservation"
+    of: "Flint"
+    description: "A son of Rowan House, Viktor tends the family’s interests from a seat in the Ministry of Preservation."
+    district: "Six Towers"
+    image: /assets/images/2026/12/viktor.png
     width: 1024
     height: 1536
 ---
