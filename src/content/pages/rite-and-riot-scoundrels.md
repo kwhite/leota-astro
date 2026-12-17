@@ -224,4 +224,25 @@ scoundrels:
     image: /assets/images/2026/11/riven2.png
     width: 1024
     height: 1536
+  - kind: friend
+    name: "Casta"
+    title: "Bounty Hunter"
+    of: "Flint"
+    description: "A patient, relentless bounty hunter with an intimate understanding of the art of pursuit."
+    district: "Nightmarket"
+    image: /assets/images/2026/11/casta.png
+    width: 1024
+    height: 1536
+  - kind: rival
+    name: "Viktor Rowan"
+    title: "Ministry of Preservation"
+    of: "Flint"
+    description: "A son of Rowan House, the fortress-dwelling noble family with loyalists in every corner of the Imperium, Viktor tends the family’s interests from a seat in the Ministry of Preservation."
+    district: "Six Towers"
+    # Placeholder image (never shown while hidden). To reveal: add viktor-rowan.png, point this at it,
+    # run media:prepare and media:upload, then remove `hidden`.
+    image: /assets/images/2026/12/doskvol-cover.png
+    width: 1024
+    height: 1536
+    hidden: true
 ---
