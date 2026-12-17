@@ -134,7 +134,7 @@ scoundrels:
     teaser: "An elusive network of masked thieves and spies, as protective of their identities as they are adept at uncovering secrets."
     status: 0
     name: "Slate"
-    description: "Sophisticated and daring, Slate guards many secrets. One of them is what truly happened during Varnish's ill-fated experiment that left someone close to him dead."
+    description: "Sophisticated and daring, Slate guards many secrets. One of them belongs to Varnish."
     district: "Silkshore"
     image: /assets/images/2026/11/slate.png
     width: 1024
