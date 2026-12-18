@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 756531952,
-  "deliveryBytes": 175887877,
-  "variantBytes": 206344218,
+  "sourceBytes": 756514024,
+  "deliveryBytes": 175890771,
+  "variantBytes": 206350132,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -30929,10 +30929,10 @@
     {
       "source": "/assets/images/2026/12/jeandeluc.png",
       "delivery": "/assets/images/2026/12/jeandeluc.webp",
-      "sourceSha256": "d1b75e1af275e7520e69d2682f42b54f272f4ed31fc785114247acb5f0dd959e",
-      "deliverySha256": "e2440e435e78e2b805085624f4d5f4876441e02e77de3a0ad2f7892efeeefaa6",
-      "sourceBytes": 2171462,
-      "deliveryBytes": 352864,
+      "sourceSha256": "923d1978776fcda356df8691b1cc5d60c5bf440bab7b113c01118b20e8e1d6e6",
+      "deliverySha256": "fa273a22e51948318c9f29dc05b91ade198ba375d018cba01b97976909160d98",
+      "sourceBytes": 2153534,
+      "deliveryBytes": 355758,
       "dimensions": [
         1024,
         1536
@@ -30953,8 +30953,8 @@
       "variants": [
         {
           "delivery": "/assets/images/2026/12/jeandeluc.w320.webp",
-          "deliverySha256": "8d55acf7c4a4052a7a4fe5d61e82189d576ae21843ac85790d888a57eae78127",
-          "deliveryBytes": 57950,
+          "deliverySha256": "63edc9321036364785f403fdfca76eeef960efd5d6a3789edcbefe97047eecde",
+          "deliveryBytes": 58550,
           "dimensions": [
             320,
             480
@@ -30968,8 +30968,8 @@
         },
         {
           "delivery": "/assets/images/2026/12/jeandeluc.w640.webp",
-          "deliverySha256": "cf6eb56537c638b111232664fd5d4f88f6ba62845a9470bcecc2f95923d0cdd5",
-          "deliveryBytes": 176346,
+          "deliverySha256": "cea8c4f49560506ff7c7713a50cab25bf637c770a57e6996df6e212138965a80",
+          "deliveryBytes": 178866,
           "dimensions": [
             640,
             960
@@ -30983,8 +30983,8 @@
         },
         {
           "delivery": "/assets/images/2026/12/jeandeluc.w960.webp",
-          "deliverySha256": "072b520254cc10b6a902c1aa8e2a594c72412eb42b6be53c55d90f5a18146a67",
-          "deliveryBytes": 321202,
+          "deliverySha256": "6cdd7256b0add0488aff5869b387992f4c10d0d233a3df25ae388c416d482a51",
+          "deliveryBytes": 323996,
           "dimensions": [
             960,
             1440
@@ -31497,7 +31497,8 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/rite-and-riot-scoundrels.md"
+        "src/content/pages/rite-and-riot-scoundrels.md",
+        "src/content/pages/the-jacks-scoundrels.md"
       ],
       "variants": [
         {
