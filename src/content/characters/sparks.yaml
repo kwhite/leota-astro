@@ -5,8 +5,8 @@ campaigns: [the-jacks, rite-and-riot]
 player: Jackie
 image: /assets/images/2026/12/sparks.png
 concept: Talented, ambitious and poor, she was a sparkcraft prodigy until someone stole her research and her chances for a better life.
-personality: TBD
-heritage: Akoros
+personality: null
+heritage: Akoros and Skovlan
 background: Academic
 vice: Adrenaline · Dain Brogan, Coalridge
 look: null
@@ -16,3 +16,7 @@ abilities:
     text: Expend special armor to resist consequences of fatigue, weakness, or chemical effects, or push yourself when working.
 friend: { name: Stazia, title: Apothecary }
 rival: { name: Veldren, title: Psychonaut }
+bio: |
+  Talented, ambitious and poor, Nelly was a sparkcraft prodigy who thought admission to Charterhall University would be her ticket to a better life. Brilliant and driven, she did heavy research into alternative ways to generate electricity that do not rely on the Leviathans for natural resources.
+
+  An equally desperate and ambitious (but much more privileged) colleague feigned interest in both Nelly and her work just long enough to claim the research as their own and discredit her to their mutual advisor, Una Farros. Angry and disillusioned, Nelly, or “Sparks” as she’s now known, retreated to the underworld, assumed an alias, and now directs her anger and her explosives towards those who mistreat people of Skovlan heritage and represent the corrupt establishment of Doskvol.

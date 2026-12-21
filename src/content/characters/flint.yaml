@@ -9,10 +9,14 @@ personality: null
 heritage: Akoros
 background: Noble
 vice: Luxury (secondhand finery) · Orlan Barrolean, Brightshore
-look: Wiry, Stern, Weathered
+look: Wiry, stern, and weathered, with a hooded cape, work trousers, heavy boots, and a scavenged uniform jacket
 actions: { hunt: 2, survey: 1, study: 1, prowl: 2, sway: 1 }
 abilities:
   - name: Sharpshooter
     text: You can push yourself to make a ranged attack at extreme distance beyond what’s normal for the weapon or unleash a barrage of rapid fire to suppress the enemy.
 rival: { name: Viktor Rowan, title: Ministry of Preservation }
 friend: { name: Casta, title: Bounty Hunter }
+bio: |
+  Arden Strathmill, third son of a minor noble family, was raised to be a scion of the Autumn Hunt. When his father was found dead and his family framed as traitors, Arden fled to Crow’s Foot with his rifle, his hound Brace, and a signet ring. Taking the alias “Flint,” he began collecting bounties, accepting contracts on those he believed deserved to die.
+
+  He keeps a ledger of the kills and the evidence that condemned them, but lately, the evidence feels thinner, despite the fact he still sleeps easy. A noble man who passes judgment on others must be certain of his convictions. Is Flint?
