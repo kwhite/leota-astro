@@ -9,10 +9,14 @@ personality: Charming, eccentric, irreverent
 heritage: Akoros · Imperial City Courtiers
 background: Dilettante
 vice: Luxury · Mara Onehand, Jeweler
-look: null
+look: A flame-haired beauty with Mae West’s wit and Agent Carter’s perception
 actions: { sway: 2, consort: 1, study: 1, survey: 1, finesse: 1, command: 1 }
 abilities:
   - name: Cloak & Dagger
     text: +1d to confuse or deflect suspicion while in disguise or using covert misdirection. Throwing off the disguise seizes the initiative.
 friend: { name: Klyra, title: Tavern Owner }
 rival: { name: Nyryx, title: Courtesan }
+bio: |
+  Luna Matahari is a rare beauty who was raised in the perfumed courts of the Imperial City. Betrayed by the one she thought she could rely on unconditionally, she fled to Doskvol and survived as a Lark, opening a brothel that brought the mystique of the Imperial Courts to the streets of Silkshore.
+
+  Now a free agent, Luna has taken up with Rite & Riot as a woman wise to the ways of the Doskvol underworld who moves easily in “polite” society as a master of manipulation.
