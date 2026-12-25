@@ -1,0 +1,199 @@
+---
+# The leading underscore in this file's name keeps it out of the build (the posts
+# loader skips `_*.md`). Rename it to drop the underscore when it's ready to publish,
+# or to see it in `npm run dev`. Field reference: docs/post-authoring.md.
+title: "Night at the Otherwise"
+date: "2026-12-22T00:00:00.000Z"
+author: "kat"                         # kat | john | ghost
+tags: ["Rite and Riot", "Session Recaps"]   # "Rite and Riot" gives the Blades skin; must stay
+cover: "/assets/images/2026/12/echo-lens-cover.png"
+description: "The crew recovers the Echo Lens, a mysterious spectrological prototype, for an old associate -- only to learn the lens is more than it seems."
+
+score:
+  number: 1
+  outcome: messy                      # clean | messy | botched | abandoned
+  target: "The Echo Lens, Otherwise auction"
+  #faction: ""                 # links if it matches a Scoundrels dossier exactly:
+                                      #   The Gondoliers, The Hive, The Skovlander Refugees,
+                                      #   The Ministry of Preservation, The Wraiths
+  #tier: 
+  where: "Brightstone · Glass Gardens"
+  client: "Jaye Linsar, Graduate Spectrology Researcher"
+  situation: "Jaye's promising spectrology work at Duskvol University has had its funding pulled, and their patron has confiscated the prototype and the documentation. He plans to sell the device at auction. Jaye wants their work back and their former patron humiliated."
+  crew: [Luna, Sparks, Varnish, Flint, Ante, Birdie, Jean De Luc, Hop-To]   # delete whoever sat this one out
+  plan: Deception                    # Assault | Deception | Infiltration | Occult | Social | Transport
+  detail: "Jean will pose as the painter Raffello while his crewmates sneak in as catering staff."
+  engagement: desperate                   # desperate | risky | controlled | critical
+  payoff:
+    coin: 8
+    tithe: 0
+    rep: 0
+    heat: 0                           # marked on the crew sheet, after reduction
+    #heatReduced: 0
+    #heatReducedBy: ""
+    # wanted: 0                       # uncomment to show the Wanted cell
+  #factions:
+  #  - faction: "The Wraiths"
+  #    change: +1                      # -3 to +3
+  #    now: 0                         # optional: status after the change
+  #    why: "Assuming you deliver the ledger, your status will change back to 0."
+  # entanglement: "TYPE: WHAT HAPPENED"   # leave out for "None called"
+---
+import Gallery from '../../components/Gallery.astro';
+import FileDownload from '../../components/FileDownload.astro';
+
+## Getting the job
+<Gallery
+  rows={[[
+    {"image": "/assets/images/2026/12/jaye.png", "alt": "Jaye Linsar", "width": 1024, "height": 1536},
+    {"image": "/assets/images/2026/12/serra.png", "alt": "Lord Aldon Serra", "width": 1024, "height": 1536}
+  ]]}
+  caption="Jaye Linsar and Lord Aldon Serra"
+/>
+* Party arrives one by one.
+  * Sparks - basement smoke 
+  * Flint - collects a bounty
+  * Birdie - ghost hunting for her map of Doskvol
+  * Varnish - tossing darts on the roof, gets distracted, falls off, pulls herself in the window
+  * Ante - gets caught pickpocketing, tosses herself in through the window
+  * Jean de Luc - walks in dressed as a little old lady
+  * Hop-To - descends from the rafters with his guests
+* Party all meets up and chit chats, lamenting their lack of funds.
+* Go to Klyra’s tavern where they frequently pick up jobs. They sit at their regular table and order food and drinks. 
+* Shortly thereafter, Jaye Linsar walks into the bar looking nervous. Birdie and Varnish know them from Doskvol University. 
+* Jaye tells the crew that their research funding has been pulled and their patron, Lord Aldon Serra, has confiscated the device prototype and accompanying research documentation to “recoup his investment.” Jaye knows that Serra plans to put the device up for auction tomorrow night at an even put on by a group called The Otherwise, which specializes in occult artifacts and antiquities. But they have no idea where the auctionis happening; only a date.
+* Jaye offers 8 coin and wants the research materials back or at least proof that they were destroyed. 
+* The crew requests half up front; Jaye says they can get it for them tomorrow. 
+* Jay also says they can provide a decoy lens that has the physical but not the ghost field properties of the original. 
+* They ask Jaye to meet Birdie with the funds and the lens tomorrow, and agree to the job.
+
+## Information Gathering
+![The Invitation](/assets/images/2026/12/invitation.png)
+* Hop-To and Jean go to visit Adelaide Phroiag to get ideas on who might be attending this event. She mentions Raffello, Scurlock, and Mylera Klev, the leader of the Red Sashes and a prominent art collector.
+* Birdie knows Scurlock will be there, but he’s a risky avenue.
+* Luna and Flint track down an old client of hers who _claimed_ to run The Otherwise. Turns out that was a baseless brag. He’s attended before, but is no longer on the guest list for undisclosed reasons. However he tells them about the couriers, the masks, the “no proxies” rule, and that people get the address day of. Also that the invitations are alchemically treated so that each bearer’s invitation is unique and identifiable.
+
+### Circle of Flame
+* Varnish creates listening devices and takes them to the Circle of Flame archive, sneaking them into the offices and primary conference room. She then waits below for word.
+* Two voices she doesn’t recognize start talking in the conference room; they discuss who will be attending for The Circle tonight and mention two names that Varnish recognizes: Madame Tesslyn and Raffello, the painter (and Jean De Luc’s arch nemesis).
+* Birdie meets with Jaye, who provides the funds and the decoy lens. When asked, Jaye also tells her that it is likely Serra will be there tonight. If they want to keep track of his wearabouts, he has a unique signet ring that he wears on his left hand. Since the attendees are anonymous that will be one way to identify him.
+
+### Madame Tesslyn
+* Luna enters the Red Lamp, Silkshore’s best-known brothel. The familiar smell of perfume and pipe smoke wafts over her as she’s greeted by Madame Tesslyn, the proprietress, who gives her air kisses befitting an old friend.
+* She manages to convince her to bring Luna as her plus-one for the event. She agrees, but warns Luna she won’t be given a bidder number as a guest.
+* They agree to meet up around 8:15 to travel to the event together.
+
+### Raffello
+* Raffello leaves his townhouse around 8:30 dressed in an obscuring cloak and mask. 
+* He is interrupted by a little old woman who drops a statuette at his feet, wailing that she has spent her fortune on it.
+* He stoops and picks it up for her, gruffly telling her she’s wasted her money, when a dart catches him in the neck from Varnish’s blow gun. He falls. 
+* The old woman is Jean De Luc! He quickly drags Raffello into the alleyway and takes his mask and cloak.
+* “Raffello” and Ante, dressed to the nines as his plus one, walk casually to the auction at the address listed on his invitation.
+
+The crew (all but Luna) meet up quickly with Jean and Ante and inspect the invitation, and Birdie realizes that Luna’s contact’s information was good - the invite is Rafello’s only, but seems tied to his name not his identity.
+
+Birdie, Hop-To, Flint, Sparks, and Varnish plan to sneak in with the event staff, who will no doubt be frenetically busy with sixty VIPs in attendance.
+
+## Glass Gardens
+![The Echo Lens](/assets/images/2026/12/echo-lens.png)
+### The Main Entrance
+* "Raffello" manages to convince the doorman to let them in with their invitation.
+* Luna and Tesslyn sail in without hassle.
+
+### The Servant Entrance
+* The crew sneaks in through the servant entrance and quickly ducks into the laundry where they find soiled uniforms that smell distinctly of onions, but will probably pass. 
+* They change and grab a catering rolling cart, hiding their decoy lens in a cake box atop it. 
+* They run into Mrs. H who is immediately suspicious of them. When it's clear they aren't going to get past her, they stick her with a knock-out dart, truss her up, and stash her in a broom closet.
+* Hop-To grabs a tray of canapes and heads towards the reception rooms.
+* Sparks and Birdie take their cart up to the second floor, where the artifacts are on display.
+* They see briefly into the room where a woman in a dove-gray suit is examining the lens they're looking for. The acompanying research and provenance documentation sits on the table beside her.
+
+
+### The Reception
+* Hop-To spots Luna and Raffello separately on the floor.
+* Luna searches the crowd; Tesslyn starts to get suspicious.
+* Jean does a brilliant job making Raffello into a pompous ass.
+* Luna makes casual conversation and learns a few things about The Otherwise itself - the leadership team includes Bragg, the head of security; Mrs. H, the head of staff; Dove, the appraiser and authenticator of items for auction; and Morrow, the leader and auctioneer.
+* Luna and Jean learn that the basic flow of events is:
+  * A reception here on the first floor followed by the actual auction at midnight, which will happen in the music room that is currently closed to the attendees.
+  * The items for auction are on display on the second floor until shortly before the main event, and private viewings are available by appointment.
+  * Each item goes through a final full inspection on the second floor. When they are moved down to the auction floor, they’ll go through one more visual inventory before being brought to the stage.
+  * The third and fourth floors are off limits to guests; the third floor is where The Otherwise has set up their temporary offices.
+* Jean and Ante go to the second floor and wander through the items on display, finding the lens.
+* They approach the door guard at the room labeled “By Appointment Only” and request to view the lens. He consults his list and tells them he can accommodate them in ten minutes.
+
+The group rallies and quickly makes a plan passing notes via the potted plans as needed.
+
+### The Private Viewing
+<Gallery
+  rows={[[
+    {"image": "/assets/images/2026/12/morrow.png", "alt": "Morrow", "width": 1024, "height": 1536},
+    {"image": "/assets/images/2026/12/bragg.png", "alt": "Bragg", "width": 1024, "height": 1536},
+    {"image": "/assets/images/2026/12/mrs-h.png", "alt": "Mrs. H", "width": 1024, "height": 1536},
+    {"image": "/assets/images/2026/12/dove.png", "alt": "Dove", "width": 1024, "height": 1536},
+  ]]}
+  caption="The Otherwise (Tier II Faction)"
+/>
+* Jean and Ante return, wtih Hop-To trailing them with his tray of canapes. 
+* Jean insists that he’s starving and the caterer must accompany them.
+* The guard rolls his eyes and lets them in, announcing Bidder 33.
+* Dove and an additional guard are here with the lens out of its case and on display. 
+* She turns to ask Jean if he would like a demonstration and pauses; she knows Raffello as he’s been to these before.
+* As she starts to turn to the guard, Ante quickly blows powder in her face and that of the guard.
+* Jean begins a hypnotic dance to keep them confused and engaged.
+* Birdie and Sparks come in through the side door with the cart carrying the counterfeit lens.
+* Sparks quickly works the mechansism on the casing, releasing the real lens. 
+* Birdie gets the new lens in place while Ante grabs the paperwork, replacing it with the counterfeit version that Birdie and Sparks created.
+* Ante hands the real papers off to Sparks in case she gets stopped.
+* Sparks gets the lens reattached and she, Birdie, and Hop-To race out the side door where Varnish helps them float the cart silently down the stairs with her floaty alchemical
+* Jean finishes his dancing with a flourish
+* Varnish and Flint part ways with the others to start creating a distraction on the second floor
+
+### At the Door
+* Jean and Ante stroll out of the viewing room, nodding to the guard as they close the door behind them
+* They chat briefly, Jean asks him if he’s ever heard of the visionary painter Jean De Luc
+* The guard asks about their caterer; they bluff that they sent him away. 
+* The guard turns to check on Dove, so Ante hits him with another dose of powder and he starts hallucinating (or was he paralyzed) before he can open the door; but he knows what they did
+* A murmur rises up the staircase; seems the distractions have started elsewhere in the building
+* Jean and Ante hear heavy, hurried footfalls and see a big guy stalk down the stairs from the third floor and continue past them
+* They see a slim figure with a streak of white hair, a mask and an oxblood boutonnière starting down from the third floor shortly after that, muttering to themselves
+* Ante and Jean swing into the staircase ahead of the second figure, strolling nonchalantly to the first floor
+
+### The Distractions
+* Luna manages to duck out from under Tesslyn’s eye and distributes migraine powder on the first floor — several people start to fall ill with headaches, she fakes a fit and rips open her bodice, causing a scene; Bragg starts working his way through the reception rooms toward her
+* Varnish and Flint on the second floor — I forget what they were doing
+
+### The Exit
+* Jean, disguised as a beautiful woman, tells Bragg that his team are all high on the second floor; fooled, he sends another guard in Luna’s direction, spins around, and goes back up the stairs
+* Jean and Ante continue on our the door
+* The guard reaches Luna, tries to preserve her modesty, fails, and eventually gets her to the courtyard, where she insists he sit with her until she feels better; he reluctantly complies
+* Once she’s sure her team is out, she tells him she feels better enough to be escorted to the door, though she’s done with the event; he sees her out 
+* The catering crew takes their cake box and heads out the housekeeping entrance; Mrs. H has not been found
+* Everyone gets in the boat and takes the canal route back to Silkshore, and Sparks starts reading the research materials on the way
+
+## The Aftermath
+![The Research Papers](/assets/images/2026/12/research-packet.png)
+### The Research Papers
+The papers uncover a few revelations:
+* The lens causes a tear in the barrier between the material plane and the ghost field if used for too long, enabling things on the other side to see into our world and potentially enter it
+* This is only an issue if the lens is used for a long period of time
+* After a documented trial where this happened, Lord Serra pulled his funding
+* Jaye was determined to keep going despite the risks
+* Serra hired a separate third party to study the prototype, and they identified away to mitigate the problems and make the lens safter to use
+* He sent the revised diagrams and documented issues with prolonged use along with the lens when he sent it to auction
+
+### Adelaide Phroiag
+* Unsure why Serra would aucition this off if he knew it was dangerous, Hop-To, Sparks, Varnish, and Birdie went to visit Adelaide the next morning
+* She tells them that Serra has financial troubles due to his ailing father and his reputed gambling habits; he’s not a bad fellow, but he’s in a difficult position and it’s a well known secret that he’ll probably lose the family estate and his father’s home if he can’t cover his debts soon
+* He doens’t go out in society much, but the Serras have long invested in supporting scientific research; the fact that he pulled it means he must have really been concerned
+* Ultimately, he couldn’t afford to fix it, so he apparently decided to sell the prototype and the details off to the highest bidder 
+
+### Imperial Connections
+* The group isn’t sure they want to give this back to Jaye since it’s clear Jaye will continue their research with no regard as to the potential problems
+* Luna has connections in the Imperial court and thinks that they can sell the prototype to the Emperor and she is _confident_ he’d only _ever_ use it for good
+* The group eventually agrees and Luna arranges the sale for 10 Coin
+* Sparks makes copies of the schematics before she passes the originals along with the apparatus
+* They tell the emperor about Jaye, and Luna feels that they will “encourage” Jaye to come to court, taking care of that problem
+* If they don’t… well, Jaye can be dealt with another day.
+
+*(We skipped what happens with Jaye when they don’t deliver. Jaye did have some kind of financial backer to be able to offer them 8 Coin to begin with. So who knows what that person might think about all this…)*

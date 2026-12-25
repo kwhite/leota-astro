@@ -8,7 +8,7 @@ concept: Flint hunts the truth behind his family’s ruin with Brace at his side
 personality: null
 heritage: Akoros
 background: Noble
-vice: Luxury (secondhand finery) · Orlan Barrolean, Brightshore
+vice: Luxury (secondhand finery) · Orlan Barrolean, Brightstone
 look: Wiry, stern, and weathered, with a hooded cape, work trousers, heavy boots, and a scavenged uniform jacket
 actions: { hunt: 2, survey: 1, study: 1, prowl: 2, sway: 1 }
 abilities:

@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 756514024,
-  "deliveryBytes": 175890771,
-  "variantBytes": 206350132,
+  "sourceBytes": 777957720,
+  "deliveryBytes": 179079545,
+  "variantBytes": 211044604,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -30687,6 +30687,78 @@
       ]
     },
     {
+      "source": "/assets/images/2026/12/bragg.png",
+      "delivery": "/assets/images/2026/12/bragg.webp",
+      "sourceSha256": "a4bdb6ec7db3301c63889f3342e934e8bd56dc05bdb360c62ae6ffcdfa55837f",
+      "deliverySha256": "f34be53add55e23f777896b0a2b05a0dd89ac756f0ca5fe1ca6b0bffc4a5cf04",
+      "sourceBytes": 1890697,
+      "deliveryBytes": 211850,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/rite-and-riot-score-01.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/bragg.w320.webp",
+          "deliverySha256": "6703f5142469deef4ff3ba84bf415134c2ee7842b2c6d12ac3b753182cc843d7",
+          "deliveryBytes": 34476,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/bragg.w640.webp",
+          "deliverySha256": "c55a4c8b093300c125ac27cdaedc2d3d0dd42e4f4091dd34dc0feebd6e635f84",
+          "deliveryBytes": 102984,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/bragg.w960.webp",
+          "deliverySha256": "5e87b9371dd94982e0015cedb3f1549f4adfa13335dc37df3f56a927898aac98",
+          "deliveryBytes": 192166,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
       "source": "/assets/images/2026/12/doskvol-cover.png",
       "delivery": "/assets/images/2026/12/doskvol-cover.webp",
       "sourceSha256": "98b656df466cf797bae50caf9913de82dbaa4b87d6b2ca1f53871bf080f5478b",
@@ -30769,6 +30841,252 @@
           "delivery": "/assets/images/2026/12/doskvol-cover.w1280.webp",
           "deliverySha256": "d526021bbdedaf274df80076d75ebfa74e57d6e80ddf8b045168c5604feccb03",
           "deliveryBytes": 221212,
+          "dimensions": [
+            1280,
+            720
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/dove.png",
+      "delivery": "/assets/images/2026/12/dove.webp",
+      "sourceSha256": "0978ecdf263ff53333681817669d2981bda62532547583f3173818c737f8d618",
+      "deliverySha256": "5af71edebe8956fd2ac103963a2f91b9bd14a378c40a90155459a0a348a258a9",
+      "sourceBytes": 2097096,
+      "deliveryBytes": 303092,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/rite-and-riot-score-01.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/dove.w320.webp",
+          "deliverySha256": "2e1dc6db5f05500e6ee7ffc886ab244e495ce410fdf1de424eae16c70aa64f67",
+          "deliveryBytes": 45554,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/dove.w640.webp",
+          "deliverySha256": "f73fdf112a127ddeb2d19e55ad27bec29611e5fa81fd2cf8a93d397d1a44d168",
+          "deliveryBytes": 147146,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/dove.w960.webp",
+          "deliverySha256": "0d1fb63114e72df7f4a42d7c3ff1d3446c5bcd7d0037a91e8142def9662e9f14",
+          "deliveryBytes": 275206,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/echo-lens-cover.png",
+      "delivery": "/assets/images/2026/12/echo-lens-cover.webp",
+      "sourceSha256": "1d946563cd2d76d56de7542e0507b5632f52d1dd39f8075fe74a46e24959cd88",
+      "deliverySha256": "c6ed3a6c9f195694774ef53f600470e54c61dd6ccf22e4951585ae6f31378305",
+      "sourceBytes": 2281669,
+      "deliveryBytes": 372472,
+      "dimensions": [
+        1671,
+        941
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/rite-and-riot-score-01.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/echo-lens-cover.w320.webp",
+          "deliverySha256": "471883e626d4558141a994e61a567003fdb8e8b732c70dccff8bf3ee2d3f69c1",
+          "deliveryBytes": 22544,
+          "dimensions": [
+            320,
+            180
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/echo-lens-cover.w640.webp",
+          "deliverySha256": "121e95fd25d5b383d32febb39458d3d8730700b2f649ce7553426ae3db616f15",
+          "deliveryBytes": 70746,
+          "dimensions": [
+            640,
+            360
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/echo-lens-cover.w960.webp",
+          "deliverySha256": "f1d393855e3e017066342b760c427445055c3d0b19831d1c4b9f1de1103a70fd",
+          "deliveryBytes": 145692,
+          "dimensions": [
+            960,
+            541
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/echo-lens-cover.w1280.webp",
+          "deliverySha256": "4a4e451a1afa36544925ed66a439f8694422d8d80ccccb2b0ff0facb03401dd8",
+          "deliveryBytes": 236634,
+          "dimensions": [
+            1280,
+            721
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/echo-lens.png",
+      "delivery": "/assets/images/2026/12/echo-lens.webp",
+      "sourceSha256": "df5bc837c5a7beeea53d6a734d9d4edae27bdd9c974a28c5dbe74e48a2457fc7",
+      "deliverySha256": "53c9486bc506c8656893e8ef24a1ae0e77106e6897a026934d51669e8b7a6cfe",
+      "sourceBytes": 1976294,
+      "deliveryBytes": 329658,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/rite-and-riot-score-01.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/echo-lens.w320.webp",
+          "deliverySha256": "6191d9f959a4ead10ffbf960d0348ac846fd82a6bd25053d20d28afef0585fd6",
+          "deliveryBytes": 25712,
+          "dimensions": [
+            320,
+            180
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/echo-lens.w640.webp",
+          "deliverySha256": "6428597ad518dc0080b970025b73dc6cfcd3689a4c6dc5ef2dc5c2ee598ea621",
+          "deliveryBytes": 82698,
+          "dimensions": [
+            640,
+            360
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/echo-lens.w960.webp",
+          "deliverySha256": "0ae7ec6ee151a113e4ded781dfacde2d98561d020243680f371d042a8061a9c5",
+          "deliveryBytes": 156426,
+          "dimensions": [
+            960,
+            540
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/echo-lens.w1280.webp",
+          "deliverySha256": "dc7fac01a79f35faa9550eae76cad9e12836ad4fd5d032c0a904fd0b95c55c6a",
+          "deliveryBytes": 233706,
           "dimensions": [
             1280,
             720
@@ -30913,6 +31231,165 @@
           "delivery": "/assets/images/2026/12/harker.w960.webp",
           "deliverySha256": "751444133708cfd3b4b19d025e009e4b2df3e1b49d1b7ddd2257c0b4eaa99aaf",
           "deliveryBytes": 306496,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/invitation.png",
+      "delivery": "/assets/images/2026/12/invitation.webp",
+      "sourceSha256": "3d6c510b820b6e9ecd605056c569a4d49c20518ad17ab9dcff41fcbf64fb5363",
+      "deliverySha256": "dc0ef40e85a3b2041698f396dee3a173d8d70fffb81363459ebc89b1bb37243e",
+      "sourceBytes": 2244721,
+      "deliveryBytes": 362450,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/rite-and-riot-score-01.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/invitation.w320.webp",
+          "deliverySha256": "8f3c5581070104d9fbfe4e49dbb0d5488dc804202f055065b7c03858d97aec9c",
+          "deliveryBytes": 22364,
+          "dimensions": [
+            320,
+            180
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/invitation.w640.webp",
+          "deliverySha256": "55f96066ab5f383f64b59f16bc2ffb3d5fc48a592f13681c6a70324bc34203df",
+          "deliveryBytes": 71802,
+          "dimensions": [
+            640,
+            360
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/invitation.w960.webp",
+          "deliverySha256": "303538e2022aa351954721a9f50ce33a8a68a6dbb880e542d9f6d77fc239090e",
+          "deliveryBytes": 146960,
+          "dimensions": [
+            960,
+            540
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/invitation.w1280.webp",
+          "deliverySha256": "ee3c0f9de22dc928a3dc2356995838b28624114c1b2fc9f04af1b13e290dd80d",
+          "deliveryBytes": 236384,
+          "dimensions": [
+            1280,
+            720
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/jaye.png",
+      "delivery": "/assets/images/2026/12/jaye.webp",
+      "sourceSha256": "bbad6f694741e8b4edef2bf6b35dbc12a6a6cc169a8e0982a7fa28e21de3a0bd",
+      "deliverySha256": "168a6ee19b559a4be7107886ec269c5374d723bf12b9305b192e8f712a149000",
+      "sourceBytes": 2357378,
+      "deliveryBytes": 403908,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/rite-and-riot-score-01.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/jaye.w320.webp",
+          "deliverySha256": "5ac01bc99ec4b925f01548f1dd920a8bb1d602950d42c6f523a4710b7085a14d",
+          "deliveryBytes": 57470,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/jaye.w640.webp",
+          "deliverySha256": "1814bf8799286407ae525e969fb61fb1504f0f0cfceaf8c5fc1f40bbde3a4e7b",
+          "deliveryBytes": 181982,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/jaye.w960.webp",
+          "deliverySha256": "51e430b9ad39014fa71c18cd282dccc1f49d9b67017336706ca29aee019ab0ee",
+          "deliveryBytes": 354430,
           "dimensions": [
             960,
             1440
@@ -31086,6 +31563,150 @@
       ]
     },
     {
+      "source": "/assets/images/2026/12/morrow.png",
+      "delivery": "/assets/images/2026/12/morrow.webp",
+      "sourceSha256": "0bc6fdf96a93bc358f97dfc88e16dfb86bf19762e0a3e6848690ccda38b5c351",
+      "deliverySha256": "ac3a85f01a5082a795bddef992ad125c75d8a3dbaa57c5b8da057001a848a3ab",
+      "sourceBytes": 2183407,
+      "deliveryBytes": 317374,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/rite-and-riot-score-01.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/morrow.w320.webp",
+          "deliverySha256": "d6fa529ae96ec467a1dcaf8d1c63f62972502dee0ddbef8a28918b642099a460",
+          "deliveryBytes": 58358,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/morrow.w640.webp",
+          "deliverySha256": "4c6eaa322a635e8220e89c539435fac17a72169be0184b0a311b902360e54b86",
+          "deliveryBytes": 173144,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/morrow.w960.webp",
+          "deliverySha256": "bd3bba1b52d96cf89924f02cc959268a46b55583b9e7b91da8af18e691eb8266",
+          "deliveryBytes": 294236,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/mrs-h.png",
+      "delivery": "/assets/images/2026/12/mrs-h.webp",
+      "sourceSha256": "004883c3aedadc0049cb08b89dfc20db4d886ffa1e8e1598324f15c1683ac514",
+      "deliverySha256": "eefeaf882b3add837d83433cd6675f13c6758a00a72819fb26ba321ab57d5ee2",
+      "sourceBytes": 2168037,
+      "deliveryBytes": 288942,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/rite-and-riot-score-01.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/mrs-h.w320.webp",
+          "deliverySha256": "8ff1cfed7d4d218da9bd032921860d59c2cf68a339993fde6167094f9b0bee09",
+          "deliveryBytes": 39148,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/mrs-h.w640.webp",
+          "deliverySha256": "3649e8ca287a3ce401054a6ab554ed6fb9789c236eb00d3e16806e99f3790355",
+          "deliveryBytes": 133516,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/mrs-h.w960.webp",
+          "deliverySha256": "35fe25dfc0624e192aa7d5c0825d646092e45fa816634ea18e6dccc2307980ff",
+          "deliveryBytes": 251862,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
       "source": "/assets/images/2026/12/raffello.png",
       "delivery": "/assets/images/2026/12/raffello.webp",
       "sourceSha256": "1b4e1ad61c9b1175fe922880a9b3a5adea4ceb90304825f1db265859c6db5dcd",
@@ -31245,6 +31866,93 @@
       ]
     },
     {
+      "source": "/assets/images/2026/12/research-packet.png",
+      "delivery": "/assets/images/2026/12/research-packet.webp",
+      "sourceSha256": "9151a09a95cedab437b623e76cabcf79fdf74bd5c634ab511a996fdf12871bef",
+      "deliverySha256": "08227aea61878f8621c135a191dffe4cd9748108278017d6f4a85303a73b9d82",
+      "sourceBytes": 2068118,
+      "deliveryBytes": 282776,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/rite-and-riot-score-01.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/research-packet.w320.webp",
+          "deliverySha256": "0061795c99b7dc6f40437340ce91fcaa04c9d22a158dc3465802526e7d4d5be3",
+          "deliveryBytes": 20016,
+          "dimensions": [
+            320,
+            180
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/research-packet.w640.webp",
+          "deliverySha256": "e633a287e15564713095da7a6a4dfcccb935a4ab013162b9b1dd01cba74547b8",
+          "deliveryBytes": 62818,
+          "dimensions": [
+            640,
+            360
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/research-packet.w960.webp",
+          "deliverySha256": "4990f2bfb5f8220f74d722761f8b877f8177ee6d7e74d788dcbe487f2fc9888d",
+          "deliveryBytes": 127912,
+          "dimensions": [
+            960,
+            540
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/research-packet.w1280.webp",
+          "deliverySha256": "e42f659f40ad68546d21574c25696e3ae8fb06fde03d23352fea6732a2dd1850",
+          "deliveryBytes": 200750,
+          "dimensions": [
+            1280,
+            720
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
       "source": "/assets/images/2026/12/scurlock.png",
       "delivery": "/assets/images/2026/12/scurlock.webp",
       "sourceSha256": "ff0ca83877e63d464eb470c65b132880e5c3aea3c2baa90462424a38773632ad",
@@ -31303,6 +32011,78 @@
           "delivery": "/assets/images/2026/12/scurlock.w960.webp",
           "deliverySha256": "8e8f68d4e652864996a70cfc1345c09048cd296ecd6b6aba93f12d138e51ee50",
           "deliveryBytes": 194170,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/serra.png",
+      "delivery": "/assets/images/2026/12/serra.webp",
+      "sourceSha256": "644bd02957c5b365f84e50f46276bf66875d61bcf894174e83790b98f0213320",
+      "deliverySha256": "709469be582f80fd29209a1a04ea5a88e80e0b5a26ef2942e4efd7f44f0fdb4b",
+      "sourceBytes": 2176279,
+      "deliveryBytes": 316252,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/rite-and-riot-score-01.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/serra.w320.webp",
+          "deliverySha256": "30db9f4a77a0ec61d879a363df095e04df2d1620aa2ff373b298f2f08c662a3f",
+          "deliveryBytes": 47822,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/serra.w640.webp",
+          "deliverySha256": "11e25eb6034e3e7c12196e4be22b16951b1d6e5ecf5b15f268e6ff020f892eb2",
+          "deliveryBytes": 151764,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/serra.w960.webp",
+          "deliverySha256": "bf875207b40a864030a9687aa93873eef671b1bafb4b47f8d47c40e97467e28a",
+          "deliveryBytes": 290044,
           "dimensions": [
             960,
             1440

@@ -100,9 +100,9 @@ export const CAMPAIGN_NAVIGATION = {
     ],
   },
   // A Blades in the Dark one-shot: same system, so same skin. Linked from the site
-  // footer (SECONDARY_NAVIGATION), not the header. Turn on summaries once a post is
-  // tagged "Rite and Riot" (or src/content/tags/rite-and-riot.json exists). Not "Rite &
-  // Riot": tag slugs keep the ampersand, so that tag would not match `rite-and-riot`.
+  // footer (SECONDARY_NAVIGATION), not the header. With only one session, its summary
+  // link goes straight to that post instead of the tag archive. Tag posts "Rite and Riot",
+  // not "Rite & Riot": tag slugs keep the ampersand, so that would not match `rite-and-riot`.
   'rite-and-riot': {
     skin: 'blades',
     tag: 'rite-and-riot',
@@ -112,7 +112,7 @@ export const CAMPAIGN_NAVIGATION = {
       { id: 'crew', label: 'Crew', href: '/rite-and-riot-crew/', available: true },
       { id: 'scoundrels', label: 'Scoundrels', href: '/rite-and-riot-scoundrels/', available: true },
       { id: 'resources', label: 'Resources', href: '/rite-and-riot-resources/', available: true },
-      { id: 'summaries', label: 'Session Summaries', href: '/tag/rite-and-riot/', available: false },
+      { id: 'summaries', label: 'Session Summary', href: '/rite-and-riot-score-01/', available: true },
     ],
   },
 } as const satisfies Record<string, { skin: SkinId; tag: string; otherTags?: readonly string[]; label: string; links: readonly unknown[] }>;
