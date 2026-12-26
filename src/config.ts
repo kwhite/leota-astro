@@ -57,7 +57,7 @@ export const CAMPAIGN_NAVIGATION = {
       { id: 'rules', label: 'Rules', href: '/com-system-modifications/', available: true },
       { id: 'neighborhoods', label: 'Neighborhoods', href: '/neighborhoods-in-the-city/', available: true },
       { id: 'people', label: 'People', href: '/people-in-the-city/', available: true },
-      { id: 'cast', label: 'Characters', href: '/city-of-mist-characters/', available: true },
+      //{ id: 'cast', label: 'Characters', href: '/city-of-mist-characters/', available: true },
       { id: 'summaries', label: 'Session Summaries', href: '/tag/city-of-mist/', available: true },
     ],
   },
