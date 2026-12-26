@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 756514024,
-  "deliveryBytes": 175890771,
-  "variantBytes": 206350132,
+  "sourceBytes": 757931681,
+  "deliveryBytes": 176112387,
+  "variantBytes": 206778472,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -30604,6 +30604,93 @@
           "dimensions": [
             960,
             1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/armand-statue.png",
+      "delivery": "/assets/images/2026/12/armand-statue.webp",
+      "sourceSha256": "9d1620943e8ab3e487fd140194c437cccb17b1ce94219bf2828d578b1c8236f8",
+      "deliverySha256": "ee81a5cd4d9bb2efc40669211a911e881dc7bb8d8f110112e599558ff87b1ebc",
+      "sourceBytes": 1417657,
+      "deliveryBytes": 221616,
+      "dimensions": [
+        1456,
+        816
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/1-15-kings-of-the-day-part-2.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/armand-statue.w320.webp",
+          "deliverySha256": "1e04dfe371b96c8d7dd7f20e40fc54a67223ecff1a0bcb0347c547957644a052",
+          "deliveryBytes": 22620,
+          "dimensions": [
+            320,
+            179
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/armand-statue.w640.webp",
+          "deliverySha256": "a9d4bdae569778e1f42310c1a46f0f8ad56560ec6a738f497c87e59ca43aedc8",
+          "deliveryBytes": 76618,
+          "dimensions": [
+            640,
+            359
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/armand-statue.w960.webp",
+          "deliverySha256": "ce251824b9716977d171b251598329458a34d979b7e58441f164fc37ca88c1d8",
+          "deliveryBytes": 138666,
+          "dimensions": [
+            960,
+            538
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/armand-statue.w1280.webp",
+          "deliverySha256": "1bf9e0ff039ea4cf800ba914c812ff8f9679a455eb7cd383c4d2b977b78e2af1",
+          "deliveryBytes": 190436,
+          "dimensions": [
+            1280,
+            717
           ],
           "settings": {
             "encoder": "cwebp",
