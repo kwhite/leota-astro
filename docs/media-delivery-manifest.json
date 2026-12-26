@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 757931681,
-  "deliveryBytes": 176112387,
-  "variantBytes": 206778472,
+  "sourceBytes": 757765019,
+  "deliveryBytes": 176076717,
+  "variantBytes": 206699014,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -30615,12 +30615,12 @@
       ]
     },
     {
-      "source": "/assets/images/2026/12/armand-statue.png",
-      "delivery": "/assets/images/2026/12/armand-statue.webp",
-      "sourceSha256": "9d1620943e8ab3e487fd140194c437cccb17b1ce94219bf2828d578b1c8236f8",
-      "deliverySha256": "ee81a5cd4d9bb2efc40669211a911e881dc7bb8d8f110112e599558ff87b1ebc",
-      "sourceBytes": 1417657,
-      "deliveryBytes": 221616,
+      "source": "/assets/images/2026/12/armand-statue2.png",
+      "delivery": "/assets/images/2026/12/armand-statue2.webp",
+      "sourceSha256": "44bda8414d89b0ea3c511b66d9a5d26678591d7aec8409ceb0c895c5d1fac810",
+      "deliverySha256": "b5a8b900f85e0bda9099d94506f50ab72d7dfad3316ef3c0da14d13f777b03f5",
+      "sourceBytes": 1250995,
+      "deliveryBytes": 185946,
       "dimensions": [
         1456,
         816
@@ -30640,9 +30640,9 @@
       ],
       "variants": [
         {
-          "delivery": "/assets/images/2026/12/armand-statue.w320.webp",
-          "deliverySha256": "1e04dfe371b96c8d7dd7f20e40fc54a67223ecff1a0bcb0347c547957644a052",
-          "deliveryBytes": 22620,
+          "delivery": "/assets/images/2026/12/armand-statue2.w320.webp",
+          "deliverySha256": "97683a5260e5b3c77065c15091292c4afd02075f4462c92cd57318ac1e9a31d9",
+          "deliveryBytes": 18588,
           "dimensions": [
             320,
             179
@@ -30655,9 +30655,9 @@
           }
         },
         {
-          "delivery": "/assets/images/2026/12/armand-statue.w640.webp",
-          "deliverySha256": "a9d4bdae569778e1f42310c1a46f0f8ad56560ec6a738f497c87e59ca43aedc8",
-          "deliveryBytes": 76618,
+          "delivery": "/assets/images/2026/12/armand-statue2.w640.webp",
+          "deliverySha256": "f97969967567c00ce705dfb35413792ea4980d6114912d2a6ad4a79984f002ae",
+          "deliveryBytes": 61774,
           "dimensions": [
             640,
             359
@@ -30670,9 +30670,9 @@
           }
         },
         {
-          "delivery": "/assets/images/2026/12/armand-statue.w960.webp",
-          "deliverySha256": "ce251824b9716977d171b251598329458a34d979b7e58441f164fc37ca88c1d8",
-          "deliveryBytes": 138666,
+          "delivery": "/assets/images/2026/12/armand-statue2.w960.webp",
+          "deliverySha256": "9bc304f70c434d97df6dacae653dfaac1df0db52a1ec32a03f9e270e7f30a89c",
+          "deliveryBytes": 106744,
           "dimensions": [
             960,
             538
@@ -30685,9 +30685,9 @@
           }
         },
         {
-          "delivery": "/assets/images/2026/12/armand-statue.w1280.webp",
-          "deliverySha256": "1bf9e0ff039ea4cf800ba914c812ff8f9679a455eb7cd383c4d2b977b78e2af1",
-          "deliveryBytes": 190436,
+          "delivery": "/assets/images/2026/12/armand-statue2.w1280.webp",
+          "deliverySha256": "b7364bc4a3842d939b6ea00d26e081c491dc262f79a0c599176678c7519e880f",
+          "deliveryBytes": 161776,
           "dimensions": [
             1280,
             717
