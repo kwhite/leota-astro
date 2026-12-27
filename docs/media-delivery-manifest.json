@@ -2,8 +2,8 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 780174779,
-  "deliveryBytes": 179445279,
+  "sourceBytes": 787972557,
+  "deliveryBytes": 187243057,
   "variantBytes": 211604378,
   "assets": [
     {
@@ -381,6 +381,60 @@
       "reason": "original PDF download",
       "usedIn": [
         "src/content/pages/the-chosen-cast.mdx"
+      ],
+      "variants": []
+    },
+    {
+      "source": "/assets/files/2026/12/Invitation.pdf",
+      "delivery": "/assets/files/2026/12/Invitation.pdf",
+      "sourceSha256": "71cb346a771e8c3916942d55920ae496ab1199fa5e186e3f621319db3e4d1bdd",
+      "deliverySha256": "71cb346a771e8c3916942d55920ae496ab1199fa5e186e3f621319db3e4d1bdd",
+      "sourceBytes": 158737,
+      "deliveryBytes": 158737,
+      "dimensions": null,
+      "transparent": false,
+      "animated": false,
+      "settings": null,
+      "status": "retained",
+      "reason": "original PDF download",
+      "usedIn": [
+        "src/content/posts/rite-and-riot-score-01.mdx"
+      ],
+      "variants": []
+    },
+    {
+      "source": "/assets/files/2026/12/linsar-research-notes.pdf",
+      "delivery": "/assets/files/2026/12/linsar-research-notes.pdf",
+      "sourceSha256": "e920495614c812df383c27c037128aac2d6b74f6999f20c81973f84c4f8b0d98",
+      "deliverySha256": "e920495614c812df383c27c037128aac2d6b74f6999f20c81973f84c4f8b0d98",
+      "sourceBytes": 4078018,
+      "deliveryBytes": 4078018,
+      "dimensions": null,
+      "transparent": false,
+      "animated": false,
+      "settings": null,
+      "status": "retained",
+      "reason": "original PDF download",
+      "usedIn": [
+        "src/content/posts/rite-and-riot-score-01.mdx"
+      ],
+      "variants": []
+    },
+    {
+      "source": "/assets/files/2026/12/serra-research-archive.pdf",
+      "delivery": "/assets/files/2026/12/serra-research-archive.pdf",
+      "sourceSha256": "561d88568fb88f0b23ef00db5ce0c4b1927c43f3f5a0a5ffe8f804010f57908b",
+      "deliverySha256": "561d88568fb88f0b23ef00db5ce0c4b1927c43f3f5a0a5ffe8f804010f57908b",
+      "sourceBytes": 3561023,
+      "deliveryBytes": 3561023,
+      "dimensions": null,
+      "transparent": false,
+      "animated": false,
+      "settings": null,
+      "status": "retained",
+      "reason": "original PDF download",
+      "usedIn": [
+        "src/content/posts/rite-and-riot-score-01.mdx"
       ],
       "variants": []
     },
