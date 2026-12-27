@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 787972557,
-  "deliveryBytes": 187243057,
-  "variantBytes": 211604378,
+  "sourceBytes": 787947397,
+  "deliveryBytes": 187263665,
+  "variantBytes": 211665684,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -31617,12 +31617,12 @@
       ]
     },
     {
-      "source": "/assets/images/2026/12/madame-tesslyn.png",
-      "delivery": "/assets/images/2026/12/madame-tesslyn.webp",
-      "sourceSha256": "d2f3520fde0ec13759db7b9097ad947b126333a122392e19ca00e1aa1ef3e60e",
-      "deliverySha256": "af00cc96d2816d6a89f9bbce7671a8d1a39ba1a83c1d42435516ea58c6f944c6",
-      "sourceBytes": 2217059,
-      "deliveryBytes": 365734,
+      "source": "/assets/images/2026/12/madame-tesslyn-red-lamp-v3.png",
+      "delivery": "/assets/images/2026/12/madame-tesslyn-red-lamp-v3.webp",
+      "sourceSha256": "9fdef574533dd0c4d1451212e8294d35f05e95fc018ea0b4f8db08d0b114b01b",
+      "deliverySha256": "f8848059463c84c8b403dc47e387f91f53e2be47019eb1a2021a23bf15fa8aa2",
+      "sourceBytes": 2191899,
+      "deliveryBytes": 386342,
       "dimensions": [
         1024,
         1536
@@ -31642,9 +31642,9 @@
       ],
       "variants": [
         {
-          "delivery": "/assets/images/2026/12/madame-tesslyn.w320.webp",
-          "deliverySha256": "6277e287863a737a1a5f119415c3cdaf6ce36c8d84925bc751bbe8c64c2a6495",
-          "deliveryBytes": 56490,
+          "delivery": "/assets/images/2026/12/madame-tesslyn-red-lamp-v3.w320.webp",
+          "deliverySha256": "7bc60b73b112d438c2b337fc6802e31d289c3c0b1869c326aaca54c6f07e295b",
+          "deliveryBytes": 66362,
           "dimensions": [
             320,
             480
@@ -31657,9 +31657,9 @@
           }
         },
         {
-          "delivery": "/assets/images/2026/12/madame-tesslyn.w640.webp",
-          "deliverySha256": "3e91bdab7b8bf011ebab92e9925971d57bd7db06c591031ec9de1669c151ef44",
-          "deliveryBytes": 173818,
+          "delivery": "/assets/images/2026/12/madame-tesslyn-red-lamp-v3.w640.webp",
+          "deliverySha256": "345dd0d21eff7fa5b9c55453fed976beecf5e7ec234da8514a16f3e96d8e1f6c",
+          "deliveryBytes": 199282,
           "dimensions": [
             640,
             960
@@ -31672,9 +31672,9 @@
           }
         },
         {
-          "delivery": "/assets/images/2026/12/madame-tesslyn.w960.webp",
-          "deliverySha256": "ddb11f0c80fff71567d612f398191f8be53e956ac9390d697948dd77c381ace7",
-          "deliveryBytes": 329466,
+          "delivery": "/assets/images/2026/12/madame-tesslyn-red-lamp-v3.w960.webp",
+          "deliverySha256": "310ba3aaad286371290f0f2d76c83e5d463ab42bd1fa73093ea1b84cb221a940",
+          "deliveryBytes": 355436,
           "dimensions": [
             960,
             1440
