@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 777957720,
-  "deliveryBytes": 179079545,
-  "variantBytes": 211044604,
+  "sourceBytes": 780174779,
+  "deliveryBytes": 179445279,
+  "variantBytes": 211604378,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -31563,6 +31563,78 @@
       ]
     },
     {
+      "source": "/assets/images/2026/12/madame-tesslyn.png",
+      "delivery": "/assets/images/2026/12/madame-tesslyn.webp",
+      "sourceSha256": "d2f3520fde0ec13759db7b9097ad947b126333a122392e19ca00e1aa1ef3e60e",
+      "deliverySha256": "af00cc96d2816d6a89f9bbce7671a8d1a39ba1a83c1d42435516ea58c6f944c6",
+      "sourceBytes": 2217059,
+      "deliveryBytes": 365734,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/rite-and-riot-score-01.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/madame-tesslyn.w320.webp",
+          "deliverySha256": "6277e287863a737a1a5f119415c3cdaf6ce36c8d84925bc751bbe8c64c2a6495",
+          "deliveryBytes": 56490,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/madame-tesslyn.w640.webp",
+          "deliverySha256": "3e91bdab7b8bf011ebab92e9925971d57bd7db06c591031ec9de1669c151ef44",
+          "deliveryBytes": 173818,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/madame-tesslyn.w960.webp",
+          "deliverySha256": "ddb11f0c80fff71567d612f398191f8be53e956ac9390d697948dd77c381ace7",
+          "deliveryBytes": 329466,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
       "source": "/assets/images/2026/12/morrow.png",
       "delivery": "/assets/images/2026/12/morrow.webp",
       "sourceSha256": "0bc6fdf96a93bc358f97dfc88e16dfb86bf19762e0a3e6848690ccda38b5c351",
@@ -31728,7 +31800,8 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/rite-and-riot-scoundrels.md"
+        "src/content/pages/rite-and-riot-scoundrels.md",
+        "src/content/posts/rite-and-riot-score-01.mdx"
       ],
       "variants": [
         {
