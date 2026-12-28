@@ -41,7 +41,7 @@ export default function mediaDelivery() {
           for (const entry of await fs.readdir(folder, { withFileTypes: true })) {
             const file = path.join(folder, entry.name);
             if (entry.isDirectory()) await checkSources(file);
-            else if (/\.(md|mdx|json|ts|astro|css)$/.test(entry.name)) {
+            else if (/\.(md|mdx|json|ya?ml|ts|astro|css)$/.test(entry.name)) {
               const source = await fs.readFile(file, 'utf8');
               const refs = source.match(/\/?assets\/(?:images|files)\/[^\s"'<>\)\}\]]+\.(?:png|jpe?g|webp|gif|ico|svg|pdf)/g) || [];
               for (const ref of refs) {

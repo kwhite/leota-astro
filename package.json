@@ -14,6 +14,8 @@
     "email:check": "node --test scripts/tests/email.mjs",
     "media:prepare": "$(command -v /opt/homebrew/bin/python3 || command -v python3) scripts/prepare-media.py",
     "media:upload": "node scripts/upload-media.mjs --changed-since-git",
+    "media:sync": "node scripts/sync-media.mjs",
+    "media:check-sizes": "node scripts/check-media-dimensions.mjs",
     "survey:check": "node --test scripts/tests/criminal-dossier.mjs"
   },
   "dependencies": {
