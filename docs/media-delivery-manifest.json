@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 812560886,
-  "deliveryBytes": 187730638,
-  "variantBytes": 215753030,
+  "sourceBytes": 812372214,
+  "deliveryBytes": 187664236,
+  "variantBytes": 215698562,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -29832,10 +29832,10 @@
     {
       "source": "/assets/images/2026/12/rooftop-cast.png",
       "delivery": "/assets/images/2026/12/rooftop-cast.webp",
-      "sourceSha256": "02a66fb297f70c2aac98bbd41ed8274e3e6af27111d29e9c7d5322e8781f9d37",
-      "deliverySha256": "d589e26c7c4cda1067312d78ea1c3e8b043630b8e16b1e1cb2da92aecdfa9515",
-      "sourceBytes": 2326375,
-      "deliveryBytes": 414740,
+      "sourceSha256": "ca23fc1a2e963a6738f4c94c86b440a4c49ec515cd19b09b061fb595bfc4a149",
+      "deliverySha256": "b1d03c269905cfcb5d40a51fd8024477f05a29c1b7536793f0d59de3efed7910",
+      "sourceBytes": 2137703,
+      "deliveryBytes": 348338,
       "dimensions": [
         1672,
         941
@@ -29856,8 +29856,8 @@
       "variants": [
         {
           "delivery": "/assets/images/2026/12/rooftop-cast.w320.webp",
-          "deliverySha256": "59acaf60d4a9f63da4e26e88817e9be5808f7e48e836febee771ee0bc06f696c",
-          "deliveryBytes": 25366,
+          "deliverySha256": "d5f5eb441cb0f2896e5a28f39de5b8ac16bb9c37ae4edf6a90324b7f73a68680",
+          "deliveryBytes": 25218,
           "dimensions": [
             320,
             180
@@ -29871,8 +29871,8 @@
         },
         {
           "delivery": "/assets/images/2026/12/rooftop-cast.w640.webp",
-          "deliverySha256": "1b74b88c173f6203e2e1f4d45d9192f7c17b57bfa0883ee6282f8d2718f9f36e",
-          "deliveryBytes": 88084,
+          "deliverySha256": "1df2181cc2294f26796d7cd6ad6a62f9955b730bacfa25e9e5cd0161219a8d74",
+          "deliveryBytes": 83660,
           "dimensions": [
             640,
             360
@@ -29886,8 +29886,8 @@
         },
         {
           "delivery": "/assets/images/2026/12/rooftop-cast.w960.webp",
-          "deliverySha256": "71d3c2e538637711124b8f8d3d72a0492dcd5149dbb130f5435363e62d7dae9b",
-          "deliveryBytes": 175442,
+          "deliverySha256": "17c12824851f6b016e511624f3e49718426fd6af522988081ff79e32a7f40186",
+          "deliveryBytes": 159472,
           "dimensions": [
             960,
             540
@@ -29901,8 +29901,8 @@
         },
         {
           "delivery": "/assets/images/2026/12/rooftop-cast.w1280.webp",
-          "deliverySha256": "451e26d46e1e616056cefa6195acbdb6abd0720d943f6956bd222686ad0e44a4",
-          "deliveryBytes": 280642,
+          "deliverySha256": "34d6ebec3edb951b798918326f4317c339c490560bcd82c5a4ce6d9eab9d987a",
+          "deliveryBytes": 246716,
           "dimensions": [
             1280,
             720
