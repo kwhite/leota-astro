@@ -99,11 +99,12 @@ const tags = defineCollection({
 });
 
 // Shared fields for a Blades NPC: who they are, where, and a 2:3 portrait.
+// Leave out width/height: the build fills in the image's real size from the media manifest.
 // `hidden: true` keeps someone off the built page (cards, standings, counts, links) until
 // they're revealed. It is not a secret: the source repo is public.
 const portrait = {
   name: z.string(), description: z.string(), district: z.string(),
-  image: z.string(), width: z.number(), height: z.number(),
+  image: z.string(), width: z.number().optional(), height: z.number().optional(),
   hidden: z.boolean().default(false),
 };
 // A personal tie between one NPC and one player character, named in `of`. `vice` marks the
@@ -134,7 +135,7 @@ const pages = defineCollection({
     chapters: z.array(z.object({ chapter: z.string(), title: z.string(), href: z.string().nullable() })).default([]),
     people: z.array(z.object({
       name: z.string(), mythos: z.string().nullable(), mythosStruck: z.boolean(),
-      neighborhood: z.string().nullable(), image: z.string(), width: z.number(), height: z.number(),
+      neighborhood: z.string().nullable(), image: z.string(), width: z.number().optional(), height: z.number().optional(),
       sheet: z.string().nullable(),
     })).default([]),
     // Blades in the Dark NPC gallery (/the-jacks-scoundrels/). Faction status runs -3 (war) to +3 (allies).
@@ -204,8 +205,9 @@ const characters = defineCollection({
     friend: tie,
     rival: tie,
     image: z.string().nullable().default(null),
-    width: z.number().default(1024),
-    height: z.number().default(1536),
+    // Optional: the build fills in the image's real size from the media manifest.
+    width: z.number().optional(),
+    height: z.number().optional(),
   }),
 });
 

@@ -35,7 +35,7 @@ We open with a phone call with Hans.
 
 - Hans will come with us to get us in to the factory since he's on the "allow list".
 - Original plan was to fake Rachel going through the furnace, but we don't have a powerless person willing to take that on.
-- Haimer has agreed to help Hans and Rachel disappear once we get them out, even though she can't go in with us.
+- Hamer has agreed to help Hans and Rachel disappear once we get them out, even though she can't go in with us.
 - So now we just grab Rachel and GTFO.
 - She's never going to go along with this, so Hans says we'll probably have to tie her up/knock her out/something, and he promises he wont' hate us for it.
 - We put Geoffrey in charge of the Rift of the GB witch once we get a hold of it.
