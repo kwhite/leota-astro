@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 757765019,
-  "deliveryBytes": 176076717,
-  "variantBytes": 206699014,
+  "sourceBytes": 808727949,
+  "deliveryBytes": 186443767,
+  "variantBytes": 214770088,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -21034,93 +21034,6 @@
       ]
     },
     {
-      "source": "/assets/images/2026/05/cillian-tennant.png",
-      "delivery": "/assets/images/2026/05/cillian-tennant.webp",
-      "sourceSha256": "576c833f9f9c90a69f58409ca59c6a61ce54a32c99ce686954dbf023abeb9729",
-      "deliverySha256": "d67bfaae5d4a0ad0b7c8da95f16dd3758c69e1d64fa84d7c5ef70516361596bb",
-      "sourceBytes": 6837593,
-      "deliveryBytes": 1035308,
-      "dimensions": [
-        1792,
-        2688
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": {
-        "encoder": "cwebp",
-        "method": 6,
-        "quality": 95,
-        "sharpYuv": true
-      },
-      "status": "converted",
-      "reason": "quality 95 sharp-YUV artwork",
-      "usedIn": [
-        "src/content/pages/people-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/05/cillian-tennant.w320.webp",
-          "deliverySha256": "f8c88c9261412d208cdffaa68246a2e9b76f9339a54c41d8e7106c13ae428bdf",
-          "deliveryBytes": 29678,
-          "dimensions": [
-            320,
-            480
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/cillian-tennant.w640.webp",
-          "deliverySha256": "a54af6b2e2c32c479296f8008bb7ff7fef34aab7f5bc4abe4c585ffbab326f6b",
-          "deliveryBytes": 78736,
-          "dimensions": [
-            640,
-            960
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/cillian-tennant.w960.webp",
-          "deliverySha256": "886f750d23d70d6c90b9f6382d66056e4b1f959bf7dd6e737e69918a648b3658",
-          "deliveryBytes": 190484,
-          "dimensions": [
-            960,
-            1440
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/cillian-tennant.w1280.webp",
-          "deliverySha256": "8eef68277eb436e08991639ecb5760c61294c2a75f3b0ad6a3f3079f550669ea",
-          "deliveryBytes": 491760,
-          "dimensions": [
-            1280,
-            1920
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
       "source": "/assets/images/2026/05/city-of-mist-map.jpg",
       "delivery": "/assets/images/2026/05/city-of-mist-map.jpg",
       "sourceSha256": "78071a940c667bef0b784e8909a1452412d787b654dbb6ba3ca4fadef7693a5b",
@@ -21290,93 +21203,6 @@
       ]
     },
     {
-      "source": "/assets/images/2026/05/daniel1.png",
-      "delivery": "/assets/images/2026/05/daniel1.webp",
-      "sourceSha256": "b49966be98afff606dc2ade5cb6149d61fa1066afaad728e0ff9a671c85cc5bf",
-      "deliverySha256": "1c4f9d7572ff0db9e0b36c4f6949abc9edb1edb7d111dc0ab293404a00896674",
-      "sourceBytes": 5287326,
-      "deliveryBytes": 447524,
-      "dimensions": [
-        1792,
-        2688
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": {
-        "encoder": "cwebp",
-        "method": 6,
-        "quality": 95,
-        "sharpYuv": true
-      },
-      "status": "converted",
-      "reason": "quality 95 sharp-YUV artwork",
-      "usedIn": [
-        "src/content/pages/people-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/05/daniel1.w320.webp",
-          "deliverySha256": "75a15e08d55ebc1cd1b38bc9c4fee8a5f63ba27671c362f4eb16cb822a0c7008",
-          "deliveryBytes": 17914,
-          "dimensions": [
-            320,
-            480
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/daniel1.w640.webp",
-          "deliverySha256": "90ce07d7c73afac708e171b83e4a37fb722c70a2201d59725a062ca9e1645262",
-          "deliveryBytes": 54296,
-          "dimensions": [
-            640,
-            960
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/daniel1.w960.webp",
-          "deliverySha256": "6b9e4920fa52c899d90a576b6eaaf62056fd1c8bec06fe5018a45ebae9cabe9d",
-          "deliveryBytes": 112900,
-          "dimensions": [
-            960,
-            1440
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/daniel1.w1280.webp",
-          "deliverySha256": "460a1407295713c2fd7d0ad865d4ebd2ecd82c9e97b16181e4430f5133b340eb",
-          "deliveryBytes": 199744,
-          "dimensions": [
-            1280,
-            1920
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
       "source": "/assets/images/2026/05/desktop740-1.jpg",
       "delivery": "/assets/images/2026/05/desktop740-1.jpg",
       "sourceSha256": "2fbf1a964c7463d97f832c3013ee4c6eb42f42ae05fec2f45fd4feda35439130",
@@ -21441,93 +21267,6 @@
           "dimensions": [
             320,
             240
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/05/geoffrey1.png",
-      "delivery": "/assets/images/2026/05/geoffrey1.webp",
-      "sourceSha256": "2bc51d46cd57524f2979a1acc485021f9a2b490a1836b0f15705e2d454597667",
-      "deliverySha256": "fb8b22c9122f5cd6da8b2dd5e384e5759a225b680abdba033bb382440f20522c",
-      "sourceBytes": 7081870,
-      "deliveryBytes": 1253398,
-      "dimensions": [
-        1792,
-        2688
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": {
-        "encoder": "cwebp",
-        "method": 6,
-        "quality": 95,
-        "sharpYuv": true
-      },
-      "status": "converted",
-      "reason": "quality 95 sharp-YUV artwork",
-      "usedIn": [
-        "src/content/pages/people-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/05/geoffrey1.w320.webp",
-          "deliverySha256": "7b79c9285229bfd08589325ea0a4ac4c7b9173b51830f9b2029b940a5beea581",
-          "deliveryBytes": 47010,
-          "dimensions": [
-            320,
-            480
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/geoffrey1.w640.webp",
-          "deliverySha256": "084aa940a581f652504f057127da24bc26caba32d3570ddd77196e22f86334c3",
-          "deliveryBytes": 164692,
-          "dimensions": [
-            640,
-            960
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/geoffrey1.w960.webp",
-          "deliverySha256": "7cb365f3f4318e3ca1e66b5f5fd89038d39683a9d83c3000df5769b57c3ce35e",
-          "deliveryBytes": 360070,
-          "dimensions": [
-            960,
-            1440
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/geoffrey1.w1280.webp",
-          "deliverySha256": "08e942cb217933c2ea67dbbe006c26c6669b8acab9e7f253b6b08413f0e64a80",
-          "deliveryBytes": 622262,
-          "dimensions": [
-            1280,
-            1920
           ],
           "settings": {
             "encoder": "cwebp",
@@ -21612,93 +21351,6 @@
           "delivery": "/assets/images/2026/05/isabella-aguilar.w1280.webp",
           "deliverySha256": "b60b4c5b6d9a7fcb4e78e27f36755af4dab9ccde1d7b5faf099ec9d88ccbc862",
           "deliveryBytes": 449520,
-          "dimensions": [
-            1280,
-            1920
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/05/london1.png",
-      "delivery": "/assets/images/2026/05/london1.webp",
-      "sourceSha256": "0e720b3e4da50d850ed225d7e355b131a9c69f0cae72faf564c1df798cd3a44c",
-      "deliverySha256": "1766ed1e212e3c50874b5afdea68af80e6568473d173db5f2eb17ed9154aacd3",
-      "sourceBytes": 5613542,
-      "deliveryBytes": 575092,
-      "dimensions": [
-        1792,
-        2688
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": {
-        "encoder": "cwebp",
-        "method": 6,
-        "quality": 95,
-        "sharpYuv": true
-      },
-      "status": "converted",
-      "reason": "quality 95 sharp-YUV artwork",
-      "usedIn": [
-        "src/content/pages/people-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/05/london1.w320.webp",
-          "deliverySha256": "48ca76cbba33e09aa7af7f0410f94aec7e70a139bfca1a624598e2517ecbdc2a",
-          "deliveryBytes": 29770,
-          "dimensions": [
-            320,
-            480
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/london1.w640.webp",
-          "deliverySha256": "b8887cea3b3b80e72ea0674e58dbab7995dafc7abfcff3e93d31337b0a3c7f93",
-          "deliveryBytes": 77186,
-          "dimensions": [
-            640,
-            960
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/london1.w960.webp",
-          "deliverySha256": "7f04b074c7e38229d5b0336f081500aca427a84b7627531bc723bce8bbceff6b",
-          "deliveryBytes": 139888,
-          "dimensions": [
-            960,
-            1440
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/london1.w1280.webp",
-          "deliverySha256": "054cd072e8ea7ed667a519789f1ab1d1c79c70ac5dc3a6144a68f3f73f25c3c2",
-          "deliveryBytes": 247774,
           "dimensions": [
             1280,
             1920
@@ -21877,93 +21529,6 @@
           "dimensions": [
             1280,
             853
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/05/maeve1.png",
-      "delivery": "/assets/images/2026/05/maeve1.webp",
-      "sourceSha256": "f6869cf619834f4da191998c90de99feed7080f2283d00ba0557051f295cbb55",
-      "deliverySha256": "34b186548d6a07f21edf9ec5e7d9aa00e40be2c45fcede17791a7f5e363f55ff",
-      "sourceBytes": 3479051,
-      "deliveryBytes": 459806,
-      "dimensions": [
-        1792,
-        2688
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": {
-        "encoder": "cwebp",
-        "method": 6,
-        "quality": 95,
-        "sharpYuv": true
-      },
-      "status": "converted",
-      "reason": "quality 95 sharp-YUV artwork",
-      "usedIn": [
-        "src/content/pages/people-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/05/maeve1.w320.webp",
-          "deliverySha256": "dcf137dc2dde62df8f3a8b14f97bd69ebc2d560a55e2bf15276e12c0773a9e17",
-          "deliveryBytes": 42186,
-          "dimensions": [
-            320,
-            480
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/maeve1.w640.webp",
-          "deliverySha256": "889ca4394057528a6847d21de333b9164fd42924a16dae9aa17d0b232eb87bcd",
-          "deliveryBytes": 114176,
-          "dimensions": [
-            640,
-            960
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/maeve1.w960.webp",
-          "deliverySha256": "5adb78ed410a7f2d329bc3acb6614d1ca60981b3fb5a1a2b0c2044a26daa8a5f",
-          "deliveryBytes": 204792,
-          "dimensions": [
-            960,
-            1440
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/maeve1.w1280.webp",
-          "deliverySha256": "92726561209278d9478855899d052a6dbb7e16cf99a37da3a4e89dd1348d7d8a",
-          "deliveryBytes": 299254,
-          "dimensions": [
-            1280,
-            1920
           ],
           "settings": {
             "encoder": "cwebp",
@@ -23485,93 +23050,6 @@
       ]
     },
     {
-      "source": "/assets/images/2026/05/sofia-sandoval.png",
-      "delivery": "/assets/images/2026/05/sofia-sandoval.webp",
-      "sourceSha256": "a04e336cd967ad972048c35a3924a3e4d081ba845462e51aaae073b60748ac6c",
-      "deliverySha256": "9def215a2a7391be8df06bbabee2a418d1b236ce85a04f11eacd214700b1abf9",
-      "sourceBytes": 7244873,
-      "deliveryBytes": 1312746,
-      "dimensions": [
-        1792,
-        2688
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": {
-        "encoder": "cwebp",
-        "method": 6,
-        "quality": 95,
-        "sharpYuv": true
-      },
-      "status": "converted",
-      "reason": "quality 95 sharp-YUV artwork",
-      "usedIn": [
-        "src/content/pages/people-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/05/sofia-sandoval.w320.webp",
-          "deliverySha256": "7ce78c66c3296959f1cba4581df55df64c48a66d5fd263f87d95531338f8802a",
-          "deliveryBytes": 31386,
-          "dimensions": [
-            320,
-            480
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/sofia-sandoval.w640.webp",
-          "deliverySha256": "ee512af7e3d1b3d4d9a69923a81390dea4c494b15bd628f3a7602fef072454e6",
-          "deliveryBytes": 108950,
-          "dimensions": [
-            640,
-            960
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/sofia-sandoval.w960.webp",
-          "deliverySha256": "f21d5d1a5f35ac2f722acfd9271cef25ba2ce4be7d3651106dca948a8965ebe2",
-          "deliveryBytes": 245210,
-          "dimensions": [
-            960,
-            1440
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/sofia-sandoval.w1280.webp",
-          "deliverySha256": "790214f6895bea1f080a5060ac465441df3d61f4afa59edfe5026b980e9f900c",
-          "deliveryBytes": 472140,
-          "dimensions": [
-            1280,
-            1920
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
       "source": "/assets/images/2026/05/tio-tez.png",
       "delivery": "/assets/images/2026/05/tio-tez.webp",
       "sourceSha256": "df9028b75460bfe6c1f0e48250d78e9e2b98512754e7b6860455b651dbea0262",
@@ -24158,180 +23636,6 @@
       ]
     },
     {
-      "source": "/assets/images/2026/06/fadi.png",
-      "delivery": "/assets/images/2026/06/fadi.webp",
-      "sourceSha256": "1b2caf538ec48cfe771f2cd4246e4c3b11ca81e73dc544cb3c5182432c6668a4",
-      "deliverySha256": "b3f9d89f0e25181ffe28f65300a083bfc77d5565a09139a9221e2991840bdee8",
-      "sourceBytes": 6215277,
-      "deliveryBytes": 749364,
-      "dimensions": [
-        1792,
-        2688
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": {
-        "encoder": "cwebp",
-        "method": 6,
-        "quality": 95,
-        "sharpYuv": true
-      },
-      "status": "converted",
-      "reason": "quality 95 sharp-YUV artwork",
-      "usedIn": [
-        "src/content/pages/people-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/06/fadi.w320.webp",
-          "deliverySha256": "dada86ef9c336c856c0ea80e07d3faf87ee7cab73eb653da87f8f83380af4380",
-          "deliveryBytes": 37700,
-          "dimensions": [
-            320,
-            480
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/06/fadi.w640.webp",
-          "deliverySha256": "78de321941d8600221e726dd96e417aa7a840fab4815e88a571166b1b89b0562",
-          "deliveryBytes": 117852,
-          "dimensions": [
-            640,
-            960
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/06/fadi.w960.webp",
-          "deliverySha256": "f9aa00e41bfd395981f2c0f8afc09ad6121ea9436a6e7d04122bb292bd0d8cb8",
-          "deliveryBytes": 238320,
-          "dimensions": [
-            960,
-            1440
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/06/fadi.w1280.webp",
-          "deliverySha256": "e7552495954ddb0fabca20e6e8e3cbe3aed634829190f274cc700b74d688fb1f",
-          "deliveryBytes": 390068,
-          "dimensions": [
-            1280,
-            1920
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/06/jessica-hamer.png",
-      "delivery": "/assets/images/2026/06/jessica-hamer.webp",
-      "sourceSha256": "efa12c4440f670179d5d60b598cfeb22654c06f913c878b53644e2bc35dfa5ac",
-      "deliverySha256": "1339ead00936ee648db0c68775d09be9e428efa38c8a2a805f6553d1103e201c",
-      "sourceBytes": 7301617,
-      "deliveryBytes": 1273936,
-      "dimensions": [
-        1792,
-        2688
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": {
-        "encoder": "cwebp",
-        "method": 6,
-        "quality": 95,
-        "sharpYuv": true
-      },
-      "status": "converted",
-      "reason": "quality 95 sharp-YUV artwork",
-      "usedIn": [
-        "src/content/pages/people-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/06/jessica-hamer.w320.webp",
-          "deliverySha256": "22c46be8a2f96e18b4765dd5a9d528075b7137bb616cbae23827bb0dbc3e8be2",
-          "deliveryBytes": 26408,
-          "dimensions": [
-            320,
-            480
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/06/jessica-hamer.w640.webp",
-          "deliverySha256": "f9d5d9b52f1fa4f21f6d7ae3f18d2222ebda8573b4d63c13fb330258b51e89a0",
-          "deliveryBytes": 76020,
-          "dimensions": [
-            640,
-            960
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/06/jessica-hamer.w960.webp",
-          "deliverySha256": "26d0888a4949d49a6ae5f3ab079a884b55a67fc45034eae9da37e4a3a672ee49",
-          "deliveryBytes": 196858,
-          "dimensions": [
-            960,
-            1440
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/06/jessica-hamer.w1280.webp",
-          "deliverySha256": "284baa7021793675ce17a17030c684464472010ba1840b426b810f3599745291",
-          "deliveryBytes": 476604,
-          "dimensions": [
-            1280,
-            1920
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
       "source": "/assets/images/2026/06/maeve-apt2-1.webp",
       "delivery": "/assets/images/2026/06/maeve-apt2-1.webp",
       "sourceSha256": "48878dcdd66952593227391315678802a5c68a1e56a0b7656132f9913aa2ecb8",
@@ -24475,93 +23779,6 @@
           "dimensions": [
             1280,
             853
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/06/michelle-adams.png",
-      "delivery": "/assets/images/2026/06/michelle-adams.webp",
-      "sourceSha256": "3c8b6d0e0d65f242654bd1827e9333617bf2166aa3ebc2bb6fc396d45aefd445",
-      "deliverySha256": "49cf1967347378dfa6c164cb58f56a6fd29bf37fc18548616cc417673f837e3c",
-      "sourceBytes": 6524994,
-      "deliveryBytes": 937728,
-      "dimensions": [
-        1792,
-        2688
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": {
-        "encoder": "cwebp",
-        "method": 6,
-        "quality": 95,
-        "sharpYuv": true
-      },
-      "status": "converted",
-      "reason": "quality 95 sharp-YUV artwork",
-      "usedIn": [
-        "src/content/pages/people-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/06/michelle-adams.w320.webp",
-          "deliverySha256": "8e518e277a2943a73060958de1f5feeb57838ddd729e7269a8c3d16c60c88570",
-          "deliveryBytes": 24304,
-          "dimensions": [
-            320,
-            480
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/06/michelle-adams.w640.webp",
-          "deliverySha256": "8f0e962d55346fb027071a5ef96bcf5f738b8a2fc0276b9496ff6f378d065c95",
-          "deliveryBytes": 68638,
-          "dimensions": [
-            640,
-            960
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/06/michelle-adams.w960.webp",
-          "deliverySha256": "404d9376ee35a01563a3de41676cf3ee00226e1843e885336d84612da3218068",
-          "deliveryBytes": 157642,
-          "dimensions": [
-            960,
-            1440
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/06/michelle-adams.w1280.webp",
-          "deliverySha256": "ac8dccfe05fcfbe76902a1a33b2f9d29a46f149c8db3b399376b83b6f66054d8",
-          "deliveryBytes": 323698,
-          "dimensions": [
-            1280,
-            1920
           ],
           "settings": {
             "encoder": "cwebp",
@@ -25057,160 +24274,6 @@
       ]
     },
     {
-      "source": "/assets/images/2026/06/wren3.png",
-      "delivery": "/assets/images/2026/06/wren3.webp",
-      "sourceSha256": "6964857dce6dbfee7d4ee35035fef826cd30323a086f4217515be04c56df7e2f",
-      "deliverySha256": "4a1e0708f724131a9a3642d41f42a51f2a09cb7e89f8da962305f44beb56f5f2",
-      "sourceBytes": 9043127,
-      "deliveryBytes": 1951350,
-      "dimensions": [
-        1792,
-        2688
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": {
-        "encoder": "cwebp",
-        "method": 6,
-        "quality": 95,
-        "sharpYuv": true
-      },
-      "status": "converted",
-      "reason": "quality 95 sharp-YUV artwork",
-      "usedIn": [
-        "src/content/pages/people-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/06/wren3.w320.webp",
-          "deliverySha256": "a91fc68e4a7b2132075d237f02f8d58cbe05c728884a34d639e4538e93cf9485",
-          "deliveryBytes": 25696,
-          "dimensions": [
-            320,
-            480
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/06/wren3.w640.webp",
-          "deliverySha256": "e6a93de22fb61ff2574b51cc1b07ed76277333ad6ea3414d037689641b5b5b50",
-          "deliveryBytes": 127768,
-          "dimensions": [
-            640,
-            960
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/06/wren3.w960.webp",
-          "deliverySha256": "fb8f91e8e07a232720c35ad8b025063914282f2bb0ffc1d8d235017ba314496b",
-          "deliveryBytes": 433850,
-          "dimensions": [
-            960,
-            1440
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/06/wren3.w1280.webp",
-          "deliverySha256": "e4bc405f76472ebead967073492a260ab965561793c9cec5cc41ffa524a5cdea",
-          "deliveryBytes": 921486,
-          "dimensions": [
-            1280,
-            1920
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/07/Rogelio-Lopez.webp",
-      "delivery": "/assets/images/2026/07/Rogelio-Lopez.webp",
-      "sourceSha256": "2dd1be4e2ece50ecdabd0c6ac1b2c6eae93cdd5a0cafe3cfe0c6f868033b0017",
-      "deliverySha256": "2dd1be4e2ece50ecdabd0c6ac1b2c6eae93cdd5a0cafe3cfe0c6f868033b0017",
-      "sourceBytes": 461088,
-      "deliveryBytes": 461088,
-      "dimensions": [
-        1792,
-        2688
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": null,
-      "status": "retained",
-      "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
-      "usedIn": [
-        "src/content/pages/people-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/07/Rogelio-Lopez.w320.webp",
-          "deliverySha256": "2708527840a4f3d19386f90a27725d5abfa6fbfab7eb14caef1ac4d7a4b15aa7",
-          "deliveryBytes": 38826,
-          "dimensions": [
-            320,
-            480
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/07/Rogelio-Lopez.w640.webp",
-          "deliverySha256": "f8afbd75d969de46815796edee2bb2fde6946cab46666d1a7fcfd40a99d53258",
-          "deliveryBytes": 128250,
-          "dimensions": [
-            640,
-            960
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/07/Rogelio-Lopez.w960.webp",
-          "deliverySha256": "f93577e27a575a6232b9c7dc6378fff2c910471fabf98ab1143d1a0b19db9f8e",
-          "deliveryBytes": 303736,
-          "dimensions": [
-            960,
-            1440
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
       "source": "/assets/images/2026/07/barrier.webp",
       "delivery": "/assets/images/2026/07/barrier.webp",
       "sourceSha256": "273ad51fbae3f9093266f563a8d05bebc7c657bc87059220423ab7ba2efe8147",
@@ -25436,311 +24499,6 @@
       ]
     },
     {
-      "source": "/assets/images/2026/07/jamie2.webp",
-      "delivery": "/assets/images/2026/07/jamie2.webp",
-      "sourceSha256": "f853a425ea8e836ad518c5bc725d1b048b88869aa78ef31d95127163a83ce247",
-      "deliverySha256": "f853a425ea8e836ad518c5bc725d1b048b88869aa78ef31d95127163a83ce247",
-      "sourceBytes": 68546,
-      "deliveryBytes": 68546,
-      "dimensions": [
-        1792,
-        2688
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": null,
-      "status": "retained",
-      "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
-      "usedIn": [
-        "src/content/pages/people-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/07/jamie2.w320.webp",
-          "deliverySha256": "1f1a1794e5abf2605eb6e4e17fca3a72fac3c5feff33fd1855829d25e8bfe61c",
-          "deliveryBytes": 14854,
-          "dimensions": [
-            320,
-            480
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/07/jamie2.w640.webp",
-          "deliverySha256": "a21c140ec4b27befdd0b580d269658a86c2a6df301273f15ba56f8d83896221e",
-          "deliveryBytes": 40292,
-          "dimensions": [
-            640,
-            960
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/07/john2.webp",
-      "delivery": "/assets/images/2026/07/john2.webp",
-      "sourceSha256": "794e9b2bc913bddd966ee18786d432e9b3ebf302e8b00c217d24b03317a5a9f6",
-      "deliverySha256": "794e9b2bc913bddd966ee18786d432e9b3ebf302e8b00c217d24b03317a5a9f6",
-      "sourceBytes": 188832,
-      "deliveryBytes": 188832,
-      "dimensions": [
-        1792,
-        2688
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": null,
-      "status": "retained",
-      "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
-      "usedIn": [
-        "src/content/pages/people-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/07/john2.w320.webp",
-          "deliverySha256": "c408a3fc81c18436f4866080e20a704558e4a9a24c38e7890222bcb8b46bba97",
-          "deliveryBytes": 34150,
-          "dimensions": [
-            320,
-            480
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/07/john2.w640.webp",
-          "deliverySha256": "155ee556b4df35691dc31c9e9c4ac6c664a3e2f429717de613c3567f89c3a137",
-          "deliveryBytes": 101440,
-          "dimensions": [
-            640,
-            960
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/07/kevin2.webp",
-      "delivery": "/assets/images/2026/07/kevin2.webp",
-      "sourceSha256": "06e05e4aa8ca64ee62f2a2bf4c7db16f76786b0e2fd5a68aa710513a6a45a6c5",
-      "deliverySha256": "06e05e4aa8ca64ee62f2a2bf4c7db16f76786b0e2fd5a68aa710513a6a45a6c5",
-      "sourceBytes": 127754,
-      "deliveryBytes": 127754,
-      "dimensions": [
-        1792,
-        2688
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": null,
-      "status": "retained",
-      "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
-      "usedIn": [
-        "src/content/pages/people-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/07/kevin2.w320.webp",
-          "deliverySha256": "71c8a004b421789f82434ea7a99fd553e05cfff54df66e31b93f52e65e4b8e19",
-          "deliveryBytes": 20408,
-          "dimensions": [
-            320,
-            480
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/07/kevin2.w640.webp",
-          "deliverySha256": "658b86730da72cde468e74a61e80f51412786e505655e2c30c86bc6e676dc2f7",
-          "deliveryBytes": 62148,
-          "dimensions": [
-            640,
-            960
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/07/kevin2.w960.webp",
-          "deliverySha256": "6d13c0a46f30eb466438723f2b9e1e1183710e37610f26f2422dc54002673a10",
-          "deliveryBytes": 118294,
-          "dimensions": [
-            960,
-            1440
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/07/la-colibri.webp",
-      "delivery": "/assets/images/2026/07/la-colibri.webp",
-      "sourceSha256": "c5fdb19024568777dbd391f5b3fb0fb5de95acb06942682bc955189328a03c52",
-      "deliverySha256": "c5fdb19024568777dbd391f5b3fb0fb5de95acb06942682bc955189328a03c52",
-      "sourceBytes": 313482,
-      "deliveryBytes": 313482,
-      "dimensions": [
-        1792,
-        2688
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": null,
-      "status": "retained",
-      "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
-      "usedIn": [
-        "src/content/pages/people-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/07/la-colibri.w320.webp",
-          "deliverySha256": "75ef84c4c18a67ba50beab1838422ad9c36c6112292d03c4cae1deb009e90165",
-          "deliveryBytes": 39646,
-          "dimensions": [
-            320,
-            480
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/07/la-colibri.w640.webp",
-          "deliverySha256": "efca52f3fead77c4ab3ff335f7149cc4434b969ea174de5477058dcdfbb567b0",
-          "deliveryBytes": 130598,
-          "dimensions": [
-            640,
-            960
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/07/la-colibri.w960.webp",
-          "deliverySha256": "937946466176c023543d23c98dce9629acb28b098da12578507299877c912303",
-          "deliveryBytes": 261876,
-          "dimensions": [
-            960,
-            1440
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/07/lanina.webp",
-      "delivery": "/assets/images/2026/07/lanina.webp",
-      "sourceSha256": "dad1d5d711a8a7c398243eac32afb6d561c0a84d1016cc4ed926735b121086a3",
-      "deliverySha256": "dad1d5d711a8a7c398243eac32afb6d561c0a84d1016cc4ed926735b121086a3",
-      "sourceBytes": 343426,
-      "deliveryBytes": 343426,
-      "dimensions": [
-        1792,
-        2688
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": null,
-      "status": "retained",
-      "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
-      "usedIn": [
-        "src/content/pages/people-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/07/lanina.w320.webp",
-          "deliverySha256": "5be670c89ac029bfc162472226fc37e48a12df526683ead808fa2d7440392496",
-          "deliveryBytes": 33128,
-          "dimensions": [
-            320,
-            480
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/07/lanina.w640.webp",
-          "deliverySha256": "6050188c2dd7451bf0187df620d5d9c2c47ec470e51b6fb55a1e6ecff306f976",
-          "deliveryBytes": 112238,
-          "dimensions": [
-            640,
-            960
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/07/lanina.w960.webp",
-          "deliverySha256": "780a05054159e2084a54ef3a1bd8f617df20db94a7f0de4767a985def0c9747d",
-          "deliveryBytes": 225252,
-          "dimensions": [
-            960,
-            1440
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
       "source": "/assets/images/2026/07/meatpacking-saturated.webp",
       "delivery": "/assets/images/2026/07/meatpacking-saturated.webp",
       "sourceSha256": "140c2b5bcce7feb0f49c856c16614e95f008a78326078d539a9e0cf0c151f49e",
@@ -25887,58 +24645,6 @@
           "dimensions": [
             960,
             640
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/07/rogelio-cover.webp",
-      "delivery": "/assets/images/2026/07/rogelio-cover.webp",
-      "sourceSha256": "08921baaabf2657edbf6854d9b2679ab3982ac74d0979eccc6a2ddeecb2966a0",
-      "deliverySha256": "08921baaabf2657edbf6854d9b2679ab3982ac74d0979eccc6a2ddeecb2966a0",
-      "sourceBytes": 38810,
-      "deliveryBytes": 38810,
-      "dimensions": [
-        1456,
-        816
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": null,
-      "status": "retained",
-      "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
-      "usedIn": [
-        "src/content/posts/1-2-chopping-block.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/07/rogelio-cover.w320.webp",
-          "deliverySha256": "f5721f44364c231a1c3ff63515da908b6e8a37ef0aaa2d67ee9014c979e23135",
-          "deliveryBytes": 13056,
-          "dimensions": [
-            320,
-            179
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/07/rogelio-cover.w640.webp",
-          "deliverySha256": "019d3820b14de273df1f1b77dd2763ffae203bea287349cb1d15ca276fbb3cf1",
-          "deliveryBytes": 35582,
-          "dimensions": [
-            640,
-            359
           ],
           "settings": {
             "encoder": "cwebp",
@@ -26646,58 +25352,6 @@
           "dimensions": [
             960,
             640
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/08/denver-morrison.webp",
-      "delivery": "/assets/images/2026/08/denver-morrison.webp",
-      "sourceSha256": "447f8c8e9398070c9d7eea9f0504cb32f01011da992d2c4ba2e11735b31d3c5f",
-      "deliverySha256": "447f8c8e9398070c9d7eea9f0504cb32f01011da992d2c4ba2e11735b31d3c5f",
-      "sourceBytes": 231164,
-      "deliveryBytes": 231164,
-      "dimensions": [
-        1792,
-        2688
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": null,
-      "status": "retained",
-      "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
-      "usedIn": [
-        "src/content/pages/people-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/08/denver-morrison.w320.webp",
-          "deliverySha256": "7e567ac5b266928f3ccef1c657afa305f4cee70dce51c55f236efa5cd908ed79",
-          "deliveryBytes": 39796,
-          "dimensions": [
-            320,
-            480
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/08/denver-morrison.w640.webp",
-          "deliverySha256": "1f2a75f9c56d275dccbca6afae82aaa538fd7ced68ae3fe41cc4cc5913c94143",
-          "deliveryBytes": 125236,
-          "dimensions": [
-            640,
-            960
           ],
           "settings": {
             "encoder": "cwebp",
@@ -27750,58 +26404,6 @@
           "dimensions": [
             640,
             427
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/09/serpent-mound.webp",
-      "delivery": "/assets/images/2026/09/serpent-mound.webp",
-      "sourceSha256": "7bacfd9803e1a0a6f4d150c1aa1a7eb04f3177a414866d0e1208b2a4a3430d5c",
-      "deliverySha256": "7bacfd9803e1a0a6f4d150c1aa1a7eb04f3177a414866d0e1208b2a4a3430d5c",
-      "sourceBytes": 71520,
-      "deliveryBytes": 71520,
-      "dimensions": [
-        1456,
-        816
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": null,
-      "status": "retained",
-      "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
-      "usedIn": [
-        "src/content/posts/1-10-queen-of-the-night.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/09/serpent-mound.w320.webp",
-          "deliverySha256": "110b3eb4a4b7b648cfc764bb0ae4181d5521e13244589c21a93dead78e9a333a",
-          "deliveryBytes": 16916,
-          "dimensions": [
-            320,
-            179
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/09/serpent-mound.w640.webp",
-          "deliverySha256": "3582a4ecdb5130fef082417759db2a8e9ef36c09027c73b818dcc5f69e4a7636",
-          "deliveryBytes": 55110,
-          "dimensions": [
-            640,
-            359
           ],
           "settings": {
             "encoder": "cwebp",
@@ -29630,93 +28232,6 @@
       ]
     },
     {
-      "source": "/assets/images/2026/11/reinforcements2.png",
-      "delivery": "/assets/images/2026/11/reinforcements2.webp",
-      "sourceSha256": "4d7db30c7075c9a1bc9786e64bd8408f28867ac967aac75fc7b7ca1f910a6493",
-      "deliverySha256": "9e5d22f4e837f6b521fe9b2aa52c2f078da67c9618864a155ec3576cb385a6b9",
-      "sourceBytes": 1558111,
-      "deliveryBytes": 211192,
-      "dimensions": [
-        1456,
-        816
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": {
-        "encoder": "cwebp",
-        "method": 6,
-        "quality": 95,
-        "sharpYuv": true
-      },
-      "status": "converted",
-      "reason": "quality 95 sharp-YUV artwork",
-      "usedIn": [
-        "src/content/posts/1-15-kings-of-the-day-part-1.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/11/reinforcements2.w320.webp",
-          "deliverySha256": "b23df4c9cb2afa28b9e8a3e4e8fa86e4a9f03e6de683a8e73d4e73dd335df86a",
-          "deliveryBytes": 16912,
-          "dimensions": [
-            320,
-            179
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/11/reinforcements2.w640.webp",
-          "deliverySha256": "18a971162fd1958c9064bb33e76886d6f841466fdd6e5e9fef4cec32f4c965d3",
-          "deliveryBytes": 53950,
-          "dimensions": [
-            640,
-            359
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/11/reinforcements2.w960.webp",
-          "deliverySha256": "cdc2f554441d430943fdc213dbed0503cdb7e3226ec4d15e3f8319c636875951",
-          "deliveryBytes": 108796,
-          "dimensions": [
-            960,
-            538
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/11/reinforcements2.w1280.webp",
-          "deliverySha256": "3c2e79c9fdf8101bdd4a5183f807149a7270d5b28a02d582dc89c0e357dcebf2",
-          "deliveryBytes": 164520,
-          "dimensions": [
-            1280,
-            717
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
       "source": "/assets/images/2026/11/riven2.png",
       "delivery": "/assets/images/2026/11/riven2.webp",
       "sourceSha256": "711e110c470449c45e67d8728db4e4a80fe4370344da06983cf08bc644c9cfba",
@@ -30774,6 +29289,93 @@
       ]
     },
     {
+      "source": "/assets/images/2026/12/chopping-block-noir.png",
+      "delivery": "/assets/images/2026/12/chopping-block-noir.webp",
+      "sourceSha256": "2f5345e02f325e91f2f60e7c73e34bf6ae60dd2e644ce2378b832cbbd318953b",
+      "deliverySha256": "a147a1945c3eb7d1d787b963cc96646d63f2d2c68993f38a6b6407fedac8fb36",
+      "sourceBytes": 1959016,
+      "deliveryBytes": 380210,
+      "dimensions": [
+        1456,
+        816
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/1-2-chopping-block.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/chopping-block-noir.w320.webp",
+          "deliverySha256": "d13714cc3ff45f249abcef69be0a88747e27a2566275872cc8dd24114c3b5ed9",
+          "deliveryBytes": 17282,
+          "dimensions": [
+            320,
+            179
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/chopping-block-noir.w640.webp",
+          "deliverySha256": "44a92b81062f84fdebae89b27042bbdfe2e64b7834085fd11d13e3b39777d414",
+          "deliveryBytes": 50324,
+          "dimensions": [
+            640,
+            359
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/chopping-block-noir.w960.webp",
+          "deliverySha256": "b894c09302ed79770c3203b66bfcc4f36366085aecd796286a77e97f09613870",
+          "deliveryBytes": 129500,
+          "dimensions": [
+            960,
+            538
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/chopping-block-noir.w1280.webp",
+          "deliverySha256": "e29de87397d1638a544485380b891c9429f0fc31c7b95723d26f045d3f3b8091",
+          "deliveryBytes": 274424,
+          "dimensions": [
+            1280,
+            717
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
       "source": "/assets/images/2026/12/doskvol-cover.png",
       "delivery": "/assets/images/2026/12/doskvol-cover.webp",
       "sourceSha256": "98b656df466cf797bae50caf9913de82dbaa4b87d6b2ca1f53871bf080f5478b",
@@ -31173,6 +29775,354 @@
       ]
     },
     {
+      "source": "/assets/images/2026/12/kings-of-the-day-pt1-noir.png",
+      "delivery": "/assets/images/2026/12/kings-of-the-day-pt1-noir.webp",
+      "sourceSha256": "5d64f71f4e63f1a88d8777090ebb5a4291e413bdc607af2b99e22c5d704db727",
+      "deliverySha256": "c2925342228613704ee75a77c98f9f076af20fcf2258a45f17e8d3b1061e599d",
+      "sourceBytes": 1449997,
+      "deliveryBytes": 224482,
+      "dimensions": [
+        1456,
+        816
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/1-15-kings-of-the-day-part-1.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/kings-of-the-day-pt1-noir.w320.webp",
+          "deliverySha256": "1b98b98e87b1d064830a5bb6d4b66fc8181a04eda83bcdacc5ef302f0d7a241e",
+          "deliveryBytes": 20526,
+          "dimensions": [
+            320,
+            179
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/kings-of-the-day-pt1-noir.w640.webp",
+          "deliverySha256": "af03b7301028b0dbc7e2efa91dabc2ddb423ed7822d94e1067d49ac9ca37964b",
+          "deliveryBytes": 64028,
+          "dimensions": [
+            640,
+            359
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/kings-of-the-day-pt1-noir.w960.webp",
+          "deliverySha256": "c5cf7ae432c23722f33e56ae684bf827e9c2c7b657d2eff7c9d58ae22f762169",
+          "deliveryBytes": 117906,
+          "dimensions": [
+            960,
+            538
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/kings-of-the-day-pt1-noir.w1280.webp",
+          "deliverySha256": "433c2747db0b5b85ae2b3fe067604bf12f88b49c000d2a37258fb186fcbdfe70",
+          "deliveryBytes": 186360,
+          "dimensions": [
+            1280,
+            717
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/queen-of-the-night-pt1-noir.png",
+      "delivery": "/assets/images/2026/12/queen-of-the-night-pt1-noir.webp",
+      "sourceSha256": "ee7ade0a768738991f6f6b04f19f994a8a81eb7598e8cf83dcf18e42cbc1021d",
+      "deliverySha256": "df9ed0cf6f770757fcd9eb7ce6aca3acc6b1b719ac35d5b6ef3ac2bb08edbbf8",
+      "sourceBytes": 1863368,
+      "deliveryBytes": 376780,
+      "dimensions": [
+        1456,
+        816
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/1-10-queen-of-the-night.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/queen-of-the-night-pt1-noir.w320.webp",
+          "deliverySha256": "d8d826977549c0f628e7f478389f12806a45cecf3d9f6e6293d240f2ffacb1d1",
+          "deliveryBytes": 17636,
+          "dimensions": [
+            320,
+            179
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/queen-of-the-night-pt1-noir.w640.webp",
+          "deliverySha256": "84c924f2d4b053c53417cb48ad904cc41114d757753c94b77dafb1c1d4acb2af",
+          "deliveryBytes": 66492,
+          "dimensions": [
+            640,
+            359
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/queen-of-the-night-pt1-noir.w960.webp",
+          "deliverySha256": "0ef233e8b4eeaaa1c1b3622d81298f78d8757f6e12e86e8957da61b79c4b3c05",
+          "deliveryBytes": 153262,
+          "dimensions": [
+            960,
+            538
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/queen-of-the-night-pt1-noir.w1280.webp",
+          "deliverySha256": "f65ef0db490e0150978f3457887af23ff72cc5041c4162f928443dc9df5e2c3b",
+          "deliveryBytes": 283068,
+          "dimensions": [
+            1280,
+            717
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/queen-of-the-night-pt2-noir.png",
+      "delivery": "/assets/images/2026/12/queen-of-the-night-pt2-noir.webp",
+      "sourceSha256": "81e84a02181fd650f7667fa95e8ebf97e5fd150d23ffa1b3fbbe93e19936627e",
+      "deliverySha256": "162335d864e58fa51135b5f209d1fe56b97c221dd346e7f3addb9301d468c365",
+      "sourceBytes": 1676049,
+      "deliveryBytes": 260900,
+      "dimensions": [
+        1456,
+        816
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/1-11-queen-of-the-night-part-2.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/queen-of-the-night-pt2-noir.w320.webp",
+          "deliverySha256": "125716226c3252a9ee3ef0e997eabe125d74d46863ee26b0d3b0c11f036dfc6b",
+          "deliveryBytes": 23542,
+          "dimensions": [
+            320,
+            179
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/queen-of-the-night-pt2-noir.w640.webp",
+          "deliverySha256": "7254b8b228bd38f9f7b84c5c933d6a001236c977ea2d03403eed6592c5f54847",
+          "deliveryBytes": 68840,
+          "dimensions": [
+            640,
+            359
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/queen-of-the-night-pt2-noir.w960.webp",
+          "deliverySha256": "40a63ed1abdfd6139b0765a87cc3ada81b0e996d682e293a866cfad947809a94",
+          "deliveryBytes": 130064,
+          "dimensions": [
+            960,
+            538
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/queen-of-the-night-pt2-noir.w1280.webp",
+          "deliverySha256": "25d1e5c3340b1b3dcf969cb2f8a6c8029d22279ea68d00c2cfb4ec426a2d026e",
+          "deliveryBytes": 209866,
+          "dimensions": [
+            1280,
+            717
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/queen-of-the-night-pt3-noir.png",
+      "delivery": "/assets/images/2026/12/queen-of-the-night-pt3-noir.webp",
+      "sourceSha256": "c6d234228bf884d4d0933cb46646b1e4ff5bcdd164ba1cdc9040751ef10f4013",
+      "deliverySha256": "0d1da6d601c90ea7fdba9eaf85848661ace975f04047eec452b2622ca7b4b356",
+      "sourceBytes": 1594699,
+      "deliveryBytes": 248476,
+      "dimensions": [
+        1456,
+        816
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/1-12-queen-of-the-night-part-3.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/queen-of-the-night-pt3-noir.w320.webp",
+          "deliverySha256": "b70981ae5e90e2fae1c478328d9dceaeba712761304e71bae9b473eb6109dfba",
+          "deliveryBytes": 21068,
+          "dimensions": [
+            320,
+            179
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/queen-of-the-night-pt3-noir.w640.webp",
+          "deliverySha256": "4ffce90648f67b34a22b408ae2371b11cee5cb7b07e0da0bee651d9e287862c1",
+          "deliveryBytes": 64040,
+          "dimensions": [
+            640,
+            359
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/queen-of-the-night-pt3-noir.w960.webp",
+          "deliverySha256": "3b1fec4a88996570bf87b85c29bbfeb1ea897b5c6a7852d3340c7018c1bc1cd8",
+          "deliveryBytes": 121444,
+          "dimensions": [
+            960,
+            538
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/queen-of-the-night-pt3-noir.w1280.webp",
+          "deliverySha256": "a64f7d9fb311491e716d55bdeeacbc573aa6689455b51bfa972f95e11f5d30b2",
+          "deliveryBytes": 199058,
+          "dimensions": [
+            1280,
+            717
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
       "source": "/assets/images/2026/12/raffello.png",
       "delivery": "/assets/images/2026/12/raffello.webp",
       "sourceSha256": "1b4e1ad61c9b1175fe922880a9b3a5adea4ceb90304825f1db265859c6db5dcd",
@@ -31321,6 +30271,63 @@
           "dimensions": [
             1280,
             720
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/rogelio-noir.png",
+      "delivery": "/assets/images/2026/12/rogelio-noir.webp",
+      "sourceSha256": "93bab1dc6bbe46f88dfc4da0e57be021840e47e34d0b8d6128898ba3a8f94fc2",
+      "deliverySha256": "8af8667489b9e513d34bf61ee310a36f46c59ff78096af1deb78a51fdbb1bfbd",
+      "sourceBytes": 1687701,
+      "deliveryBytes": 241536,
+      "dimensions": [
+        896,
+        1344
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/people-in-the-city.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/rogelio-noir.w320.webp",
+          "deliverySha256": "1ab45ca914e576c10ad86dd1aacb730e3a6776cf4f04fffa42c9bd336b7d36a8",
+          "deliveryBytes": 35364,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/rogelio-noir.w640.webp",
+          "deliverySha256": "f1242679ea4e53229dba618fe92f754c72aaadab66dd30975da80ea674c300b4",
+          "deliveryBytes": 127210,
+          "dimensions": [
+            640,
+            960
           ],
           "settings": {
             "encoder": "cwebp",
@@ -31563,6 +30570,93 @@
       ]
     },
     {
+      "source": "/assets/images/2026/12/to-conquer-is-human-noir.png",
+      "delivery": "/assets/images/2026/12/to-conquer-is-human-noir.webp",
+      "sourceSha256": "e9a26c7452528f206e65f1f74c69c0b386d9f67d780eca7c65e7027e36ccece2",
+      "deliverySha256": "9b836747c8f61e78ce93b583cea5b23b952ff6a2a1228603a72060c52a014a58",
+      "sourceBytes": 1381609,
+      "deliveryBytes": 150172,
+      "dimensions": [
+        1536,
+        768
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/1-13-to-conquer-is-human.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/to-conquer-is-human-noir.w320.webp",
+          "deliverySha256": "df263715ed2329254a032da8c81d5eb54a56150d26b32c533b5cd955ac072f03",
+          "deliveryBytes": 13354,
+          "dimensions": [
+            320,
+            160
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/to-conquer-is-human-noir.w640.webp",
+          "deliverySha256": "c2abc1267e34cc7a69102ca7108076d9e1141da16f9815876ed708e993c29cb4",
+          "deliveryBytes": 38750,
+          "dimensions": [
+            640,
+            320
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/to-conquer-is-human-noir.w960.webp",
+          "deliverySha256": "20ee8e4b9b5149118515e8224f0ab941ac091d6793612e1ef9b0520a89c36209",
+          "deliveryBytes": 75668,
+          "dimensions": [
+            960,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/to-conquer-is-human-noir.w1280.webp",
+          "deliverySha256": "7005f9b420aaabe58f424227f592ab5a51f2c3a66814065d93f1ad3a73af32d4",
+          "deliveryBytes": 116960,
+          "dimensions": [
+            1280,
+            640
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
       "source": "/assets/images/2026/12/viktor.png",
       "delivery": "/assets/images/2026/12/viktor.webp",
       "sourceSha256": "8bcd099f652c59d6d25c4d35912f9d36bc0e59ca0e187d4fe2cfb63ec429d045",
@@ -31744,6 +30838,1308 @@
           "dimensions": [
             960,
             640
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/com-arc2/adriana-noir.png",
+      "delivery": "/assets/images/com-arc2/adriana-noir.webp",
+      "sourceSha256": "0571d27f5eeb604af5fde1bd7f6fadbb620dd066be120f896a5780f9fef2491f",
+      "deliverySha256": "3ecdd116929a767cabbef1154498845eb14eb0a441343d518c1684b7aeda68af",
+      "sourceBytes": 7487348,
+      "deliveryBytes": 1347674,
+      "dimensions": [
+        1792,
+        2688
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/people-in-the-city.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/com-arc2/adriana-noir.w320.webp",
+          "deliverySha256": "086c89ab39fcfbcc6f08c921a52125992ebe42a1e921d92512704be620365998",
+          "deliveryBytes": 43286,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/adriana-noir.w640.webp",
+          "deliverySha256": "d2131afa8c18ef57c6c3a622988c3df777b780cd40d0582c734d1c453cdb6395",
+          "deliveryBytes": 130772,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/adriana-noir.w960.webp",
+          "deliverySha256": "034a2e351cbfd382121f0b71f24ba9c6596066ab2e591de8dd1af8524f0c12d0",
+          "deliveryBytes": 290414,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/adriana-noir.w1280.webp",
+          "deliverySha256": "723ec1672193dd6a785c493e6933bd39966581fdcb23f90da064c4fd4db4b802",
+          "deliveryBytes": 585622,
+          "dimensions": [
+            1280,
+            1920
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/com-arc2/cillian-noir1.png",
+      "delivery": "/assets/images/com-arc2/cillian-noir1.webp",
+      "sourceSha256": "d235b84e463492f9fcd5499eb016103c8f7ce9865d24a2fe3de58b9aae6b899b",
+      "deliverySha256": "9958792b81cf6f14b93ea07c2329e9d22f53dfb698c5bc713852fa2db79967b1",
+      "sourceBytes": 7064904,
+      "deliveryBytes": 1294260,
+      "dimensions": [
+        1792,
+        2688
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/people-in-the-city.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/com-arc2/cillian-noir1.w320.webp",
+          "deliverySha256": "840ba3e7843cb6aee4e3a8d0405af82911f3b530b28806a36b707b1f223b7f12",
+          "deliveryBytes": 45546,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/cillian-noir1.w640.webp",
+          "deliverySha256": "b741f9a76f7a9c1b268e549a9f7c9e5525ae61414b6a66f55b24692055f1ea2a",
+          "deliveryBytes": 154810,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/cillian-noir1.w960.webp",
+          "deliverySha256": "2d00bd179e8f1dbf38ffab369d0f2a1bb92485c0bb7c2c70b4766583206be4fc",
+          "deliveryBytes": 340134,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/cillian-noir1.w1280.webp",
+          "deliverySha256": "8cf31826f0fc700e61269ef4a1831a3130e683a1074a9d8510647490c3d26e0d",
+          "deliveryBytes": 628546,
+          "dimensions": [
+            1280,
+            1920
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/com-arc2/daniel-noir.png",
+      "delivery": "/assets/images/com-arc2/daniel-noir.webp",
+      "sourceSha256": "a609e399dda0aabf9a71225d1e7a2d09bbee1598d289e7d9faad360eff38deb4",
+      "deliverySha256": "4cf20c47c440f5ef604f5ab6a132274e78149ca87ee3710a5f014ee58d009f3b",
+      "sourceBytes": 6507414,
+      "deliveryBytes": 939130,
+      "dimensions": [
+        1792,
+        2688
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/people-in-the-city.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/com-arc2/daniel-noir.w320.webp",
+          "deliverySha256": "c46ed70ff836ec9a22c4fba351bcb6e800ac06176a75955d428336b2bbc3e480",
+          "deliveryBytes": 49352,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/daniel-noir.w640.webp",
+          "deliverySha256": "cc302346e58694fdd902240623d127e0c82347b1a993d00cc858ca21100e987a",
+          "deliveryBytes": 141198,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/daniel-noir.w960.webp",
+          "deliverySha256": "ed3d4898f43a756ce5c477ab4cba7b88e7998bf300e3639ab7019925c6c63005",
+          "deliveryBytes": 277630,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/daniel-noir.w1280.webp",
+          "deliverySha256": "ecc0084b5500003b7f89c31fe0e5ebbabc57d0d2dfd9de14e6301a8fe44801e9",
+          "deliveryBytes": 457252,
+          "dimensions": [
+            1280,
+            1920
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/com-arc2/denver-noir.png",
+      "delivery": "/assets/images/com-arc2/denver-noir.webp",
+      "sourceSha256": "8d96e73ad0b555240c00113698f64a80c29dc08b8d7f6eeb857f4f06875ee728",
+      "deliverySha256": "02c6d7a667ffe243e584f92e2418bd25dd94007edfd70a094b4208970c103b9f",
+      "sourceBytes": 8788082,
+      "deliveryBytes": 1932860,
+      "dimensions": [
+        1792,
+        2688
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/people-in-the-city.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/com-arc2/denver-noir.w320.webp",
+          "deliverySha256": "adae4d25aaab8f41c44db1ab230f591bdfde67c38cc721fb05b1a44cbcaa1774",
+          "deliveryBytes": 47726,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/denver-noir.w640.webp",
+          "deliverySha256": "bea3be5c11c98446732cef63ca0785580971a83ddc9220d7fd2d5c8f06a2eb21",
+          "deliveryBytes": 147448,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/denver-noir.w960.webp",
+          "deliverySha256": "729e8058c67b5e91406cda53c0297ab3fe9ceff9b52d36fd7622199b0a9c2fd8",
+          "deliveryBytes": 405084,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/denver-noir.w1280.webp",
+          "deliverySha256": "3775367c430d0894202be32494fa10eec6072a970159b28bc43db7c8e167c3f2",
+          "deliveryBytes": 876042,
+          "dimensions": [
+            1280,
+            1920
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/com-arc2/erica-noir.png",
+      "delivery": "/assets/images/com-arc2/erica-noir.webp",
+      "sourceSha256": "d2675bc123d19533dc7f4114d76aa43a72fd093310041e45b9c2f6987a060b53",
+      "deliverySha256": "587e3a2b28252373ad71c2aa017582a216b38975a03afd46954ce32d794640b1",
+      "sourceBytes": 1914346,
+      "deliveryBytes": 322996,
+      "dimensions": [
+        896,
+        1344
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/people-in-the-city.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/com-arc2/erica-noir.w320.webp",
+          "deliverySha256": "b97434c76b045c68b5f67a7da0bec47c9b01efbf1016bec1c86e04ff05bb2816",
+          "deliveryBytes": 46432,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/erica-noir.w640.webp",
+          "deliverySha256": "2b9d256411169de5e5746d398d9ce256b765e28f6ce30c8f9f8f239607a95ca2",
+          "deliveryBytes": 168058,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/com-arc2/fadi-noir.png",
+      "delivery": "/assets/images/com-arc2/fadi-noir.webp",
+      "sourceSha256": "90f3be68a87784f656e5beeab3f440c2818e3f5e674ab6a9557b31dea8f2c517",
+      "deliverySha256": "7836304340ab8d0e0bc600ba83cac855a3040574806c00c3e9b98b544af37a09",
+      "sourceBytes": 9178554,
+      "deliveryBytes": 1965764,
+      "dimensions": [
+        1792,
+        2688
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/people-in-the-city.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/com-arc2/fadi-noir.w320.webp",
+          "deliverySha256": "397a9fec223d3b274263daca8f8d703b8eb3ec51a32d433b6853ba7fee210578",
+          "deliveryBytes": 37768,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/fadi-noir.w640.webp",
+          "deliverySha256": "8df17540f0e719b8ed5fa7774cb80be8f6e06dd7bfea6415806bb938f6e5c0ad",
+          "deliveryBytes": 109670,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/fadi-noir.w960.webp",
+          "deliverySha256": "83e71ee64170d72885a7b175ae379ea2307671f98e1232cfd4d0961c20323319",
+          "deliveryBytes": 332360,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/fadi-noir.w1280.webp",
+          "deliverySha256": "bb64a53212053e085300f41ca6f8529653614e0df616bfa1a90ec3bcc79bbb86",
+          "deliveryBytes": 836110,
+          "dimensions": [
+            1280,
+            1920
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/com-arc2/geoffrey-noir.png",
+      "delivery": "/assets/images/com-arc2/geoffrey-noir.webp",
+      "sourceSha256": "8986b94154883e58c65e6ec3de206ef5938304c0847f3ad1369bfd13d80fd94b",
+      "deliverySha256": "ad56c176b41c54344f7be5a0e98048771f17c548d7138ee15ffb2dcc0caae851",
+      "sourceBytes": 8327562,
+      "deliveryBytes": 1786696,
+      "dimensions": [
+        1792,
+        2688
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/people-in-the-city.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/com-arc2/geoffrey-noir.w320.webp",
+          "deliverySha256": "9784c7c07022390f00b845fb289b4f79ff419f71ca1b935e545fc2d5838f1d40",
+          "deliveryBytes": 39834,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/geoffrey-noir.w640.webp",
+          "deliverySha256": "09c6b4c19d3dce9a58e29efab2090dde066074a88681db5ae583097988a6fd24",
+          "deliveryBytes": 119056,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/geoffrey-noir.w960.webp",
+          "deliverySha256": "36629c4ddcca4b30b35914deca99b99bee175be3d64512c7c537a316a313e251",
+          "deliveryBytes": 315802,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/geoffrey-noir.w1280.webp",
+          "deliverySha256": "ce3ba45af8303a18949f00198e99e00b3bffc411260100dac0930428f4e8e4b7",
+          "deliveryBytes": 764712,
+          "dimensions": [
+            1280,
+            1920
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/com-arc2/jamie-noir.png",
+      "delivery": "/assets/images/com-arc2/jamie-noir.webp",
+      "sourceSha256": "c4f6836f1fee68c000c6c8048c9c2c80198da1dc9b233c51126969563325c096",
+      "deliverySha256": "897a78f83d95522f8809c949a571d154ebb12883afbc10aa2e6f5396c3f92e49",
+      "sourceBytes": 7904077,
+      "deliveryBytes": 1520830,
+      "dimensions": [
+        1792,
+        2688
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/people-in-the-city.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/com-arc2/jamie-noir.w320.webp",
+          "deliverySha256": "8d9aace093facce1fcf61adae2eb5b614fd44f9708c481a0c1154f21018b31a8",
+          "deliveryBytes": 30688,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/jamie-noir.w640.webp",
+          "deliverySha256": "e862a51f06a5f3a9801d899558f2a2525cd4181ab399602b60c5d5cb73abf1c8",
+          "deliveryBytes": 90170,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/jamie-noir.w960.webp",
+          "deliverySha256": "05cd9997815575d1e714cf6b317987a416f338e75b49508963a2f573eb9aae0e",
+          "deliveryBytes": 262704,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/jamie-noir.w1280.webp",
+          "deliverySha256": "7335cdc50bfbf98945b82a9872a5dba1232431bfe5d51a21b8c69fc9c7281dae",
+          "deliveryBytes": 609254,
+          "dimensions": [
+            1280,
+            1920
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/com-arc2/jessica-noir.png",
+      "delivery": "/assets/images/com-arc2/jessica-noir.webp",
+      "sourceSha256": "ed935fa74b1f90b455cb7b9fc49c8f851f4640fa9e7a80a6776c1779cbfb54c7",
+      "deliverySha256": "6abcddeb63c5611d2cf39731436869e831b0a965084d7bc7ef62915ccbb81db8",
+      "sourceBytes": 2625453,
+      "deliveryBytes": 423630,
+      "dimensions": [
+        1093,
+        1640
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/people-in-the-city.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/com-arc2/jessica-noir.w320.webp",
+          "deliverySha256": "bfe348c19924b9dfb41287042744298c993b95014a579a6d9719ffead9b58628",
+          "deliveryBytes": 25614,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/jessica-noir.w640.webp",
+          "deliverySha256": "61cd2f8fde1cc8b7462f6a60379f301999326852566c7881c4dece56ac0846bc",
+          "deliveryBytes": 104368,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/jessica-noir.w960.webp",
+          "deliverySha256": "d7df42121029b8879530f448ef455f37b140f5ac86903921cadca47bf3ded5ce",
+          "deliveryBytes": 296210,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/com-arc2/john-noir.png",
+      "delivery": "/assets/images/com-arc2/john-noir.webp",
+      "sourceSha256": "8768284fa070df426e09489cc8e96cd59be218d718580352a24bdbfdb5ce13de",
+      "deliverySha256": "c56ec2124e528849a19a899bb781fb3e0a16561d02acef804a0fa566b7e6220a",
+      "sourceBytes": 1764100,
+      "deliveryBytes": 281682,
+      "dimensions": [
+        896,
+        1344
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/people-in-the-city.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/com-arc2/john-noir.w320.webp",
+          "deliverySha256": "49346549eafb9a78a0c0dfe80f54c82391668361775a4454781f3032c573dc54",
+          "deliveryBytes": 46350,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/john-noir.w640.webp",
+          "deliverySha256": "f43080b85c2f51bb3746080e997a1e905e20b9582df87e055e2835166587278b",
+          "deliveryBytes": 147348,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/com-arc2/kevin-noir.png",
+      "delivery": "/assets/images/com-arc2/kevin-noir.webp",
+      "sourceSha256": "e83c0a0dc4099574839bdb6948ff3ce1bf75a5d7bd3f251d07c38a55deb55a14",
+      "deliverySha256": "7cffb56d1c546dff45aea5671e1fcfc9b89622bc87c1481604c077b4b17dd977",
+      "sourceBytes": 6650855,
+      "deliveryBytes": 1115742,
+      "dimensions": [
+        1792,
+        2688
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/people-in-the-city.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/com-arc2/kevin-noir.w320.webp",
+          "deliverySha256": "9dc4d8852a29505bf7f335d6c73319569c0758dd9abf98cb86c63489a3addb99",
+          "deliveryBytes": 42874,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/kevin-noir.w640.webp",
+          "deliverySha256": "5d0b6b6f73ef9bcaf8a7e581a30cc455b29247d210f2ac32d9f0bb24acdb744f",
+          "deliveryBytes": 138750,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/kevin-noir.w960.webp",
+          "deliverySha256": "a8cf848e329b7901c366c2228d1811434e5ddd79f99694bf61cb1a29c2368b1c",
+          "deliveryBytes": 294354,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/kevin-noir.w1280.webp",
+          "deliverySha256": "a9cac000d1c92dbb78dc10940240fa6b5cc66c6d05e438ae9ad9115f7fa70ee2",
+          "deliveryBytes": 523046,
+          "dimensions": [
+            1280,
+            1920
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/com-arc2/london-emerald-v4.png",
+      "delivery": "/assets/images/com-arc2/london-emerald-v4.webp",
+      "sourceSha256": "55fc38d9322b5ad32517a87065036b84828a2b9b7a59d9cc7afb3a3eb93fe37d",
+      "deliverySha256": "622102464c8e276c161f23281b6341c09fb49def06f6cfb9c0abd994009e4d74",
+      "sourceBytes": 8177891,
+      "deliveryBytes": 979472,
+      "dimensions": [
+        1792,
+        2688
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/people-in-the-city.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/com-arc2/london-emerald-v4.w320.webp",
+          "deliverySha256": "192b698b3deb3dd11453cbd9f69150cbc582fb2938b5988bdd4f6b73c1c22c5f",
+          "deliveryBytes": 49118,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/london-emerald-v4.w640.webp",
+          "deliverySha256": "5f0cf541ec92a6406fbb66073d15643b3233a2d84edcff2c25799016617e4166",
+          "deliveryBytes": 140876,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/london-emerald-v4.w960.webp",
+          "deliverySha256": "9240ad5145586eaa5f5f3d51bc6b3ca65e3a917a65ec57dd0e066ff1af9782bf",
+          "deliveryBytes": 282152,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/london-emerald-v4.w1280.webp",
+          "deliverySha256": "261762d08aa235283f2827f8de3333002040ba3240eed1809675b6f891f743aa",
+          "deliveryBytes": 462540,
+          "dimensions": [
+            1280,
+            1920
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/com-arc2/maeve-noir.png",
+      "delivery": "/assets/images/com-arc2/maeve-noir.webp",
+      "sourceSha256": "d928d29b5e9b9d1bfa41c451111f893f45c7668333ea8b9ce5c69b48b1db6f31",
+      "deliverySha256": "c816df69f032ac497880e393197a1b99305b19578c266508c1058c9bbd47d45b",
+      "sourceBytes": 3790763,
+      "deliveryBytes": 443608,
+      "dimensions": [
+        1256,
+        1884
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/people-in-the-city.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/com-arc2/maeve-noir.w320.webp",
+          "deliverySha256": "f25eff397936d6d38d1787f7f001ddc3049929c3467a9948fc8ab03d75c716e0",
+          "deliveryBytes": 36488,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/maeve-noir.w640.webp",
+          "deliverySha256": "891e2248031d8c8ffbc28950464b08ffe185c5c472ba7fbcde21c16a4e9cefe3",
+          "deliveryBytes": 115360,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/maeve-noir.w960.webp",
+          "deliverySha256": "e72c5ab85e7ab5a9a15f2a030c5afc1fb4d40fb776eacbec8d251ab2eda30fd2",
+          "deliveryBytes": 256736,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/com-arc2/michelle-noir.png",
+      "delivery": "/assets/images/com-arc2/michelle-noir.webp",
+      "sourceSha256": "cb740fbf31da6c2d4e3836878ceb321a8af0f6c79ca545b8e93e32cfbabaace6",
+      "deliverySha256": "a81c2516f15b14bf527e0afe1ef89cfc93e8c89c983f7c9ae607d10b3b705a72",
+      "sourceBytes": 8834486,
+      "deliveryBytes": 2007782,
+      "dimensions": [
+        1792,
+        2688
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/people-in-the-city.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/com-arc2/michelle-noir.w320.webp",
+          "deliverySha256": "1c1b7a2a31661af5ff3e38973f0214d3c3860bfb417cad646d593379754161dc",
+          "deliveryBytes": 36226,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/michelle-noir.w640.webp",
+          "deliverySha256": "e075af65b9760a9b5e29a358638d83ddb95339d9b37fb645810e8e4b11e77e87",
+          "deliveryBytes": 112914,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/michelle-noir.w960.webp",
+          "deliverySha256": "6563140dccd7ef5c7050946e72922cd1a9173d6bec558b8265bab9fadbdbd601",
+          "deliveryBytes": 386932,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/michelle-noir.w1280.webp",
+          "deliverySha256": "003fbbccde519e441adff05074844eab19814b64eb3a61188db7b577a6997547",
+          "deliveryBytes": 875626,
+          "dimensions": [
+            1280,
+            1920
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/com-arc2/sofia-noir.png",
+      "delivery": "/assets/images/com-arc2/sofia-noir.webp",
+      "sourceSha256": "6ccb87b8c0280681dac860d12a1a6c8dacc4cd9c8b79c92cd64c52a7cd6d1673",
+      "deliverySha256": "77e51e566470f11ee2a942160b0a04daf2b9cddbd8d372124c6bd824443b4eb7",
+      "sourceBytes": 9180810,
+      "deliveryBytes": 2034856,
+      "dimensions": [
+        1792,
+        2688
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/people-in-the-city.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/com-arc2/sofia-noir.w320.webp",
+          "deliverySha256": "3b0b0bfa10af9b7266a8036c51dd2cd013c6033fbae18f9927bfa34fba9ddb2c",
+          "deliveryBytes": 37066,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/sofia-noir.w640.webp",
+          "deliverySha256": "cf7db91e9207ec76cd1495f168f42c87ddaea6a56457c741a3932d1b92ce8bbb",
+          "deliveryBytes": 126560,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/sofia-noir.w960.webp",
+          "deliverySha256": "cd97c6470cad298fd160f2addeda8b6fa511c4a64a4c0b29cae98b5c21796048",
+          "deliveryBytes": 417150,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/sofia-noir.w1280.webp",
+          "deliverySha256": "65c098430fa6ecf40242dbd81d67bc974b9998ecc1d3723023f850a8aba75cc1",
+          "deliveryBytes": 903872,
+          "dimensions": [
+            1280,
+            1920
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/com-arc2/wren-noir.png",
+      "delivery": "/assets/images/com-arc2/wren-noir.webp",
+      "sourceSha256": "394ada29b59f0b899feb313c6ee80a8e8b79056d75a19d0ebdc673792e1ede72",
+      "deliverySha256": "cce8e5bd0c63833f42ab75c2934dd5b3e65caa10c43eb757a0372f5ee1c3f625",
+      "sourceBytes": 9185849,
+      "deliveryBytes": 2139578,
+      "dimensions": [
+        1792,
+        2688
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/people-in-the-city.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/com-arc2/wren-noir.w320.webp",
+          "deliverySha256": "3d7cc7c6b87c9103926956dd3d9096deb14205dec888dc35551fe304261c6bca",
+          "deliveryBytes": 43966,
+          "dimensions": [
+            320,
+            480
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/wren-noir.w640.webp",
+          "deliverySha256": "73329f56a5c87da61a243d14d1516728eb5ba993f62a29f7341a4a5acd4188a2",
+          "deliveryBytes": 142106,
+          "dimensions": [
+            640,
+            960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/wren-noir.w960.webp",
+          "deliverySha256": "2b46b38c8d7f5b0cf8cf5d172ca64453859876bc02938477f3faf57723fcfa2d",
+          "deliveryBytes": 421748,
+          "dimensions": [
+            960,
+            1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/com-arc2/wren-noir.w1280.webp",
+          "deliverySha256": "ac8ac3f1d24b6322b1422f545021eecc0c390782739106f3cc0b3f72529cb18c",
+          "deliveryBytes": 915388,
+          "dimensions": [
+            1280,
+            1920
           ],
           "settings": {
             "encoder": "cwebp",
