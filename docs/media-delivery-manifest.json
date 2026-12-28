@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 861655872,
-  "deliveryBytes": 202157146,
-  "variantBytes": 223932752,
+  "sourceBytes": 864372145,
+  "deliveryBytes": 202652022,
+  "variantBytes": 224753582,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -28703,10 +28703,6 @@
         "src/content/pages/rite-and-riot-resources.mdx",
         "src/content/pages/rite-and-riot-scoundrels.md",
         "src/content/pages/rite-and-riot.md",
-        "src/content/pages/the-jacks-crew.md",
-        "src/content/pages/the-jacks-resources.mdx",
-        "src/content/pages/the-jacks-scoundrels.md",
-        "src/content/pages/the-jacks.md",
         "src/content/tags/the-jacks.json",
         "src/pages/survey/criminal-dossier.astro"
       ],
@@ -29342,6 +29338,111 @@
           "dimensions": [
             1280,
             720
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/jacks-cover.png",
+      "delivery": "/assets/images/2026/12/jacks-cover.webp",
+      "sourceSha256": "315ee5c3307d7d8dc4ad4f6fd68391c40a6c3040bfcf3908d9d4b75a44ba393c",
+      "deliverySha256": "daa2df3dba3a76083771adae732c6f945929fe64fddae5906161787d7613b636",
+      "sourceBytes": 2716273,
+      "deliveryBytes": 494876,
+      "dimensions": [
+        2172,
+        724
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/the-jacks-crew.md",
+        "src/content/pages/the-jacks-resources.mdx",
+        "src/content/pages/the-jacks-scoundrels.md",
+        "src/content/pages/the-jacks.md"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/jacks-cover.w320.webp",
+          "deliverySha256": "47597ae6b89ee3d5b60e2754ed1938e6b0ee02ee873aadcedc3f31300c392857",
+          "deliveryBytes": 18008,
+          "dimensions": [
+            320,
+            107
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/jacks-cover.w640.webp",
+          "deliverySha256": "2d51c9624a460f09d1e125e7c3981d4781908653eb96149ba0cdcefa839b3d08",
+          "deliveryBytes": 61148,
+          "dimensions": [
+            640,
+            213
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/jacks-cover.w960.webp",
+          "deliverySha256": "c57e8c43029c96d47f6ffb3aa5470cffb743d2261e6d8dcae45953b7f157d0c7",
+          "deliveryBytes": 125900,
+          "dimensions": [
+            960,
+            320
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/jacks-cover.w1280.webp",
+          "deliverySha256": "9c549b707c1e9357f31dfc5bc6eab15bb33d8d2b2ca6e75714efa16a8b66b244",
+          "deliveryBytes": 208408,
+          "dimensions": [
+            1280,
+            427
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/jacks-cover.w1920.webp",
+          "deliverySha256": "0c95d60b6e0732f2d40b701b68865257d9a9313ff2dce019d1149ffbf8650ffa",
+          "deliveryBytes": 407366,
+          "dimensions": [
+            1920,
+            640
           ],
           "settings": {
             "encoder": "cwebp",

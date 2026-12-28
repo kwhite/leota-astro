@@ -2,7 +2,7 @@
 title: "The Jacks"
 description: "A criminal legacy in the haunted city of Doskvol."
 campaign: the-jacks
-cover: /assets/images/2026/12/doskvol-cover.png
+cover: /assets/images/2026/12/jacks-cover.png
 campaignSection: overview
 ---
 
