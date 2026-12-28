@@ -48,7 +48,7 @@ The Lwa most closely associated with chaos in Haitian Vodou is [Kalfu](https://a
 ## The Aftermath
 
 - Rachel warns the group that they have no idea what they’ve done and who they have angered. *(They kinda do.)*
-- Rachel and Hans escape to Jessica Haimer, who helps them disappear.
+- Rachel and Hans escape to Jessica Hamer, who helps them disappear.
 - Jamie, The Final Girl, appears dragging Alona Wainright with her.
 - The group binds and blindfolds Alona, taking her tincture necklace.
 - Maeve waits with Alona and the abductees to turn them all over to the police.
