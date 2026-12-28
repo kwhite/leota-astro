@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 845327494,
-  "deliveryBytes": 199697969,
-  "variantBytes": 221328646,
+  "sourceBytes": 861655872,
+  "deliveryBytes": 202157146,
+  "variantBytes": 223932752,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -5271,88 +5271,6 @@
           "dimensions": [
             1280,
             731
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2025/02/IMG_0502.jpeg",
-      "delivery": "/assets/images/2025/02/IMG_0502.jpeg",
-      "sourceSha256": "e839ecb006950be81597bcb0693c43436e302bd2f9332948d6909b315d55c17e",
-      "deliverySha256": "e839ecb006950be81597bcb0693c43436e302bd2f9332948d6909b315d55c17e",
-      "sourceBytes": 154237,
-      "deliveryBytes": 154237,
-      "dimensions": [
-        1977,
-        1172
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": null,
-      "status": "retained",
-      "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
-      "usedIn": [
-        "src/content/tags/city-of-mist.json"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2025/02/IMG_0502.w320.webp",
-          "deliverySha256": "8a67fcbe6a44b02e722137eda2984c667e6186b40b219e5579ada7d96934c559",
-          "deliveryBytes": 17110,
-          "dimensions": [
-            320,
-            190
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2025/02/IMG_0502.w640.webp",
-          "deliverySha256": "6d7585b5097c4b66c7cef9abb3d17d50ddae60e15de281e542642595a5f92380",
-          "deliveryBytes": 50436,
-          "dimensions": [
-            640,
-            379
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2025/02/IMG_0502.w960.webp",
-          "deliverySha256": "650160a2460024c7eba9092af5af52ea5f208ae1caa4f6c07e817cd63a6b089f",
-          "deliveryBytes": 96850,
-          "dimensions": [
-            960,
-            569
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2025/02/IMG_0502.w1280.webp",
-          "deliverySha256": "de023d6661d5e8edf6fa9eeeeba171e915d39c961a95ee492283af3e3a633991",
-          "deliveryBytes": 146240,
-          "dimensions": [
-            1280,
-            759
           ],
           "settings": {
             "encoder": "cwebp",
@@ -21170,93 +21088,6 @@
       ]
     },
     {
-      "source": "/assets/images/2026/05/city-of-mist.png",
-      "delivery": "/assets/images/2026/05/city-of-mist.webp",
-      "sourceSha256": "ff2df2fb58a3d49454b06a226ba2e0cca8a7537bed094f0115ebb9a0c1d0a94c",
-      "deliverySha256": "a5449663ce2961c792caad9752594708bb4ea2975dbf7b42f05e376ff27e7b31",
-      "sourceBytes": 1746984,
-      "deliveryBytes": 380470,
-      "dimensions": [
-        1904,
-        640
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": {
-        "encoder": "cwebp",
-        "method": 6,
-        "quality": 95,
-        "sharpYuv": true
-      },
-      "status": "converted",
-      "reason": "quality 95 sharp-YUV artwork",
-      "usedIn": [
-        "src/content/pages/com-system-modifications.md"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/05/city-of-mist.w320.webp",
-          "deliverySha256": "e65f14554755ea99442b9c39e45b2d0119e040ebe2c63a840363da4ceed19c54",
-          "deliveryBytes": 17286,
-          "dimensions": [
-            320,
-            108
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/city-of-mist.w640.webp",
-          "deliverySha256": "57a065f91757409594ef0157889dc9353dbc48ae18f09ba32236343520def4e0",
-          "deliveryBytes": 58258,
-          "dimensions": [
-            640,
-            215
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/city-of-mist.w960.webp",
-          "deliverySha256": "85e3086b61af025b5b2799b3f7ffab1de63c032c17f7dbdd20c4223e18bfcb0f",
-          "deliveryBytes": 121110,
-          "dimensions": [
-            960,
-            323
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/city-of-mist.w1280.webp",
-          "deliverySha256": "0844818bbc2625cde2e252fb6a96d2838b7cbe75d190d0aababdff91af2b8a5d",
-          "deliveryBytes": 197558,
-          "dimensions": [
-            1280,
-            430
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
       "source": "/assets/images/2026/05/desktop740-1.jpg",
       "delivery": "/assets/images/2026/05/desktop740-1.jpg",
       "sourceSha256": "2fbf1a964c7463d97f832c3013ee4c6eb42f42ae05fec2f45fd4feda35439130",
@@ -22540,384 +22371,6 @@
           "dimensions": [
             1280,
             717
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/05/musetta._dramatic_low_angle_looking_up_at_six_silhouetted_figur_8e265eba-592c-4a9d-8900-251bc271583a-1.png",
-      "delivery": "/assets/images/2026/05/musetta._dramatic_low_angle_looking_up_at_six_silhouetted_figur_8e265eba-592c-4a9d-8900-251bc271583a-1.webp",
-      "sourceSha256": "a041c2a3c31fcdc13ec673abd7efcfb7030c3fe5c1887026dea3df41278944b3",
-      "deliverySha256": "afea778861dd74610ab6fcaeb9720b3c5874b204bb506c045d0bee843f298f0d",
-      "sourceBytes": 2701913,
-      "deliveryBytes": 352832,
-      "dimensions": [
-        2000,
-        672
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": {
-        "encoder": "cwebp",
-        "method": 6,
-        "quality": 95,
-        "sharpYuv": true
-      },
-      "status": "converted",
-      "reason": "quality 95 sharp-YUV artwork",
-      "usedIn": [
-        "src/content/pages/city-of-mist.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/05/musetta._dramatic_low_angle_looking_up_at_six_silhouetted_figur_8e265eba-592c-4a9d-8900-251bc271583a-1.w320.webp",
-          "deliverySha256": "52b3b5d478a2215e5a3dd67a2d64d7aa95ca3be01cf0c8912db496a5c4a5066f",
-          "deliveryBytes": 12506,
-          "dimensions": [
-            320,
-            108
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/musetta._dramatic_low_angle_looking_up_at_six_silhouetted_figur_8e265eba-592c-4a9d-8900-251bc271583a-1.w640.webp",
-          "deliverySha256": "2c4e42213cbea2416916b09a1af4f767a87f84b21b4495f44f78ad7b11e8dc57",
-          "deliveryBytes": 41208,
-          "dimensions": [
-            640,
-            215
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/musetta._dramatic_low_angle_looking_up_at_six_silhouetted_figur_8e265eba-592c-4a9d-8900-251bc271583a-1.w960.webp",
-          "deliverySha256": "6a33d9b4b626d0e94ebeccf2e2e3fe438ba5a7edec0463bf521c1f75a84c0488",
-          "deliveryBytes": 89366,
-          "dimensions": [
-            960,
-            323
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/musetta._dramatic_low_angle_looking_up_at_six_silhouetted_figur_8e265eba-592c-4a9d-8900-251bc271583a-1.w1280.webp",
-          "deliverySha256": "bfd9e2e46e0f58930a291081bbbebb8e57c55c8287074c4893106469c8c8dd16",
-          "deliveryBytes": 152906,
-          "dimensions": [
-            1280,
-            430
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/musetta._dramatic_low_angle_looking_up_at_six_silhouetted_figur_8e265eba-592c-4a9d-8900-251bc271583a-1.w1920.webp",
-          "deliverySha256": "cebaf4ab38d7a2614b3f9b5a0ea33c3b0c7cd4f328cd8421ab808fbfa50d6291",
-          "deliveryBytes": 323950,
-          "dimensions": [
-            1920,
-            645
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/05/musetta._dramatic_low_angle_looking_up_at_six_silhouetted_figur_8e265eba-592c-4a9d-8900-251bc271583a.png",
-      "delivery": "/assets/images/2026/05/musetta._dramatic_low_angle_looking_up_at_six_silhouetted_figur_8e265eba-592c-4a9d-8900-251bc271583a.webp",
-      "sourceSha256": "a041c2a3c31fcdc13ec673abd7efcfb7030c3fe5c1887026dea3df41278944b3",
-      "deliverySha256": "afea778861dd74610ab6fcaeb9720b3c5874b204bb506c045d0bee843f298f0d",
-      "sourceBytes": 2701913,
-      "deliveryBytes": 352832,
-      "dimensions": [
-        2000,
-        672
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": {
-        "encoder": "cwebp",
-        "method": 6,
-        "quality": 95,
-        "sharpYuv": true
-      },
-      "status": "converted",
-      "reason": "quality 95 sharp-YUV artwork",
-      "usedIn": [
-        "src/config.ts"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/05/musetta._dramatic_low_angle_looking_up_at_six_silhouetted_figur_8e265eba-592c-4a9d-8900-251bc271583a.w320.webp",
-          "deliverySha256": "52b3b5d478a2215e5a3dd67a2d64d7aa95ca3be01cf0c8912db496a5c4a5066f",
-          "deliveryBytes": 12506,
-          "dimensions": [
-            320,
-            108
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/musetta._dramatic_low_angle_looking_up_at_six_silhouetted_figur_8e265eba-592c-4a9d-8900-251bc271583a.w640.webp",
-          "deliverySha256": "2c4e42213cbea2416916b09a1af4f767a87f84b21b4495f44f78ad7b11e8dc57",
-          "deliveryBytes": 41208,
-          "dimensions": [
-            640,
-            215
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/musetta._dramatic_low_angle_looking_up_at_six_silhouetted_figur_8e265eba-592c-4a9d-8900-251bc271583a.w960.webp",
-          "deliverySha256": "6a33d9b4b626d0e94ebeccf2e2e3fe438ba5a7edec0463bf521c1f75a84c0488",
-          "deliveryBytes": 89366,
-          "dimensions": [
-            960,
-            323
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/musetta._dramatic_low_angle_looking_up_at_six_silhouetted_figur_8e265eba-592c-4a9d-8900-251bc271583a.w1280.webp",
-          "deliverySha256": "bfd9e2e46e0f58930a291081bbbebb8e57c55c8287074c4893106469c8c8dd16",
-          "deliveryBytes": 152906,
-          "dimensions": [
-            1280,
-            430
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/musetta._dramatic_low_angle_looking_up_at_six_silhouetted_figur_8e265eba-592c-4a9d-8900-251bc271583a.w1920.webp",
-          "deliverySha256": "cebaf4ab38d7a2614b3f9b5a0ea33c3b0c7cd4f328cd8421ab808fbfa50d6291",
-          "deliveryBytes": 323950,
-          "dimensions": [
-            1920,
-            645
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/05/musetta._six_silhouetted_figures_from_behind_on_rain-slicked__a509e987-720d-4d51-8944-4b159e3c3a48_1-1.png",
-      "delivery": "/assets/images/2026/05/musetta._six_silhouetted_figures_from_behind_on_rain-slicked__a509e987-720d-4d51-8944-4b159e3c3a48_1-1.webp",
-      "sourceSha256": "ff2df2fb58a3d49454b06a226ba2e0cca8a7537bed094f0115ebb9a0c1d0a94c",
-      "deliverySha256": "a5449663ce2961c792caad9752594708bb4ea2975dbf7b42f05e376ff27e7b31",
-      "sourceBytes": 1746984,
-      "deliveryBytes": 380470,
-      "dimensions": [
-        1904,
-        640
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": {
-        "encoder": "cwebp",
-        "method": 6,
-        "quality": 95,
-        "sharpYuv": true
-      },
-      "status": "converted",
-      "reason": "quality 95 sharp-YUV artwork",
-      "usedIn": [
-        "src/content/pages/neighborhoods-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/05/musetta._six_silhouetted_figures_from_behind_on_rain-slicked__a509e987-720d-4d51-8944-4b159e3c3a48_1-1.w320.webp",
-          "deliverySha256": "e65f14554755ea99442b9c39e45b2d0119e040ebe2c63a840363da4ceed19c54",
-          "deliveryBytes": 17286,
-          "dimensions": [
-            320,
-            108
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/musetta._six_silhouetted_figures_from_behind_on_rain-slicked__a509e987-720d-4d51-8944-4b159e3c3a48_1-1.w640.webp",
-          "deliverySha256": "57a065f91757409594ef0157889dc9353dbc48ae18f09ba32236343520def4e0",
-          "deliveryBytes": 58258,
-          "dimensions": [
-            640,
-            215
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/musetta._six_silhouetted_figures_from_behind_on_rain-slicked__a509e987-720d-4d51-8944-4b159e3c3a48_1-1.w960.webp",
-          "deliverySha256": "85e3086b61af025b5b2799b3f7ffab1de63c032c17f7dbdd20c4223e18bfcb0f",
-          "deliveryBytes": 121110,
-          "dimensions": [
-            960,
-            323
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/musetta._six_silhouetted_figures_from_behind_on_rain-slicked__a509e987-720d-4d51-8944-4b159e3c3a48_1-1.w1280.webp",
-          "deliverySha256": "0844818bbc2625cde2e252fb6a96d2838b7cbe75d190d0aababdff91af2b8a5d",
-          "deliveryBytes": 197558,
-          "dimensions": [
-            1280,
-            430
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/05/musetta._six_silhouetted_figures_from_behind_on_rain-slicked__a509e987-720d-4d51-8944-4b159e3c3a48_1.png",
-      "delivery": "/assets/images/2026/05/musetta._six_silhouetted_figures_from_behind_on_rain-slicked__a509e987-720d-4d51-8944-4b159e3c3a48_1.webp",
-      "sourceSha256": "ff2df2fb58a3d49454b06a226ba2e0cca8a7537bed094f0115ebb9a0c1d0a94c",
-      "deliverySha256": "a5449663ce2961c792caad9752594708bb4ea2975dbf7b42f05e376ff27e7b31",
-      "sourceBytes": 1746984,
-      "deliveryBytes": 380470,
-      "dimensions": [
-        1904,
-        640
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": {
-        "encoder": "cwebp",
-        "method": 6,
-        "quality": 95,
-        "sharpYuv": true
-      },
-      "status": "converted",
-      "reason": "quality 95 sharp-YUV artwork",
-      "usedIn": [
-        "src/content/pages/people-in-the-city.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/05/musetta._six_silhouetted_figures_from_behind_on_rain-slicked__a509e987-720d-4d51-8944-4b159e3c3a48_1.w320.webp",
-          "deliverySha256": "e65f14554755ea99442b9c39e45b2d0119e040ebe2c63a840363da4ceed19c54",
-          "deliveryBytes": 17286,
-          "dimensions": [
-            320,
-            108
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/musetta._six_silhouetted_figures_from_behind_on_rain-slicked__a509e987-720d-4d51-8944-4b159e3c3a48_1.w640.webp",
-          "deliverySha256": "57a065f91757409594ef0157889dc9353dbc48ae18f09ba32236343520def4e0",
-          "deliveryBytes": 58258,
-          "dimensions": [
-            640,
-            215
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/musetta._six_silhouetted_figures_from_behind_on_rain-slicked__a509e987-720d-4d51-8944-4b159e3c3a48_1.w960.webp",
-          "deliverySha256": "85e3086b61af025b5b2799b3f7ffab1de63c032c17f7dbdd20c4223e18bfcb0f",
-          "deliveryBytes": 121110,
-          "dimensions": [
-            960,
-            323
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/05/musetta._six_silhouetted_figures_from_behind_on_rain-slicked__a509e987-720d-4d51-8944-4b159e3c3a48_1.w1280.webp",
-          "deliverySha256": "0844818bbc2625cde2e252fb6a96d2838b7cbe75d190d0aababdff91af2b8a5d",
-          "deliveryBytes": 197558,
-          "dimensions": [
-            1280,
-            430
           ],
           "settings": {
             "encoder": "cwebp",
@@ -24863,59 +24316,6 @@
       ]
     },
     {
-      "source": "/assets/images/2026/08/barn.webp",
-      "delivery": "/assets/images/2026/08/barn.webp",
-      "sourceSha256": "7c7e2723b8b917b404bd71e499c69ad462f27ed05eb955cbfe3f40f96d56691d",
-      "deliverySha256": "7c7e2723b8b917b404bd71e499c69ad462f27ed05eb955cbfe3f40f96d56691d",
-      "sourceBytes": 44360,
-      "deliveryBytes": 44360,
-      "dimensions": [
-        1344,
-        896
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": null,
-      "status": "retained",
-      "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
-      "usedIn": [
-        "src/content/posts/1-5-when-the-cats-away-summary.mdx",
-        "src/content/posts/1-5-when-the-cats-away.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/08/barn.w320.webp",
-          "deliverySha256": "ca057e536042eeefd42390fa7f2c2466f5d92ce9daef5bfbdfe4ae8eaa6d9405",
-          "deliveryBytes": 13508,
-          "dimensions": [
-            320,
-            213
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/08/barn.w640.webp",
-          "deliverySha256": "92d774b8cba9e93b497b9fddad9f00d33e3bd93237357045cd237dc1cbbce5d6",
-          "deliveryBytes": 40632,
-          "dimensions": [
-            640,
-            427
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
       "source": "/assets/images/2026/08/briana5-1.webp",
       "delivery": "/assets/images/2026/08/briana5-1.webp",
       "sourceSha256": "36412029d2a2b96bdd3cacbceb5affe55524f631a199c60044319476e952a2c2",
@@ -25384,125 +24784,6 @@
       ]
     },
     {
-      "source": "/assets/images/2026/08/keviv-denver-3.webp",
-      "delivery": "/assets/images/2026/08/keviv-denver-3.webp",
-      "sourceSha256": "3e2711614463aa21fef4befffdd8bcc80e8b5f362fbd71ff464152e57958c926",
-      "deliverySha256": "3e2711614463aa21fef4befffdd8bcc80e8b5f362fbd71ff464152e57958c926",
-      "sourceBytes": 64420,
-      "deliveryBytes": 64420,
-      "dimensions": [
-        2000,
-        1121
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": null,
-      "status": "retained",
-      "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
-      "usedIn": [
-        "src/content/posts/1-3-gravity.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/08/keviv-denver-3.w320.webp",
-          "deliverySha256": "8fbb9e0c2c973b549e0fc02215a0fec753865324fd9d720a2734d0d41de18d47",
-          "deliveryBytes": 10544,
-          "dimensions": [
-            320,
-            179
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/08/keviv-denver-3.w640.webp",
-          "deliverySha256": "21190bb024e15ea14f2bd80e052658f4f81bde22f22ff5f328a8e6d22847c524",
-          "deliveryBytes": 29212,
-          "dimensions": [
-            640,
-            359
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/08/keviv-denver-3.w960.webp",
-          "deliverySha256": "7ff0550701773614ba0757e6367be84ebf8527e795012fb98881c3d04b30a87b",
-          "deliveryBytes": 49816,
-          "dimensions": [
-            960,
-            538
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/08/killing-fields.webp",
-      "delivery": "/assets/images/2026/08/killing-fields.webp",
-      "sourceSha256": "fb0f46019f66f8e5d81b630ced75603b98f76f67ca19e22daeb1091a9d4162f3",
-      "deliverySha256": "fb0f46019f66f8e5d81b630ced75603b98f76f67ca19e22daeb1091a9d4162f3",
-      "sourceBytes": 87872,
-      "deliveryBytes": 87872,
-      "dimensions": [
-        1680,
-        704
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": null,
-      "status": "retained",
-      "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
-      "usedIn": [
-        "src/content/posts/1-6-the-killing-fields.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/08/killing-fields.w320.webp",
-          "deliverySha256": "f2d60447873c44ac2a101802bec056d133a085e293c0bc642cd3ec4ca814a1a1",
-          "deliveryBytes": 19196,
-          "dimensions": [
-            320,
-            134
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/08/killing-fields.w640.webp",
-          "deliverySha256": "867fb35013003cd301fdbb6e4c31c800b4261c3082acedcc0e39d4979b4b8ea1",
-          "deliveryBytes": 63558,
-          "dimensions": [
-            640,
-            268
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
       "source": "/assets/images/2026/08/london-colonia.webp",
       "delivery": "/assets/images/2026/08/london-colonia.webp",
       "sourceSha256": "d72267aa74ffa7ef05857bd299801608db83ef3610e9af9607260215fc34707f",
@@ -25718,58 +24999,6 @@
       ]
     },
     {
-      "source": "/assets/images/2026/08/town-hall-1.webp",
-      "delivery": "/assets/images/2026/08/town-hall-1.webp",
-      "sourceSha256": "ce264fc76f064c6d9598c00c7bb771b1826f6dc6568f2601db3c28cc4f1a0590",
-      "deliverySha256": "ce264fc76f064c6d9598c00c7bb771b1826f6dc6568f2601db3c28cc4f1a0590",
-      "sourceBytes": 96070,
-      "deliveryBytes": 96070,
-      "dimensions": [
-        1344,
-        896
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": null,
-      "status": "retained",
-      "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
-      "usedIn": [
-        "src/content/posts/1-4-bad-apples.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/08/town-hall-1.w320.webp",
-          "deliverySha256": "3c26699862233926a631482e05ec3f789209d984715bd48c25e555fd250ab419",
-          "deliveryBytes": 28080,
-          "dimensions": [
-            320,
-            213
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/08/town-hall-1.w640.webp",
-          "deliverySha256": "3834a326a0e39d6528b2df3fc44417b971bb49a6e6cfd6cc4e8f43e6290f9bbd",
-          "deliveryBytes": 91218,
-          "dimensions": [
-            640,
-            427
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
       "source": "/assets/images/2026/08/town-hall.webp",
       "delivery": "/assets/images/2026/08/town-hall.webp",
       "sourceSha256": "ce264fc76f064c6d9598c00c7bb771b1826f6dc6568f2601db3c28cc4f1a0590",
@@ -25946,43 +25175,6 @@
       ]
     },
     {
-      "source": "/assets/images/2026/09/catherine-headroom2.webp",
-      "delivery": "/assets/images/2026/09/catherine-headroom2.webp",
-      "sourceSha256": "8322ffd13d35bac6d8cde05cdb01a55171f0528343bebb90aaf96eec4599b64c",
-      "deliverySha256": "8322ffd13d35bac6d8cde05cdb01a55171f0528343bebb90aaf96eec4599b64c",
-      "sourceBytes": 33412,
-      "deliveryBytes": 33412,
-      "dimensions": [
-        1344,
-        896
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": null,
-      "status": "retained",
-      "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
-      "usedIn": [
-        "src/content/posts/1-7-far-from-the-tree-part-1.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/09/catherine-headroom2.w320.webp",
-          "deliverySha256": "cdf48453d2f6675c1dd5a6034e1ce052aeddd2d6502604f4a126cebfa99990f0",
-          "deliveryBytes": 18372,
-          "dimensions": [
-            320,
-            213
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
       "source": "/assets/images/2026/09/daedalusupscale-1.webp",
       "delivery": "/assets/images/2026/09/daedalusupscale-1.webp",
       "sourceSha256": "c5e9ca493cd03a922654dfd7151378275e42968b63ae918cc78e33405da2e97e",
@@ -26034,73 +25226,6 @@
         },
         {
           "delivery": "/assets/images/2026/09/daedalusupscale-1.w960.webp",
-          "deliverySha256": "a84f204219a6bb37e3445e71427e85b3bf6cbd41e71b7c13a30d3a2962aedf48",
-          "deliveryBytes": 114874,
-          "dimensions": [
-            960,
-            640
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/09/daedalusupscale.webp",
-      "delivery": "/assets/images/2026/09/daedalusupscale.webp",
-      "sourceSha256": "c5e9ca493cd03a922654dfd7151378275e42968b63ae918cc78e33405da2e97e",
-      "deliverySha256": "c5e9ca493cd03a922654dfd7151378275e42968b63ae918cc78e33405da2e97e",
-      "sourceBytes": 167008,
-      "deliveryBytes": 167008,
-      "dimensions": [
-        2000,
-        1333
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": null,
-      "status": "retained",
-      "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
-      "usedIn": [
-        "src/content/posts/1-9-far-from-the-tree-part-3.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/09/daedalusupscale.w320.webp",
-          "deliverySha256": "7e4810629d1f15af7a6317b1145d5656abb6fd54c0dc9979a5f7a567bffba857",
-          "deliveryBytes": 23230,
-          "dimensions": [
-            320,
-            213
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/09/daedalusupscale.w640.webp",
-          "deliverySha256": "46ef0df8251b6e7ffdefefbd8d370678ef7c428611b879562a2b423ff97308a9",
-          "deliveryBytes": 62806,
-          "dimensions": [
-            640,
-            427
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/09/daedalusupscale.w960.webp",
           "deliverySha256": "a84f204219a6bb37e3445e71427e85b3bf6cbd41e71b7c13a30d3a2962aedf48",
           "deliveryBytes": 114874,
           "dimensions": [
@@ -26227,58 +25352,6 @@
         },
         {
           "delivery": "/assets/images/2026/09/raz--1--1.w640.webp",
-          "deliverySha256": "4d16e39101ec806bc033fb65dfde87ed55000acae9657b4b55a5812b4f5892a2",
-          "deliveryBytes": 72542,
-          "dimensions": [
-            640,
-            427
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
-      "source": "/assets/images/2026/09/raz--1-.webp",
-      "delivery": "/assets/images/2026/09/raz--1-.webp",
-      "sourceSha256": "0e593430b2cbcb212d215f0f088a4f367a65e9316b26616c639468534599008c",
-      "deliverySha256": "0e593430b2cbcb212d215f0f088a4f367a65e9316b26616c639468534599008c",
-      "sourceBytes": 85054,
-      "deliveryBytes": 85054,
-      "dimensions": [
-        1344,
-        896
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": null,
-      "status": "retained",
-      "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
-      "usedIn": [
-        "src/content/posts/1-8-far-from-the-tree-part-2.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/09/raz--1-.w320.webp",
-          "deliverySha256": "070f729527ef9e36eb9334b1ebb5daf6d58a22f9ed45604a38948fae428e71b1",
-          "deliveryBytes": 25460,
-          "dimensions": [
-            320,
-            213
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/09/raz--1-.w640.webp",
           "deliverySha256": "4d16e39101ec806bc033fb65dfde87ed55000acae9657b4b55a5812b4f5892a2",
           "deliveryBytes": 72542,
           "dimensions": [
@@ -29010,6 +28083,109 @@
       ]
     },
     {
+      "source": "/assets/images/2026/12/barn-cover.png",
+      "delivery": "/assets/images/2026/12/barn-cover.webp",
+      "sourceSha256": "ec135ade612e5571f666b1a6f75fd3bc895388958e3e6db47f13f8df811a0154",
+      "deliverySha256": "5cc5270c5798bfdc7915ebaa10296d1705e544fc06d4be46e100724d1c05f234",
+      "sourceBytes": 7203318,
+      "deliveryBytes": 1448158,
+      "dimensions": [
+        2944,
+        1648
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/1-5-when-the-cats-away-summary.mdx",
+        "src/content/posts/1-5-when-the-cats-away.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/barn-cover.w320.webp",
+          "deliverySha256": "3a8f03d0dce282daeb2d24c2885b2052df58627a32d47425984e28c47728be12",
+          "deliveryBytes": 14522,
+          "dimensions": [
+            320,
+            179
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/barn-cover.w640.webp",
+          "deliverySha256": "4bf328190f33b5afe76d0c5ad142852ebca997fcbdc3af3297ac2daa5318443a",
+          "deliveryBytes": 70218,
+          "dimensions": [
+            640,
+            358
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/barn-cover.w960.webp",
+          "deliverySha256": "efae29cb5d2c92fe0d6acad0170d9df3eab32bf647a39849c23e074f6865f190",
+          "deliveryBytes": 181386,
+          "dimensions": [
+            960,
+            537
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/barn-cover.w1280.webp",
+          "deliverySha256": "3e5fd3605775f156f946295faffcc095a73752ffa4c052d2cc6dadab89c196f1",
+          "deliveryBytes": 343560,
+          "dimensions": [
+            1280,
+            717
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/barn-cover.w1920.webp",
+          "deliverySha256": "ef6346e4f2324b7513c33231e2f65a0c0258fc2e7bd3a4778bcba23dadf63a1b",
+          "deliveryBytes": 716076,
+          "dimensions": [
+            1920,
+            1075
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
       "source": "/assets/images/2026/12/birdie.png",
       "delivery": "/assets/images/2026/12/birdie.webp",
       "sourceSha256": "8fdf47c0124827ad66b22baa9639ff7c5cf5f9956351726e3a563a147c15b2cb",
@@ -29154,6 +28330,180 @@
       ]
     },
     {
+      "source": "/assets/images/2026/12/casita-cover.png",
+      "delivery": "/assets/images/2026/12/casita-cover.webp",
+      "sourceSha256": "1e26c502580ea803f62ee72c70c0c0a3f3ada0b3640261fc590acfe2c782a4e9",
+      "deliverySha256": "e04e1cee2ab354fd457f0b5e402985514b7759edd9506955b44b424656ca1358",
+      "sourceBytes": 1572430,
+      "deliveryBytes": 271872,
+      "dimensions": [
+        1680,
+        704
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/1-6-the-killing-fields.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/casita-cover.w320.webp",
+          "deliverySha256": "dfd0060295e22b3cdd94afa687a1476b22cadbfc26aea222fc53dfc3290f7c87",
+          "deliveryBytes": 16236,
+          "dimensions": [
+            320,
+            134
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/casita-cover.w640.webp",
+          "deliverySha256": "36ff712ad2962c0933977f9fdbaafec55702b4addcc396bb5d058b5693d79ce7",
+          "deliveryBytes": 52086,
+          "dimensions": [
+            640,
+            268
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/casita-cover.w960.webp",
+          "deliverySha256": "ea1a720058ab4e6789b0c21cc422ffadf9493797029b892a6a8e73d386900e73",
+          "deliveryBytes": 106988,
+          "dimensions": [
+            960,
+            402
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/casita-cover.w1280.webp",
+          "deliverySha256": "af0c0fd1a24eeb26011380de8f087d4aef5ba7a556b2ad18add68c0067ad23d7",
+          "deliveryBytes": 166960,
+          "dimensions": [
+            1280,
+            536
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/catherine-cover2.png",
+      "delivery": "/assets/images/2026/12/catherine-cover2.webp",
+      "sourceSha256": "b7b4c68b7af9a8d9ec6380a5634667b8d20f0be15a77327e86da3601d8507e72",
+      "deliverySha256": "5713b170ddac4b9a969d112835e11e458c40403f238b7775d72d3075b67a8c1f",
+      "sourceBytes": 1186430,
+      "deliveryBytes": 165090,
+      "dimensions": [
+        1344,
+        896
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/1-7-far-from-the-tree-part-1.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/catherine-cover2.w320.webp",
+          "deliverySha256": "93ea70c9635f2eab73a588e5539b7a770f54b89ef8855d3f73c403ca3946d0a0",
+          "deliveryBytes": 22514,
+          "dimensions": [
+            320,
+            213
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/catherine-cover2.w640.webp",
+          "deliverySha256": "6c2568bedf2b65c02b18a943845d25c55d31f77484649fb66bb21f92dea5fca0",
+          "deliveryBytes": 57474,
+          "dimensions": [
+            640,
+            427
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/catherine-cover2.w960.webp",
+          "deliverySha256": "57f8b3fb87bb8660ba1d47ead873a4509e9d0b301e749255ed70601427907956",
+          "deliveryBytes": 102210,
+          "dimensions": [
+            960,
+            640
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/catherine-cover2.w1280.webp",
+          "deliverySha256": "7596fe68ef249c15d37bcaf90d91c69da5bb368c3dbaeff7af1bc0e58298b6a2",
+          "deliveryBytes": 154742,
+          "dimensions": [
+            1280,
+            853
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
       "source": "/assets/images/2026/12/chopping-block-noir.png",
       "delivery": "/assets/images/2026/12/chopping-block-noir.webp",
       "sourceSha256": "2f5345e02f325e91f2f60e7c73e34bf6ae60dd2e644ce2378b832cbbd318953b",
@@ -29230,6 +28580,93 @@
           "dimensions": [
             1280,
             717
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/daedalus-cover.png",
+      "delivery": "/assets/images/2026/12/daedalus-cover.webp",
+      "sourceSha256": "6739dfefa50595b034adb4406423f261d2307cf5c5b1cf3d30273ba28a8cb939",
+      "deliverySha256": "96e716d0850c73aff7ac2073d5ace0785ffa3f7ad6888962ec23b30bc1699a3e",
+      "sourceBytes": 1943242,
+      "deliveryBytes": 330196,
+      "dimensions": [
+        1344,
+        896
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/1-9-far-from-the-tree-part-3.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/daedalus-cover.w320.webp",
+          "deliverySha256": "242119e47fab38ed44cab9b5744d119979f7615cd3b83774a2c99c55e2f78117",
+          "deliveryBytes": 26994,
+          "dimensions": [
+            320,
+            213
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/daedalus-cover.w640.webp",
+          "deliverySha256": "614be5c9092c678c426bc3050136b3f6432c2e9e046f8d4f16b63acd37ea5af3",
+          "deliveryBytes": 77384,
+          "dimensions": [
+            640,
+            427
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/daedalus-cover.w960.webp",
+          "deliverySha256": "ef000933d1a4a2beec14a10938ec38d55fdb2cbe096bb390da33763f5fbd7ecf",
+          "deliveryBytes": 159356,
+          "dimensions": [
+            960,
+            640
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/daedalus-cover.w1280.webp",
+          "deliverySha256": "e60513500cc9ed51a1bd5bb2fb35a82e8af93dbf9455a3f22b95f74e524a84c8",
+          "deliveryBytes": 290234,
+          "dimensions": [
+            1280,
+            853
           ],
           "settings": {
             "encoder": "cwebp",
@@ -29644,6 +29081,108 @@
           "dimensions": [
             960,
             1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/gravity-cover.png",
+      "delivery": "/assets/images/2026/12/gravity-cover.webp",
+      "sourceSha256": "094e4779b6ba1b85f41d770e991bee01cf135d44cfc9f65c1e4f84890ba0b60e",
+      "deliverySha256": "cb8160d7e56272e6ce316adbfe4870ee8cf1aee9cb6e5abb9e2b77b25cec2bdc",
+      "sourceBytes": 7284791,
+      "deliveryBytes": 1271500,
+      "dimensions": [
+        2944,
+        1648
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/1-3-gravity.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/gravity-cover.w320.webp",
+          "deliverySha256": "41b769810c58e2ebdfeb1be14a81c4d8b762601358d9d5fd9f54aa585ed809ff",
+          "deliveryBytes": 22624,
+          "dimensions": [
+            320,
+            179
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/gravity-cover.w640.webp",
+          "deliverySha256": "38e2a742bd5a9fffa1c0a4e90f2c434551f10036df22d7723c74ef77fca100fb",
+          "deliveryBytes": 65740,
+          "dimensions": [
+            640,
+            358
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/gravity-cover.w960.webp",
+          "deliverySha256": "a289a0339955fb5cc7a6bbed15cf40cd91bdee220657ff3210d77441438f52a5",
+          "deliveryBytes": 118456,
+          "dimensions": [
+            960,
+            537
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/gravity-cover.w1280.webp",
+          "deliverySha256": "ec0bea032ac562865b859a265b489f9a9bfbd0de0be6b41d3ee95fa15c0aad5c",
+          "deliveryBytes": 188850,
+          "dimensions": [
+            1280,
+            717
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/gravity-cover.w1920.webp",
+          "deliverySha256": "e05c541db2d40d91195e58f8f0b516ba460c7e1567e41433470709f83f8a4209",
+          "deliveryBytes": 472236,
+          "dimensions": [
+            1920,
+            1075
           ],
           "settings": {
             "encoder": "cwebp",
@@ -30435,6 +29974,113 @@
       ]
     },
     {
+      "source": "/assets/images/2026/12/neon-rain-cover.png",
+      "delivery": "/assets/images/2026/12/neon-rain-cover.webp",
+      "sourceSha256": "f0bb4783314eec40cc0a946f0d838bb032f9d92c34ed6669956635862318d0bd",
+      "deliverySha256": "de2447f8cf2cda9017fefd18fa3754da3c01ff2e85c2b353728aa5a464f6c358",
+      "sourceBytes": 2391095,
+      "deliveryBytes": 406130,
+      "dimensions": [
+        2172,
+        724
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/config.ts",
+        "src/content/pages/city-of-mist-characters.md",
+        "src/content/pages/city-of-mist.mdx",
+        "src/content/pages/com-system-modifications.md",
+        "src/content/pages/neighborhoods-in-the-city.mdx",
+        "src/content/pages/people-in-the-city.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/neon-rain-cover.w320.webp",
+          "deliverySha256": "9aabeba7ff5262ccbb182627b670fde2177ffc798f086ad82b0aa5e9f27063c0",
+          "deliveryBytes": 17394,
+          "dimensions": [
+            320,
+            107
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/neon-rain-cover.w640.webp",
+          "deliverySha256": "544c465469910968327f9d1df905f863f50f74f613b2443e6f91a83caefaa116",
+          "deliveryBytes": 56716,
+          "dimensions": [
+            640,
+            213
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/neon-rain-cover.w960.webp",
+          "deliverySha256": "62be3cf611e1995c18c5c2c1a933491ace7968362e806460640eab09eabdc09c",
+          "deliveryBytes": 109066,
+          "dimensions": [
+            960,
+            320
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/neon-rain-cover.w1280.webp",
+          "deliverySha256": "1c0874f7068b7728a8f0d8c72e9f13c5e270e941f5051659c74692df0f71c5b7",
+          "deliveryBytes": 178446,
+          "dimensions": [
+            1280,
+            427
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/neon-rain-cover.w1920.webp",
+          "deliverySha256": "732408a752a3638a42eb1f76ec0a38da72cb70fc91973c42f97074c8136dd161",
+          "deliveryBytes": 335918,
+          "dimensions": [
+            1920,
+            640
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
       "source": "/assets/images/2026/12/queen-of-the-night-pt1-noir.png",
       "delivery": "/assets/images/2026/12/queen-of-the-night-pt1-noir.webp",
       "sourceSha256": "ee7ade0a768738991f6f6b04f19f994a8a81eb7598e8cf83dcf18e42cbc1021d",
@@ -30769,6 +30415,93 @@
       ]
     },
     {
+      "source": "/assets/images/2026/12/rasputin-cover.png",
+      "delivery": "/assets/images/2026/12/rasputin-cover.webp",
+      "sourceSha256": "c680a2cd52f456bb1153076e277ea9d6501507b2de66b9b0032b90d9e4b395ed",
+      "deliverySha256": "3b249fcd8739b9949b84294bdb67114b2cfe5eb438c0ff4dd736916c31a9797f",
+      "sourceBytes": 1904112,
+      "deliveryBytes": 376192,
+      "dimensions": [
+        1344,
+        896
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/1-8-far-from-the-tree-part-2.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/rasputin-cover.w320.webp",
+          "deliverySha256": "688747ac95a24cfbf6a759e15d2d7b0aef9a9bf8877eded6d3f431880935d773",
+          "deliveryBytes": 28602,
+          "dimensions": [
+            320,
+            213
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/rasputin-cover.w640.webp",
+          "deliverySha256": "3b333945c0a440719d408bda3f47e7c8a0cd5a950141e344f82bf970d3612760",
+          "deliveryBytes": 87260,
+          "dimensions": [
+            640,
+            427
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/rasputin-cover.w960.webp",
+          "deliverySha256": "8570488459a5f78c1a9998f23acc0255c6e4580dd2fad287a1ff2b822895864a",
+          "deliveryBytes": 184966,
+          "dimensions": [
+            960,
+            640
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/rasputin-cover.w1280.webp",
+          "deliverySha256": "e6c40300f36d96d3ed4e6bb1a27105c830d89e5929e9c736eb8de69815b2fcd7",
+          "deliveryBytes": 331554,
+          "dimensions": [
+            1280,
+            853
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
       "source": "/assets/images/2026/12/red-ledger.png",
       "delivery": "/assets/images/2026/12/red-ledger.webp",
       "sourceSha256": "505f7f30f3b8e2d978e26e7b99ed89b231caa5f15707c6928d51021f97f652be",
@@ -30989,6 +30722,93 @@
           "dimensions": [
             640,
             960
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/rooftop-cast.png",
+      "delivery": "/assets/images/2026/12/rooftop-cast.webp",
+      "sourceSha256": "ca23fc1a2e963a6738f4c94c86b440a4c49ec515cd19b09b061fb595bfc4a149",
+      "deliverySha256": "b1d03c269905cfcb5d40a51fd8024477f05a29c1b7536793f0d59de3efed7910",
+      "sourceBytes": 2137703,
+      "deliveryBytes": 348338,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/tags/city-of-mist.json"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/rooftop-cast.w320.webp",
+          "deliverySha256": "d5f5eb441cb0f2896e5a28f39de5b8ac16bb9c37ae4edf6a90324b7f73a68680",
+          "deliveryBytes": 25218,
+          "dimensions": [
+            320,
+            180
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/rooftop-cast.w640.webp",
+          "deliverySha256": "1df2181cc2294f26796d7cd6ad6a62f9955b730bacfa25e9e5cd0161219a8d74",
+          "deliveryBytes": 83660,
+          "dimensions": [
+            640,
+            360
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/rooftop-cast.w960.webp",
+          "deliverySha256": "17c12824851f6b016e511624f3e49718426fd6af522988081ff79e32a7f40186",
+          "deliveryBytes": 159472,
+          "dimensions": [
+            960,
+            540
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/rooftop-cast.w1280.webp",
+          "deliverySha256": "34d6ebec3edb951b798918326f4317c339c490560bcd82c5a4ce6d9eab9d987a",
+          "deliveryBytes": 246716,
+          "dimensions": [
+            1280,
+            720
           ],
           "settings": {
             "encoder": "cwebp",
@@ -31379,6 +31199,93 @@
           "dimensions": [
             1280,
             640
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/town-hall-cover.png",
+      "delivery": "/assets/images/2026/12/town-hall-cover.webp",
+      "sourceSha256": "d6eb49853a1da0f99de28a01d194fe86b40e07de2f60f04e3049579916297c97",
+      "deliverySha256": "ae62bcf0288fc0738dba7a8d06a0d2fb9e98ac14bd08919ea92ff89250d51921",
+      "sourceBytes": 2082468,
+      "deliveryBytes": 421208,
+      "dimensions": [
+        1344,
+        896
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/1-4-bad-apples.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/town-hall-cover.w320.webp",
+          "deliverySha256": "63ebc588db200cf50fffb7600d76292164e01b6ec51106f21a2256eee6b707d2",
+          "deliveryBytes": 28116,
+          "dimensions": [
+            320,
+            213
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/town-hall-cover.w640.webp",
+          "deliverySha256": "5d2bcccc438f3689caff152b1be9c14b594c663b42a3d9c432c46156f3e8da87",
+          "deliveryBytes": 101394,
+          "dimensions": [
+            640,
+            427
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/town-hall-cover.w960.webp",
+          "deliverySha256": "3c79d6e60f8853886337e5c1b12667952c05247d6e3f05b04a2c90d238de549e",
+          "deliveryBytes": 221450,
+          "dimensions": [
+            960,
+            640
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/town-hall-cover.w1280.webp",
+          "deliverySha256": "42c1dac1e7b47981ab1c833e6d5f156c77ff9e18b8c094415ce06d92bd64664f",
+          "deliveryBytes": 377504,
+          "dimensions": [
+            1280,
+            853
           ],
           "settings": {
             "encoder": "cwebp",

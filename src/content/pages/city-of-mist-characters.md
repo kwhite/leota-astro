@@ -1,6 +1,6 @@
 ---
 title: "City of Mist Characters"
-cover: "https://images.unsplash.com/photo-1525610553991-2bede1a236e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDR8fENvZmZlZSUyMHNob3B8ZW58MHx8fHwxNzM1OTU3ODUyfDA&ixlib=rb-4.0.3&q=80&w=2000"
+cover: "/assets/images/2026/12/neon-rain-cover.png"
 description: "Photos and Rifts for our City of Mist characters."
 sourceId: 67788021129b71338ac8986c
 campaign: city-of-mist
