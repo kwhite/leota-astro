@@ -67,6 +67,8 @@ The result depends only on the merged content and the images.
 
 Objects use a one-hour cache policy because their names are stable rather than content-addressed. Updated objects may take that long to refresh in clients. Preparation checks source integrity and verifies output decoding, dimensions, and exact transparent-image pixels. The build rejects newly referenced media absent from the manifest.
 
+People, scoundrel and character entries don't need `width`/`height`: the build takes them from the manifest. `Gallery` and `ContentImage` still need them. `pnpm dev` doesn't add missing sizes; portraits keep their 2:3 frame through CSS.
+
 ## Local previews and validation
 
 Fresh checkouts work online with `pnpm dev` and `pnpm build`: the manifest's public R2 URL is the default, and `MEDIA_BASE_URL` can override it. Development serves checksum-valid optimized cache files first and redirects missing/stale files to R2. Original backup files are not required.
