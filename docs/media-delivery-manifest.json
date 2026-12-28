@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 813282941,
-  "deliveryBytes": 188155859,
-  "variantBytes": 215821826,
+  "sourceBytes": 813894121,
+  "deliveryBytes": 188325075,
+  "variantBytes": 216013094,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -28956,93 +28956,6 @@
       ]
     },
     {
-      "source": "/assets/images/2026/12/armand-statue2.png",
-      "delivery": "/assets/images/2026/12/armand-statue2.webp",
-      "sourceSha256": "44bda8414d89b0ea3c511b66d9a5d26678591d7aec8409ceb0c895c5d1fac810",
-      "deliverySha256": "b5a8b900f85e0bda9099d94506f50ab72d7dfad3316ef3c0da14d13f777b03f5",
-      "sourceBytes": 1250995,
-      "deliveryBytes": 185946,
-      "dimensions": [
-        1456,
-        816
-      ],
-      "transparent": false,
-      "animated": false,
-      "settings": {
-        "encoder": "cwebp",
-        "method": 6,
-        "quality": 95,
-        "sharpYuv": true
-      },
-      "status": "converted",
-      "reason": "quality 95 sharp-YUV artwork",
-      "usedIn": [
-        "src/content/posts/1-15-kings-of-the-day-part-2.mdx"
-      ],
-      "variants": [
-        {
-          "delivery": "/assets/images/2026/12/armand-statue2.w320.webp",
-          "deliverySha256": "97683a5260e5b3c77065c15091292c4afd02075f4462c92cd57318ac1e9a31d9",
-          "deliveryBytes": 18588,
-          "dimensions": [
-            320,
-            179
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/12/armand-statue2.w640.webp",
-          "deliverySha256": "f97969967567c00ce705dfb35413792ea4980d6114912d2a6ad4a79984f002ae",
-          "deliveryBytes": 61774,
-          "dimensions": [
-            640,
-            359
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/12/armand-statue2.w960.webp",
-          "deliverySha256": "9bc304f70c434d97df6dacae653dfaac1df0db52a1ec32a03f9e270e7f30a89c",
-          "deliveryBytes": 106744,
-          "dimensions": [
-            960,
-            538
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        },
-        {
-          "delivery": "/assets/images/2026/12/armand-statue2.w1280.webp",
-          "deliverySha256": "b7364bc4a3842d939b6ea00d26e081c491dc262f79a0c599176678c7519e880f",
-          "deliveryBytes": 161776,
-          "dimensions": [
-            1280,
-            717
-          ],
-          "settings": {
-            "encoder": "cwebp",
-            "method": 6,
-            "quality": 95,
-            "sharpYuv": true
-          }
-        }
-      ]
-    },
-    {
       "source": "/assets/images/2026/12/birdie.png",
       "delivery": "/assets/images/2026/12/birdie.webp",
       "sourceSha256": "8fdf47c0124827ad66b22baa9639ff7c5cf5f9956351726e3a563a147c15b2cb",
@@ -29674,6 +29587,93 @@
           "delivery": "/assets/images/2026/12/kings-of-the-day-pt1-noir.w1280.webp",
           "deliverySha256": "433c2747db0b5b85ae2b3fe067604bf12f88b49c000d2a37258fb186fcbdfe70",
           "deliveryBytes": 186360,
+          "dimensions": [
+            1280,
+            717
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/kings-of-the-day-pt2.png",
+      "delivery": "/assets/images/2026/12/kings-of-the-day-pt2.webp",
+      "sourceSha256": "30a66f58ef099c14932556261e935821ae8435effb018f8210b27b530ac5f0f0",
+      "deliverySha256": "fc358d83f643ea0ebf0edc4eccc0bf00d70e80fcc0c8708bd5ef78fe48e9f663",
+      "sourceBytes": 1862175,
+      "deliveryBytes": 355162,
+      "dimensions": [
+        1456,
+        816
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/1-16-kings-of-the-day-part-2.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/kings-of-the-day-pt2.w320.webp",
+          "deliverySha256": "37acb33f042555038f2245c36feea740af7dc2f254bc5b48abbe2e4078cad4a7",
+          "deliveryBytes": 22924,
+          "dimensions": [
+            320,
+            179
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/kings-of-the-day-pt2.w640.webp",
+          "deliverySha256": "d6988ce7e5a73395bbae9dc89f547bc655558be0b28a0d912f751d0e1999c847",
+          "deliveryBytes": 77992,
+          "dimensions": [
+            640,
+            359
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/kings-of-the-day-pt2.w960.webp",
+          "deliverySha256": "d425c0ca7cc3ded99dd50b72798c1183f65a5b9fb8895b5592694cf085a1840a",
+          "deliveryBytes": 164304,
+          "dimensions": [
+            960,
+            538
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/kings-of-the-day-pt2.w1280.webp",
+          "deliverySha256": "95ebbcb491dd960ebf006497831d288869dd6dc76e0833047711d9b96d76dfb7",
+          "deliveryBytes": 274930,
           "dimensions": [
             1280,
             717
