@@ -21,23 +21,53 @@ The custom domain is connected directly to bucket `leota-media`. Keep the origin
 ## Updating media
 
 1. Restore/add the original images under their existing `public/assets/images/` paths locally, preserving the separate backup.
-2. With Python and Pillow supporting WebP, run `python3 scripts/prepare-media.py`. This generates ignored `.media-delivery/` files and updates `docs/media-delivery-manifest.json`. The manifest records source/delivery paths, checksums, dimensions, settings and usages.
+2. With Python, Pillow supporting WebP and `cwebp`, run `pnpm media:prepare`. This generates ignored `.media-delivery/` files and updates `docs/media-delivery-manifest.json`. The manifest records source/delivery paths, checksums, dimensions, settings and usages.
 3. Run `node scripts/upload-media.mjs` to inspect the upload plan, then `node scripts/upload-media.mjs --apply` to upload. The uploader uses the local AWS CLI profile `leota-r2`, validates each checksum, uploads only manifest objects, and never deletes bucket objects.
 4. Commit content, code and manifest changes after validating the build. Keep bulk originals and `.media-delivery/` outside Git. Upload before deploying references to newly added files.
 
 ### Shortcut for adding or replacing images
 
-With Pillow installed (`brew install pillow`):
+With Pillow and `cwebp` installed (`brew install pillow webp`):
 
 ```sh
-pnpm media:prepare
-pnpm media:upload          # dry run: lists files changed since the last commit
-pnpm media:upload --apply  # uploads them
+pnpm media:sync          # prepares, then shows what changed and what would be uploaded
+pnpm media:sync --apply  # does the same, uploads, then checks the public copies
 ```
 
-Then commit the manifest. `media:prepare` prefers Homebrew's `python3`, since the system Python lacks Pillow. `media:upload` runs the uploader with `--changed-since-git`, which compares against the manifest committed at `HEAD`, so upload *before* committing. If the manifest is already committed, pass the earlier commit: `pnpm media:upload HEAD~1 --apply`.
+Then commit the manifest. Without `--apply` nothing is uploaded; bucket objects are never deleted either way, including those of images listed as no longer used. The command:
+
+- runs `media:prepare` and stops if it fails;
+- lists source images added, replaced and no longer used since the manifest committed at `HEAD`;
+- reports frontmatter `width`/`height` values that differ from the real image (`pnpm media:check-sizes` runs only this check, and changes nothing);
+- validates every local delivery file and lists the files to upload;
+- with `--apply`, uploads them and downloads each public copy to compare its checksum with the manifest. A mismatch ends the command with an error.
+
+Run it *before* committing the manifest, because that commit is what it compares against. If the manifest is already committed, pass the earlier commit: `pnpm media:sync --since HEAD~1 --apply`. Add `--verify-all` to check every public file instead of only the new ones (this downloads the whole delivery set).
+
+The separate steps still work: `pnpm media:prepare`, then `pnpm media:upload` (dry run) or `pnpm media:upload --apply`.
+
+### How preparation avoids repeated work
+
+`media:prepare` prefers Homebrew's `python3`, since the system Python lacks Pillow. It processes images in parallel, leaving four cores free (at most eight images at once); `pnpm media:prepare --jobs 2` or `MEDIA_JOBS=2` lowers that.
+
+Every source and every reused delivery file is still checksummed on each run. A file is reused only when the source checksum, conversion settings and its own checksum all match an earlier run, which decoded and checked it when it was made. Anything else is converted again. Earlier results come from the manifest and from `.media-delivery/.prepare-cache.json`, a local, ignored file that also remembers conversions discarded for not being smaller. Deleting that file is safe; the next run only takes longer.
+
+The manifest does not depend on the order images finish in, and is left untouched when nothing changed.
+
+### Manifest conflicts between branches
+
+Don't merge the manifest by hand. With the originals of both branches present, take either side and regenerate it once the content is merged:
+
+```sh
+git checkout --theirs docs/media-delivery-manifest.json
+pnpm media:prepare
+```
+
+The result depends only on the merged content and the images.
 
 Objects use a one-hour cache policy because their names are stable rather than content-addressed. Updated objects may take that long to refresh in clients. Preparation checks source integrity and verifies output decoding, dimensions, and exact transparent-image pixels. The build rejects newly referenced media absent from the manifest.
+
+People, scoundrel and character entries don't need `width`/`height`: the build takes them from the manifest. `Gallery` and `ContentImage` still need them. `pnpm dev` doesn't add missing sizes; portraits keep their 2:3 frame through CSS.
 
 ## Local previews and validation
 
