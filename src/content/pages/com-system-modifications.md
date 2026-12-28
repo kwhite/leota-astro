@@ -1,6 +1,6 @@
 ---
 title: Modified System
-cover: /assets/images/2026/05/city-of-mist.png
+cover: /assets/images/2026/12/neon-rain-cover.png
 campaignSection: rules
 ---
 

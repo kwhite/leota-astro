@@ -19,7 +19,7 @@ export const SITE_CONFIG = {
   skin: 'com' as SkinId,
 
   description: 'All the things I write down from all the games we play.',
-  cover: 'assets/images/2026/05/musetta._dramatic_low_angle_looking_up_at_six_silhouetted_figur_8e265eba-592c-4a9d-8900-251bc271583a.png',
+  cover: 'assets/images/2026/12/neon-rain-cover.png',
   logo: 'assets/images/2025/01/IMG_0489.png',
   logoDark: 'assets/images/2025/01/IMG_0489.png',
   favicon: 'assets/images/2024/12/IMG_0423-2.png',
