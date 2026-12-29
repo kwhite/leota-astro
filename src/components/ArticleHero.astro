@@ -5,12 +5,16 @@ interface Props {
     cover?: string | null;
     description?: string;
     primaryTag?: string;
+    /** The part of the cover to keep in view when it is cropped, as a CSS position such as '40% 30%'. */
+    focus?: string;
+    /** Give the image roughly a 16:9 area on phones, instead of only the height of the text. */
+    tallOnPhones?: boolean;
 }
-const { title, cover, description, primaryTag } = Astro.props;
+const { title, cover, description, primaryTag, focus, tallOnPhones = false } = Astro.props;
 ---
-<header class:list={['article-hero', { 'has-image': !!cover }]}>
+<header class:list={['article-hero', { 'has-image': !!cover, 'article-hero-tall': !!cover && tallOnPhones }]}>
     {cover && <>
-        <div class="article-hero-image"><img src={getAssetUrl(cover)} alt="" fetchpriority="high" /></div>
+        <div class="article-hero-image"><img src={getAssetUrl(cover)} alt="" fetchpriority="high" style={focus && `object-position: ${focus}`} data-phone-height={tallOnPhones ? 56.25 : undefined} /></div>
         <div class="article-hero-scrim"></div>
     </>}
     <div class="article-hero-content leota-canvas">

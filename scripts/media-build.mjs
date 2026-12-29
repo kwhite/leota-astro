@@ -86,17 +86,23 @@ export default function mediaDelivery() {
         function responsiveImages(html) {
           return matchPreloads(html.replace(/<img\b[^>]*>/gi, tag => {
             const src = tag.match(/\ssrc="([^"]+)"/i)?.[1];
+            // Campaign heroes and the homepage header: their approximate height on phones, in vw.
+            const phoneHeight = Number(tag.match(/\sdata-phone-height="([\d.]+)"/i)?.[1]);
+            tag = tag.replace(/\sdata-phone-height="[^"]*"/i, '');
             const prefix = remote || site;
             const source = src?.startsWith(prefix) ? src.slice(prefix.length) : src;
             const asset = images.get(source);
             if (!asset || /\ssrcset=/i.test(tag)) return tag;
             const url = delivery => `${remote || (src.startsWith(site) ? site : '')}${delivery}`;
             const candidates = [...asset.variants.map(v => `${url(v.delivery)} ${v.dimensions[0]}w`), `${url(asset.delivery)} ${asset.dimensions[0]}w`];
+            const phoneWidth = Math.round(phoneHeight * asset.dimensions[0] / asset.dimensions[1]);
             const lazy = /\sloading="lazy"/i.test(tag);
             const fixedWidth = tag.match(/\swidth="(\d+)"/i)?.[1];
             const smallFixedImage = fixedWidth && Number(fixedWidth) <= 160;
             const sizes = lazy ? 'auto, (max-width: 700px) 100vw, 1200px'
-              : smallFixedImage ? `${fixedWidth}px` : '100vw';
+              : smallFixedImage ? `${fixedWidth}px`
+              // Cropped to fill a hero taller than its own shape, an image is drawn wider than the screen.
+              : phoneWidth > 100 ? `(max-width: 767px) ${phoneWidth}vw, 100vw` : '100vw';
             let attributes = ` srcset="${candidates.join(', ')}"`;
             if (!/\ssizes=/i.test(tag)) attributes += ` sizes="${sizes}"`;
             if (!/\swidth=/i.test(tag) && !/\sheight=/i.test(tag)) attributes += ` width="${asset.dimensions[0]}" height="${asset.dimensions[1]}"`;

@@ -44,7 +44,7 @@ if (page?.data.template === 'crew') {
   </PostLayout>
 )}
 {page && (
-  <PageLayout title={page.data.title} cover={page.data.cover} image={page.data.image} description={page.data.description} campaign={page.data.campaign} subclass="campaign-page">
+  <PageLayout title={page.data.title} cover={page.data.cover} focus={page.data.focus} image={page.data.image} description={page.data.description} campaign={page.data.campaign} subclass="campaign-page">
     {page.data.campaignSection && <CampaignNav current={page.data.campaignSection} campaign={page.data.campaign} />}
     <Content />
     {page.data.template === 'scoundrels' && <ScoundrelGallery entries={page.data.scoundrels} />}

@@ -42,6 +42,17 @@ More prose, another heading, or another card can follow.
 
 The example metadata is illustrative; use real existing media for a new page. No React installation, client hydration, or CMS is required. Components render through Astro at build time.
 
+## Cover focal point
+
+Covers are centered when cropped. If that cuts out something important, add the optional `focus` to a page or post: a horizontal then a vertical position, as percentages or `left`/`center`/`right` and `top`/`center`/`bottom`.
+
+```yaml
+cover: /assets/images/2026/12/example-wide.png
+focus: 40% 30%
+```
+
+It applies at every screen size. Phones mostly crop the sides of wide posters, so the first value matters there; desktop mostly crops the top and bottom of 16:9 art, so the second matters there. On phones, `campaign-page` headers are at least 16:9 and grow with longer text; a 3:1 poster shows about 59% of its width.
+
 ## Available components
 
 **Callout**, **PullQuote**, **Gallery**, **ContentImage**, **SpotifyEmbed** and **LinkPreview** are shared with posts; see [post-authoring.md](post-authoring.md) for their props and examples. The page components below are also available now.

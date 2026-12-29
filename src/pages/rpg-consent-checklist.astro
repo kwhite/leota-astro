@@ -5,6 +5,6 @@ const page = await getEntry('pages', 'rpg-consent-checklist');
 if (!page) throw new Error('Missing page content: rpg-consent-checklist');
 const { Content } = await render(page);
 ---
-<PageLayout title={page.data.title} cover={page.data.cover} description={page.data.description} subclass="campaign-page">
+<PageLayout title={page.data.title} cover={page.data.cover} focus={page.data.focus} description={page.data.description} subclass="campaign-page">
     <Content />
 </PageLayout>

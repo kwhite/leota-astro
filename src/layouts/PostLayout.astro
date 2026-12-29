@@ -11,7 +11,7 @@ import { SITE_CONFIG } from '../config';
 
 interface Props { post: CollectionEntry<'posts'>; }
 const { post } = Astro.props;
-const { title, cover, tags = [], author, date, description, subclass, disqus, score } = post.data;
+const { title, cover, tags = [], author, date, description, subclass, disqus, score, focus } = post.data;
 const authorEntry = await getEntry(author);
 const recentPosts = (await getCollection('posts'))
     .filter(p => p.id !== post.id)
@@ -25,7 +25,7 @@ const isDisqusEnabled = disqus !== false && SITE_CONFIG.disqus;
     <header class="site-header outer"><div class="inner"><SiteNav current="post" /></div></header>
     <main id="site-main">
         <article class={`leota-article ${subclass || ''}`}>
-            <ArticleHero title={title} cover={cover} description={description} primaryTag={tags[0]} />
+            <ArticleHero title={title} cover={cover} description={description} primaryTag={tags[0]} focus={focus} />
             <!-- The publication hid its byline. Author/date remain in document metadata. -->
             <section class="leota-content leota-canvas">{score && <ScoreCaseFile score={score} tags={tags} />}<slot /></section>
                 {isDisqusEnabled && (
