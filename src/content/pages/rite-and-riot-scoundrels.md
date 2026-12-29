@@ -3,7 +3,7 @@ title: "Rite & Riot: Scoundrels"
 description: "Friends, rivals and faction contacts: the people who owe the crew, the people the crew owes, and the ones who would sell everyone out for the right price."
 campaign: rite-and-riot
 template: scoundrels
-cover: /assets/images/2026/12/doskvol-cover.png
+cover: /assets/images/2026/12/rite-and-riot-cover.png
 campaignSection: scoundrels
 # Card order on the page is alphabetical by headline (faction name for factions,
 # ignoring a leading "The"); the order here doesn't matter. Portraits are 2:3.

@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 864372145,
-  "deliveryBytes": 202652022,
-  "variantBytes": 224753582,
+  "sourceBytes": 866791254,
+  "deliveryBytes": 203074474,
+  "variantBytes": 225533270,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -28699,10 +28699,6 @@
       "status": "converted",
       "reason": "quality 95 sharp-YUV artwork",
       "usedIn": [
-        "src/content/pages/rite-and-riot-crew.md",
-        "src/content/pages/rite-and-riot-resources.mdx",
-        "src/content/pages/rite-and-riot-scoundrels.md",
-        "src/content/pages/rite-and-riot.md",
         "src/content/tags/the-jacks.json",
         "src/pages/survey/criminal-dossier.astro"
       ],
@@ -30766,6 +30762,111 @@
           "dimensions": [
             1280,
             720
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/rite-and-riot-cover.png",
+      "delivery": "/assets/images/2026/12/rite-and-riot-cover.webp",
+      "sourceSha256": "efa169c9085ba6b2a27edc976e331c3822b938e763abf3b18b3566e292d2a133",
+      "deliverySha256": "0f889dd09563e08ef554646310b3bf3ee304401acb270f0c0613b45610c12f7f",
+      "sourceBytes": 2419109,
+      "deliveryBytes": 422452,
+      "dimensions": [
+        2172,
+        724
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/pages/rite-and-riot-crew.md",
+        "src/content/pages/rite-and-riot-resources.mdx",
+        "src/content/pages/rite-and-riot-scoundrels.md",
+        "src/content/pages/rite-and-riot.md"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/rite-and-riot-cover.w320.webp",
+          "deliverySha256": "4c2e96d76f395b1abeabfd6af1c61340c6bc197d5f4691d66a0d62519b5cbf93",
+          "deliveryBytes": 19634,
+          "dimensions": [
+            320,
+            107
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/rite-and-riot-cover.w640.webp",
+          "deliverySha256": "36b94b4c9b03068e685819e9634c7f1155bc0168bd2e2e0070ac5dc5fb9b9ad9",
+          "deliveryBytes": 67258,
+          "dimensions": [
+            640,
+            213
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/rite-and-riot-cover.w960.webp",
+          "deliverySha256": "37bc7c063fd0f1ed0048f229fb8ef46d0f95298b869bd56fed6e163a9c22c74b",
+          "deliveryBytes": 128148,
+          "dimensions": [
+            960,
+            320
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/rite-and-riot-cover.w1280.webp",
+          "deliverySha256": "74b1fc40af25699d6e3510a6ebe3c4c541b9cafbdf33f55ab826f6f673edb69b",
+          "deliveryBytes": 202526,
+          "dimensions": [
+            1280,
+            427
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/rite-and-riot-cover.w1920.webp",
+          "deliverySha256": "a17889e776ca98cf3948a9eaf571662c15def4cfebe3ca198fd9fe604dd9d794",
+          "deliveryBytes": 362122,
+          "dimensions": [
+            1920,
+            640
           ],
           "settings": {
             "encoder": "cwebp",
