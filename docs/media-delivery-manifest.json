@@ -25747,7 +25747,8 @@
       "reason": "existing format, animation, favicon compatibility, or conversion not smaller",
       "usedIn": [
         "src/content/pages/rite-and-riot-scoundrels.md",
-        "src/content/pages/the-jacks-scoundrels.md"
+        "src/content/pages/the-jacks-scoundrels.md",
+        "src/content/posts/rite-and-riot-score-01.mdx"
       ],
       "variants": [
         {
