@@ -2,9 +2,9 @@
   "version": 2,
   "pillow": "13.0.0",
   "webp": "1.6.0",
-  "sourceBytes": 866791254,
-  "deliveryBytes": 203074474,
-  "variantBytes": 225533270,
+  "sourceBytes": 869080400,
+  "deliveryBytes": 203522296,
+  "variantBytes": 226110136,
   "assets": [
     {
       "source": "/assets/files/2026/02/Mirror-Mirror---Intro-Sequence-2.pdf",
@@ -29074,6 +29074,93 @@
           "dimensions": [
             960,
             1440
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/2026/12/glass-gardens-street-level.png",
+      "delivery": "/assets/images/2026/12/glass-gardens-street-level.webp",
+      "sourceSha256": "537ab1779e61394e1399c5f2162562004e4687d683b4c8b62a1a1972abc452c8",
+      "deliverySha256": "12dfa87f5fe0862fb222410552499fa33cdbad8c26be4aa241c42cad8a760883",
+      "sourceBytes": 2289146,
+      "deliveryBytes": 447822,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "transparent": false,
+      "animated": false,
+      "settings": {
+        "encoder": "cwebp",
+        "method": 6,
+        "quality": 95,
+        "sharpYuv": true
+      },
+      "status": "converted",
+      "reason": "quality 95 sharp-YUV artwork",
+      "usedIn": [
+        "src/content/posts/rite-and-riot-score-01.mdx"
+      ],
+      "variants": [
+        {
+          "delivery": "/assets/images/2026/12/glass-gardens-street-level.w320.webp",
+          "deliverySha256": "49076d824c88f8b25630044d43da2bb454426a9f4357326bd74fd6ebcb7b13ae",
+          "deliveryBytes": 24780,
+          "dimensions": [
+            320,
+            180
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/glass-gardens-street-level.w640.webp",
+          "deliverySha256": "7ec798446695eddb130bbc22b910c2528ff8ca7299dfdd712ff8cbf3449d9ffb",
+          "deliveryBytes": 86838,
+          "dimensions": [
+            640,
+            360
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/glass-gardens-street-level.w960.webp",
+          "deliverySha256": "f78b4cfe91aab20cfccd17149b81241303ccd35783c1ac1ecb371697514264eb",
+          "deliveryBytes": 178622,
+          "dimensions": [
+            960,
+            540
+          ],
+          "settings": {
+            "encoder": "cwebp",
+            "method": 6,
+            "quality": 95,
+            "sharpYuv": true
+          }
+        },
+        {
+          "delivery": "/assets/images/2026/12/glass-gardens-street-level.w1280.webp",
+          "deliverySha256": "3c1594fdc7f2b7fc267c4541e9ecbf866cac5fb042c38234fda07f72e3a90636",
+          "deliveryBytes": 286626,
+          "dimensions": [
+            1280,
+            720
           ],
           "settings": {
             "encoder": "cwebp",
