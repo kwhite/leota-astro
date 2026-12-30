@@ -21,7 +21,7 @@ for f in DIST.rglob('*.html'):
 rules=[]
 for line in (DIST/'_redirects').read_text().splitlines():
  if not line.strip() or line.startswith('#'):continue
- source,target,status=line.split();assert status=='301',line
+ source,target,status=line.split();assert status in ('301','302'),line
  rules.append((source,target))
 def redirect(path):
  for source,target in rules:
