@@ -7,7 +7,7 @@ date: "2026-12-22T00:00:00.000Z"
 author: "kat"                         # kat | john | ghost
 tags: ["Rite and Riot", "Session Recaps"]   # "Rite and Riot" gives the Blades skin; must stay
 cover: "/assets/images/2026/12/echo-lens-cover.png"
-description: "The crew recovers a ground-breaking spectrological research prototype for a former associate."
+description: "The crew recovers a spectrological research prototype for a former associate."
 
 score:
   number: 1
@@ -25,18 +25,20 @@ score:
   detail: "Jean will pose as the painter Raffello while his crewmates sneak in as catering staff."
   engagement: desperate                   # desperate | risky | controlled | critical
   payoff:
-    coin: 8
+    coin: 14
     tithe: 0
     rep: 0
-    heat: 0                           # marked on the crew sheet, after reduction
+    heat: 5                           # marked on the crew sheet, after reduction
     #heatReduced: 0
     #heatReducedBy: ""
     # wanted: 0                       # uncomment to show the Wanted cell
-  #factions:
-  #  - faction: "The Wraiths"
-  #    change: +1                      # -3 to +3
-  #    now: 0                         # optional: status after the change
-  #    why: "Assuming you deliver the ledger, your status will change back to 0."
+  factions:                           # change: -3 to +3; now: optional, status after the change
+    - faction: "The Circle of Flame"
+      change: -1                      # drop this further once they work out it was Varnish
+      why: "Tesslyn betrayed, Raffello mugged, and their conference room bugged. They suspect Luna. They haven’t worked out Varnish’s part in it yet, but she never got those devices back."
+    - faction: "The Otherwise"
+      change: 0                       # drop this once they work out who the crew are
+      why: "Robbed in the middle of their own auction. They would very much like to know by whom."
   # entanglement: "TYPE: WHAT HAPPENED"   # leave out for "None called"
 ---
 import Gallery from '../../components/Gallery.astro';
@@ -50,25 +52,27 @@ But inside? Inside is another story. Because tonight, Rite & Riot has scheduled 
 A few of them might even remember it’s happening.
 
 ### Arrivals
-<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/2f5IZC0qm02BOmKp5rbZgU?utm_source=generator&si=9435e6b192b34469" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+*Everyone was invited to bring their own walk-up music. Some of them did.*
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/2f5IZC0qm02BOmKp5rbZgU?utm_source=generator&si=9435e6b192b34469" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 Inside the opera house, [Sparks](/rite-and-riot-crew/#crew-sparks) pulls up sharply on the stubborn trap door on the stage floor. It finally gives way, and smoke starts billowing out of the opening. Cursing, she jams her goggles on her face before she descends into the murky cloud, slamming the door closed behind her. The sounds of clanking and clanging rise into the otherwise still air.
 
 ---
-<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/7uv632EkfwYhXoqf8rhYrg?utm_source=generator&si=86bbaf06c9724ce2" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/7uv632EkfwYhXoqf8rhYrg?utm_source=generator&si=86bbaf06c9724ce2" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 [Flint](/rite-and-riot-crew/#crew-flint) lies on a rooftop, ignoring the rain, his rifle sighted on his prey. Another night, another bounty. But this one is being outrageously mangled by the competition. Biding his time, Flint watches the scene unfold until the target makes her getaway. With a quiet curse, he follows.
 
 ---
-<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4frelkLhC4ATqJH9VGJztu?utm_source=generator&si=78c1782e2bd241c4" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4frelkLhC4ATqJH9VGJztu?utm_source=generator&si=78c1782e2bd241c4" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
-With all her senses open, breathing in the scents of ozone and coal smoke, [Birdie](/rite-and-riot-crew/#crew-birdie) wanders the wet streets of Doskvol. Fully attuned to the ghost field, she hunts for spectres who haunt this part of the city. Clutching her notebook in hand, she jots down intersections and landmarks for the spectrology map she’s building back at the Clermont. Lost in her exploration, she realizes she’s about to be late to the crew meeting, and reluctantly picks up her pace on her way back to Silkshore.
+With all her senses open, breathing in the scents of ozone and coal smoke, [Birdie](/rite-and-riot-crew/#crew-birdie) wanders the wet streets of Doskvol. Fully attuned to the ghost field, she hunts for spectres who haunt this part of the city. Clutching her notebook, she jots down intersections and landmarks for the spectrology map she’s building back at the Clermont. Lost in her exploration, she realizes she’s about to be late to the crew meeting, and reluctantly picks up her pace on her way back to Silkshore.
 
 ---
 The sound of measured steps echoes off the stonework as a woman in a cloak strides confidently down a cramped, dark street. A scoundrel emerges from an alley, demanding her valuables. She simply tells him no, and continues walking, her steps firm and her back straight. He moves in closer and threatens her more aggressively. The woman steps into a pool of light and lowers her hood, and the man gasps in horror, backing away. “I’m so sorry, Madame [Luna](/rite-and-riot-crew/#crew-luna). I didn’t realize it was you. I didn’t mean no trouble. I weren’t gonna harm you.” She just looks at him, her rich red hair catching the lamplight, and responds with one word. “Good.” She pulls her hood up and starts walking again, heels striking the pavement.
 
 ---
-[Varnish](/rite-and-riot-crew/#crew-varnish) is bored. Very, very bored. Restless and looking for something to do, she clambers to the highest point in the opera house and then climbs still higher, letting herself out onto the slippery wet roof of the building. Confident nobody will see her in the wet and the dark, she lies on the roof, legs swinging over the edge, and idly tosses tipped darts into the air, catching them as they fall, pointy-end first, back down to her. She gasps suddenly, realizing she’s forgotten there’s a meeting tonight. In her distraction she almost misses a dart that’s headed straight for her face. She rolls quickly out of the way and falls right off the edge of the roof, catching herself on the lip. Fortunately there’s a window that’s just within reach and with a little momentum, she’s safely back in the lair.
+[Varnish](/rite-and-riot-crew/#crew-varnish) is bored. Very, very bored. Restless and looking for something to do, she clambers to the highest point in the opera house and then climbs still higher, letting herself out onto the slippery wet roof of the building. Confident nobody will see her in the wet and the dark, she lies on the roof, legs swinging over the edge, and idly tosses tipped darts into the air, catching them as they fall, pointy-end first, back down to her. She gasps suddenly, realizing she’s forgotten there’s a meeting tonight. In her distraction, she almost misses a dart that’s headed straight for her face. She rolls quickly out of the way and falls right off the edge of the roof, catching herself on the lip. Fortunately, there’s a window just within reach, and with a little momentum, she’s safely back in the lair.
 
 ---
 The problem with being an excellent pickpocket is that no matter how far you go, no matter how good you get at counting cards, no matter how high-rolling the tables become, it’s hard to resist the temptation to go back to your roots. As she races away from the man who caught her with a finger in his watch chain, [Ante](/rite-and-riot-crew/#crew-ante) thinks she probably should have resisted this time. She skids to a halt near the opera house, looks up, and sees Varnish sliding in through the window. Without hesitating, she scampers up the side of the building and throws herself in after her.
@@ -76,12 +80,12 @@ The problem with being an excellent pickpocket is that no matter how far you go,
 ---
 A hunched and gnarled old woman sits on a street corner in the rain, begging for alms from passersby, shaking her cup from beneath her tattered cloak. There’s something about that careworn face… 
 
-A wet and wretched urchin in an oversized coat knocks pathetically at the door to the opera before stumbling inside, seeking shelter. Bemoaning his pitiful fate, he begs for mercy, food and coin before throwing off his coat to reveal… the magnificent master of disguise, the one and only, [Jean De Luc](/rite-and-riot-crew/#crew-jean-de-luc)!
+A wet and wretched urchin in an oversized coat knocks pathetically at the door to the opera before stumbling inside, seeking shelter. Bemoaning his pitiful fate, he begs for mercy, food, and coin before throwing off his coat to reveal… the magnificent master of disguise, the one and only, [Jean De Luc](/rite-and-riot-crew/#crew-jean-de-luc)!
 
 Absolutely nobody seems surprised.
 
 ---
-<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/2ramVe5fNF887rFL8HiOPQ?utm_source=generator&si=2c24e122583545b7" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/2ramVe5fNF887rFL8HiOPQ?utm_source=generator&si=2c24e122583545b7" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 A giggle… *no wait. Two? Three, maybe?* …floats down from the loft over the stage. Always one for an entrance, [Hop-To](/rite-and-riot-crew/#crew-hop-to) lowers himself and his companion to the stage floor from the flies above on a silk rope. This is a particularly daring move, because he has no pants. His companion is in a similar state of dishabille. Someone archly reminds Hop-To that this is a _secret_ lair and he does, in fact, have _somewhere to be_ this evening. He oh-so-theatrically parts ways with his esteemed company, whose name he mistakes for that of her sister, who is probably still somewhere upstairs. He ushers her out the door with whatever clothing is at hand. 
 
@@ -118,7 +122,7 @@ Birdie offers a quiet contribution — she knows her former mentor, Lord Scurloc
 
 Knowing that they’re going to at least want the option to use the counterfeit lens, Birdie and Sparks work up some replacement paperwork they can sub in for the actual research. Birdie’s background at Doskvol University’s Department of Spectrology gives their false research the right academic weight and appearance so that it won’t fall apart until someone actually sits down to read it.
 
-Similarly, Varnish is pretty confident that they may need to neutralize some people on site at the auction. She visits her old friend Stazia, a chemist, and buys an extra vial of Alcahest oil, which neutralizes all alchemicals, to supplement her own stores. That ensures they’ll have enough to cover the whole crew in case alchemical warfare becomes the order of the day. And with Varnish… when doesn’t it?
+Similarly, Varnish is pretty confident that they may need to neutralize some people on site at the auction. She visits her old friend Riven, a chemist, and buys an extra vial of Alcahest oil, which negates all alchemicals, to supplement her own stores. That ensures they’ll have enough to cover the whole crew in case alchemical warfare becomes the order of the day. And with Varnish… when doesn’t it?
 
 ### Conversations
 At Adelaide’s luxurious townhouse, Hop-To and Jean exercise their considerable charms and exploit their hostess’s appetite for scandal and gossip over a glass of excellent brandy. She’s never been to the auction, of course. But she knows who has… She considers inviting the two to linger, but ultimately, they have a job to do. Perhaps another time.
@@ -126,15 +130,15 @@ At Adelaide’s luxurious townhouse, Hop-To and Jean exercise their considerable
 ---
 Luna sends Charlie, a Silkshore urchin, around to several of the district’s better-known brothels in search of her former client. She gets a lucky break when she hears back from Madame Tesslyn at the Red Lamp, the city’s premier institution. She and Flint make their way into the heart of The Ease, the area of Silkshore where red lanterns reflect off ink-dark waters and there are more canals than streets. 
 
-The familiar smell of perfume and pipe smoke wafts over them as Luna is greeted by Madame Tesslyn, the proprietress, with air kisses befitting an old colleague. She shows the pair back to a private parlor where she’s lured the man in question with a bottle of fine whisky. With his clothing in disarray but his comb-over and walrus mustache still firmly cemented in place, he greets Luna with surprise. It doesn’t take long for Flint and Luna to realize that his claim to run the auction was a baseless brag to impress a beautiful woman. But he *has* attended in the past, and he does know a few things, which he’s quick to share when Flint starts threatening violence…
+The familiar smell of perfume and pipe smoke wafts over them as Luna is greeted by Madame Tesslyn, the proprietress, with air kisses befitting an old colleague. She shows the pair back to a private parlor, where she’s lured the man in question with a bottle of fine whisky. With his clothing in disarray but his comb-over and walrus mustache still firmly cemented in place, he greets Luna with surprise. It doesn’t take long for Flint and Luna to realize that his claim to run the auction was a baseless brag to impress a beautiful woman. But he *has* attended in the past, and he does know a few things, which he’s quick to share when Flint starts threatening violence…
 
 ---
-The halls of the main archives of The Circle of Flame are hushed as Varnish sneaks Sparks inside. They make their way down to Varnish’s workbench where she spends her downtime restoring one-of-a-kind artifacts in their collection. With Sparks’s assistance, she creates alchemically enhanced listening devices that will send any sound from their location back to a central device here in the archives. Varnish sneaks upstairs and puts the devices in the main conference room as well as the best-appointed offices in the building. Then the two settle in to wait.
+The halls of the main archives of The Circle of Flame are hushed as Varnish sneaks Sparks inside. They make their way down to Varnish’s workbench, where she spends her downtime restoring one-of-a-kind artifacts in their collection. With Sparks’s assistance, she creates alchemically enhanced listening devices that will send any sound from their location back to a central device here in the archives. Varnish sneaks upstairs and puts the devices in the main conference room as well as the best-appointed offices in the building. Then the two settle in to wait.
 
 Their patience is rewarded when the conference room device picks up two voices. Varnish doesn’t recognize them, but she does realize they’re talking about tonight’s auction, and who from The Circle will attend…
 
 ---
-Birdie meets Jaye at Klyra’s Tavern where she picks up the Coin advance and the decoy lens. Jaye mentions that they’re pretty certain Serra will be there tonight as well, and, since Birdie has never seen him before, tells her to look for the unique signet ring on his left hand if she wants to keep tabs on him.
+Birdie meets Jaye at Klyra’s Tavern, where she picks up the Coin advance and the decoy lens. Jaye mentions that they’re pretty certain Serra will be there tonight as well, and, since Birdie has never seen him before, tells her to look for the unique signet ring on his left hand if she wants to keep tabs on him.
 
 ### Information
 Between Adelaide’s gossip and the conversations overheard at The Circle of Flame, the crew has a promising list of potential attendees: Lord Scurlock, Mylera Klev of the Red Sashes, Madame Tesslyn, and the celebrated painter Raffello — much to Jean’s horror, as he considers the man to be the worst hack in the city. Serra himself is also likely to attend.
@@ -151,7 +155,7 @@ Rite & Riot is going to need a real invitation. Or two.
   size={"159 KB"}
 />
 
-Luna heads back to the Red Lamp where Tesslyn is friendly, but surprised to see her again so soon. As they wander through the salon, Luna implies that little birds told her that Tesslyn is attending tonight. Wary, Tesslyn doesn’t deny it, but warns Luna that her birds are hanging about in dangerous rafters. Luna manages to convince Tesslyn to bring her to the event as her “plus one” for the evening, though Tesslyn reminds her that she won’t be given a bidder number as a guest. The women agree to meet up around 8:15 pm at the Red Lamp to travel to the event together.
+Luna heads back to the Red Lamp, where Tesslyn is friendly, but surprised to see her again so soon. As they wander through the salon, Luna implies that little birds told her that Tesslyn is attending tonight. Wary, Tesslyn doesn’t deny it, but warns Luna that her birds are hanging about in dangerous rafters. Luna manages to convince Tesslyn to bring her to the event as her “plus one” for the evening, though Tesslyn reminds her that she won’t be given a bidder number as a guest. The women agree to meet up around 8:15 pm at the Red Lamp to travel to the event together.
 
 ---
 Jean gleefully announces he’s getting Raffello’s invitation one way or another. Flint, Varnish, and Ante stake out the painter’s townhouse and see him leave around 8:30 pm, dressed in a flowing cloak and ornate half mask. 
@@ -176,14 +180,14 @@ Meanwhile, “Raffello” and Ante, dressed to the nines, make their way to the 
 
 Glass Gardens is a spectacular estate in Brightstone near the river, named for its unique glass-enclosed central courtyard. Despite Doskvol’s unending darkness, the courtyard features electroplasmically engineered trees that emit enough light to sustain the rare, lush plants growing beneath their canopy.
 
-That faint bluish glow is visible through the glass skylight as attendees quietly approach the front door, careful not to form a crowd that would draw notice.
+The trees’ faint bluish glow is visible through the glass skylight as attendees quietly approach the front door, careful not to form a crowd that would draw notice.
 
 Madame Tesslyn presents her invitation at the door and receives her bidding card (Bidder 27). She and Luna sail inside, leaving their wraps at the door and entering the reception room.
 
 Not long after, Jean and Ante saunter up to the door. Jean presents his invitation with a flourish, professing himself to be Raffello, the mediocre artist and generally unpleasant fellow. The doorman checks the seal on the invitation with a small blue light, looks at Jean, looks at the invitation… and waves them in, giving Jean his bidding card (Bidder 33). The pair find the nearest glasses of champagne and disappear into the crowd.
 
 ---
-At the servants’ entrance, the rest of the crew sneaks in, claiming they’re late, and a harried server waves them past. They grab a rolling serving cart, stashing the decoy lens in an empty cake box that they carefully place on top. They quickly duck into the laundry where they find uniforms in one of the dirty bins. The clothes are soiled and smell distinctly of onions, but will probably pass if nobody looks very closely. 
+At the servants’ entrance, the rest of the crew sneaks in, claiming they’re late, and a harried server waves them past. They grab a rolling serving cart, stashing the decoy lens in an empty cake box that they carefully place on top. They quickly duck into the laundry, where they find uniforms in one of the dirty bins. The clothes are soiled and smell distinctly of onions, but will probably pass if nobody looks very closely. 
 
 Unfortunately for them, Mrs. H, the Otherwise Head of Staff, *does* look very closely. She’s immediately suspicious of these “caterers” and asks them to follow her. They have a hunch she’s not taking them to their stations, so before she can contact security, Varnish sticks her with another knock-out dart. They collect her as she falls, truss her up, and stash her in the nearest broom closet before nonchalantly taking their cart and moving towards the stairs. Hop-To grabs a tray of canapés from a server headed out to the reception room, smoothly explaining that Mrs. H asked him to take it instead. Confused but grateful, the server turns around and goes back for another tray, while Hop-To glides into the reception room. No artifacts are on display in this area, and the doors to the music room are closed. 
 
@@ -216,14 +220,14 @@ Through casual conversation, she learns a few things about The Otherwise itself.
   ]]}
 />
 
-“Raffello” is doing an admirable job making a pompous ass of himself to all the right people. After a few rounds of maligning the artist’s reputation and planting whispers of the brilliant painter Jean De Luc, of whom Raffello is desperately jealous, Jean and Ante make their way to the second floor where the evening’s auction lots are on display. 
+“Raffello” is doing an admirable job making a pompous ass of himself to all the right people. After a few rounds of maligning the artist’s reputation and planting whispers of the brilliant painter Jean De Luc, of whom Raffello is desperately jealous, Jean and Ante make their way to the second floor, where the evening’s auction lots are on display. 
 
 ## The Second Floor
 ![The Echo Lens](/assets/images/2026/12/echo-lens.png)
 
-Birdie and Sparks arrive with their cart in the servants’ hallway at the back of the house. Unsure where to go, they notice a door that’s slightly ajar to their left. Through it, they see a woman in a dove-gray suit examining the lens they’re looking for! The accompanying research and provenance documentation sits on the table beside her. The papers are here… not in the offices. Sparks quickly sneaks upstairs to stop Flint and Varnish before they get into too much unnecessary trouble.
+Birdie and Sparks arrive with their cart in the servants’ hallway at the back of the house. Unsure where to go, they notice a door that’s slightly ajar to their left. Through it, they see a woman in a dove-gray suit giving the very lens they’re looking for one last inspection before it goes on display! The accompanying research and provenance documentation sits on the table beside her. The papers are here… not in the offices. Sparks quickly sneaks upstairs to stop Flint and Varnish before they get into too much unnecessary trouble.
 
-Wandering the displays, Ante and Jean easily find the Echo Lens: listed as a cutting-edge prototype device, it uses electroplasmic light and a specialized alchemical lens to display a projected, publicly visible replay of historical events in the ghost field wherever the lens is pointed. One does not have to be attuned to the field to witness what the lens shows. The floor is quite active, and they see other artifacts being escorted back and forth under guard to a closed door at the other end of the house. When they ask a guest, they’re told that it’s possible to have a private viewing and demonstration, if applicable, of any item with The Otherwise’s authenticator, known as Dove. 
+By the time Ante and Jean make it upstairs, the Echo Lens is out on the floor with the other lots. Listed as a cutting-edge prototype device, it uses electroplasmic light and a specialized alchemical lens to display a projected, publicly visible replay of historical events in the ghost field wherever the lens is pointed. One does not have to be attuned to the field to witness what the lens shows. The floor is quite active, and they see other artifacts being escorted back and forth under guard to a closed door at the other end of the house. When they ask a guest, they’re told that it’s possible to have a private viewing and demonstration, if applicable, of any item with The Otherwise’s authenticator, known as Dove. 
 
 They approach the door guard at the room labeled “By Appointment Only” and request an appointment to view the lens. He consults his list, notes Jean’s bidder number, and tells them he can accommodate them in ten minutes.
 
@@ -242,30 +246,57 @@ Birdie and Sparks quickly go to the lens and examine the casing. Sparks pulls ou
 
 Jean ends his dance routine with a perfect center split while his crewmates take all the gear out the side door. Varnish pulls out her Drift Oil and applies it to the cart, causing it to float and letting them get the cart down the back stairs quickly and silently. She grabs Flint, and the two of them go into the gallery area to start a commotion on the second floor to ensure a clean getaway for the rest of the crew.
 
-### At the Door
-* Jean and Ante stroll out of the viewing room, nodding to the guard as they close the door behind them
-* They chat briefly, Jean asks him if he’s ever heard of the visionary painter Jean De Luc
-* The guard asks about their caterer; they bluff that they sent him away. 
-* The guard turns to check on Dove, so Ante hits him with another dose of powder and he starts hallucinating (or was he paralyzed) before he can open the door; but he knows what they did
-* A murmur rises up the staircase; seems the distractions have started elsewhere in the building
-* Jean and Ante hear heavy, hurried footfalls and see a big guy stalk down the stairs from the third floor and continue past them
-* They see a slim figure with a streak of white hair, a mask and an oxblood boutonnière starting down from the third floor shortly after that, muttering to themselves
-* Ante and Jean swing into the staircase ahead of the second figure, strolling nonchalantly to the first floor
+## Flying Casual
+Jean and Ante casually stroll out of the viewing room, nodding to the guard as they close the door behind them. They chat briefly, and Jean asks the man if he’s ever heard of the visionary painter Jean De Luc. The guard admits he hasn’t. Art isn’t really his thing. When Jean chastises him for not fully appreciating the merchandise, the guard gets short with him, telling Jean that The Otherwise didn’t hire him for his artistic appreciation. Then something clicks, and he asks what happened to their caterer. Jean and Ante try to bluff that they sent him away because he reeked of onions and it was off-putting, but the guard isn’t buying it. He turns to open the door to check on Dove, so Ante hits him with a dose of the Trance Powder. He stumbles and tries to fight it off, but steps away from the door. He can’t get his faculties together to call for help, but he knows exactly what they’ve done. 
 
-### The Distractions
-* Luna manages to duck out from under Tesslyn’s eye and distributes migraine powder on the first floor — several people start to fall ill with headaches, she fakes a fit and rips open her bodice, causing a scene; Bragg starts working his way through the reception rooms toward her
-* Varnish and Flint on the second floor — I forget what they were doing
+The pair start walking with measured steps down the long hallway towards the stairs, where they can hear a murmur of voices rising up the staircase. It sounds like the rest of the crew has started their distractions elsewhere…
 
-### The Exit
-* Jean, disguised as a beautiful woman, tells Bragg that his team are all high on the second floor; fooled, he sends another guard in Luna’s direction, spins around, and goes back up the stairs
-* Jean and Ante continue on out the door
-* The guard reaches Luna, tries to preserve her modesty, fails, and eventually gets her to the courtyard, where she insists he sit with her until she feels better; he reluctantly complies
-* Once she’s sure her team is out, she tells him she feels better enough to be escorted to the door, though she’s done with the event; he sees her out 
-* The catering crew takes their cake box and heads out the housekeeping entrance; Mrs. H has not been found
-* Everyone gets in the boat and takes the canal route back to Silkshore, and Sparks starts reading the research materials on the way
+They hear heavy, hurried footfalls coming down the staircase from the third floor as they near the landing, and see a wall of a man in uniform briskly descending to the reception rooms. They step into the stairwell and start down after him, hearing yet another set of lighter footfalls behind them. Looking over their shoulders, they see a slim figure with a streak of white in their dark hair, an ornate mask, and an oxblood boutonnière, muttering as they too start down from the third floor. Striving to look like just another pair of guests, they turn back to the stairs and keep walking nonchalantly towards the first floor.
+
+## Misdirection
+On the first floor, Luna checks the time and starts her distraction. Moving among the crowd, she lavishly compliments both men and women on their attire, reaching out to touch the fabric appreciatively. As she does so, she deposits a dose of Skullfire, the fumes of which cause debilitating migraines, on their clothing. When guests start to stagger on their feet a short while later, she too stages an illness, falling languidly to the floor and pulling open her bodice, fanning herself as she cries out for help. She sees a giant of a man emerge from the stairwell, with broad shoulders, military bearing, and a jaw that could cut glass. This must be Bragg, the head of Otherwise security. He starts firmly but politely moving patrons out of his way as he makes progress towards Luna. 
+
+Upstairs, while Jean and Ante are engaged with the guard, Flint and Varnish… distract people. [ASKING SCOTT]
+
+## The Grand Exit
+Jean, now disguised as a beautiful woman, intercepts Bragg before he can reach Luna, who is still gasping on the floor with her bodice loosened to a dangerous level. The lovely lady informs him in a scandalized voice that his whole security team is high on the second floor, that such a thing does not make her feel confident about spending her sizeable fortune in this depraved and disorganized environment, and that she and her daughter are leaving *right now*. Bragg takes the bait and barks orders at one of his men, who has a similarly ex-military look. The guard sets off in Luna’s direction while Bragg spins around and goes back up the stairs, prepared to crack heads. 
+
+Fortunately, at least for now, none of those heads belong to the crew. With that, Jean and Ante glide out the front door.
+
+---
+
+The guard reaches Luna, who is writhing on the ground, vigorously fanning herself. Nonplussed, he grabs a towel from a passing server and attempts to preserve her modesty by draping it across her décolletage as he tries to help her to her feet. Both efforts fail: she wrenches off the towel while the guard tries to find a safe place for his hands. He eventually manages to get her upright and walks her to the enclosed courtyard for some air. She insists he sit with her until she’s quite recovered, and he awkwardly and stiffly complies, looking around with a slightly panicked expression as he tries to remove Luna’s hands from his person without being rude. But she does an excellent job keeping him distracted.
+
+---
+
+Back in the servants’ quarters, the staff is in total disarray, because Mrs. H is missing and nobody has found her yet. Our “catering crew” takes their cake box and heads out the back entrance.
+
+---
+
+Once Luna is certain that her group has made it off the grounds safely, she straightens up and tells the guard that she’s feeling recovered enough to be escorted out, though she’s done with the event. She asks her escort to please give her excuses to Madame Tesslyn, whom Luna last saw glaring daggers at her during her “fit.” (Luna is pretty sure that bridge is thoroughly burned.) The guard escorts her down the front steps, and she gathers her wrap around her and makes her way down the block.
+
+---
+
+Rite & Riot regroups at the canalside, where they parked their boat with the help of their friends, The Gondoliers. They get in and take the canal route back to Silkshore, everyone recovering while Sparks cracks open the research and starts reading.
 
 ## The Aftermath
 ![The Research Papers](/assets/images/2026/12/research-packet.png)
+
+### The Research Papers
+By the time the boat reaches Silkshore, Sparks has gone very quiet over the research papers. This is rarely a good sign.
+
+The Echo Lens works. That was never the problem. The problem is Trial 47, when something on the other side looked back.
+
+The connection, it turns out, goes both ways. Leave the lens running too long and it starts to tear the barrier between the material plane and the ghost field, letting whatever is over there see into our world and, potentially, come on through. Minutes after Jaye shut the apparatus down, water came pouring through the laboratory wall. No pipes had burst.
+
+Birdie doesn’t like that at all. Demons, she tells the group, are elemental in nature, and they use their element to travel and to interact with the material world. She’s pretty sure that water didn’t come from a leaky pipe.
+
+Lord Serra wanted it stopped. Jaye ran six more trials. On Jaye’s letter asking for the rest of the funding, Serra has scrawled his reply: “There should never have been a forty-eighth trial!”
+
+Which makes the last few pages a surprise. After he pulled the money, Serra hired a firm of consulting spectrologists to study the prototype, and they came up with a way to make it safer. He sent all of it to auction along with the lens: the incident report, the warnings, and the revised diagrams.
+
+This is not quite the villain Jaye described.
+
 <FileDownload
   file={"/assets/files/2026/12/linsar-research-notes.pdf"}
   title={"Jaye Linsar - Research Notes"}
@@ -277,28 +308,24 @@ Jean ends his dance routine with a perfect center split while his crewmates take
   title={"Aldon Serra - Research Archive"}
   size={"3.6 MB"}
 />
-### The Research Papers
-The papers uncover a few revelations:
-* The lens causes a tear in the barrier between the material plane and the ghost field if used for too long, enabling things on the other side to see into our world and potentially enter it
-* This is only an issue if the lens is used for a long period of time
-* After a documented trial where this happened, Lord Serra pulled his funding
-* Jaye was determined to keep going despite the risks
-* Serra hired a separate third party to study the prototype, and they identified a way to mitigate the problems and make the lens safer to use
-* He sent the revised diagrams and documented issues with prolonged use along with the lens when he sent it to auction
 
 ### Adelaide Phroaig
-* Unsure why Serra would auction this off if he knew it was dangerous, Hop-To, Sparks, Varnish, and Birdie went to visit Adelaide the next morning
-* She tells them that Serra has financial troubles due to his ailing father and his reputed gambling habits; he’s not a bad fellow, but he’s in a difficult position and it’s a well-known secret that he’ll probably lose the family estate and his father’s home if he can’t cover his debts soon
-* He doesn’t go out in society much, but the Serras have long invested in supporting scientific research; the fact that he pulled it means he must have really been concerned
-* Ultimately, he couldn’t afford to fix it, so he apparently decided to sell the prototype and the details off to the highest bidder 
+So if Serra knew the lens was dangerous, why sell it? The next morning, Hop-To, Sparks, Varnish, and Birdie pay a call on the one person in Brightstone guaranteed to know.
+
+Serra isn’t a bad fellow, Adelaide tells them, just a fellow in a bad position. Between his ailing father and his reputed gambling habits, it’s a well-known secret that he’ll probably lose the family estate, and his father’s home with it, if he can’t cover his debts soon. He doesn’t go out in society much, but the Serras have supported scientific research for a very long time. For him to pull his funding, he must have been truly concerned.
+
+He couldn’t afford to fix the lens, and he couldn’t afford to keep it. So he put it up for sale, warnings and all, to the highest bidder.
 
 ### Imperial Connections
-* The group isn’t sure they want to give this back to Jaye since it’s clear Jaye will continue their research with no regard for the potential problems
-* Luna has connections in the Imperial court and thinks that they can sell the prototype to the Emperor and she is _confident_ he’d only _ever_ use it for good
-* The group eventually agrees and Luna arranges the sale for 10 Coin
-* Sparks makes copies of the schematics before she passes the originals along with the apparatus
-* They tell the emperor about Jaye, and Luna feels that they will “encourage” Jaye to come to court, taking care of that problem
-* If they don’t… well, Jaye can be dealt with another day.
+Which leaves the crew with a cake box full of trouble. Nobody is sure they should give the lens back to Jaye, who will clearly carry on with their research no matter what comes through the wall.
+
+Luna has a suggestion. She still has connections in the Imperial court, and she thinks the Emperor might like to buy it. She is _confident_ he’d only _ever_ use it for good.
+
+It takes some discussion, but the group eventually agrees, and Luna arranges the sale for ten Coin. Sparks hands over the original schematics along with the lens, but not before making copies. Of course she makes copies.
+
+They tell the Emperor about Jaye, too. Luna feels the court will “encourage” Jaye to come and work there, which would take care of that problem nicely.
+
+And if it doesn’t… well, Jaye can be dealt with another day.
 
 *(We skipped what happens with Jaye when they don’t deliver. Jaye did have some kind of financial backer to be able to offer them 8 Coin to begin with. So who knows what that person might think about all this…)*
 
