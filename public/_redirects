@@ -136,3 +136,8 @@
 /doskvol-scoundrels/ /the-jacks-scoundrels/ 301
 /tag/blades-in-the-dark /tag/the-jacks/ 301
 /tag/blades-in-the-dark/* /tag/the-jacks/:splat 301
+
+# Rite & Riot is a one-shot, so its tag page goes to the overview. The feed is unaffected.
+# 302, not 301: browsers cache a 301, which would linger if the tag page is ever wanted back.
+/tag/rite-and-riot /rite-and-riot/ 302
+/tag/rite-and-riot/ /rite-and-riot/ 302
