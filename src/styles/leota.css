@@ -199,12 +199,19 @@ html .leota .site-footer { background: var(--color-darkmode); padding-block: 48p
     .leota-recent-grid { gap: 24px; }
 }
 @media (max-width: 767px) {
-    .publication-header { min-height: 240px; padding-top: calc(19vmin + 64px); }
+    /* Compact, so a wide campaign poster keeps about half its width; the top padding clears the 64px menu bar. */
+    .publication-header { min-height: 240px; padding-top: 72px; padding-bottom: 32px; }
+    .publication-title img { max-height: 96px; }
     .publication-description { font-size: 2.2rem; margin-top: 12px; }
     .article-hero { min-height: 40vmin; }
     .leota-recent-grid { grid-template-columns: 1fr; }
     .leota .site-footer-content { flex-direction: column; text-align: center; }
     .leota .site-footer .publication-links { justify-content: center; }
+}
+/* Campaign heroes on phones: about 16:9 upright, and never wider than 3:1 sideways, so a 3:1 poster
+   keeps its full height. The max-height query catches sideways phones wider than 767px. Longer text still adds height. */
+@media (max-width: 767px), (max-height: 500px) {
+    .article-hero-tall { min-height: max(56.25vmin, 33.34vw); }
 }
 @media (max-width: 650px) {
     .leota-content { font-size: 1.8rem; }

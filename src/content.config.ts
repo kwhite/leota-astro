@@ -6,12 +6,16 @@ import { CAMPAIGN_NAVIGATION, type CampaignId } from './config';
 // Every campaign in CAMPAIGN_NAVIGATION, so adding one there is enough.
 const campaignIds = Object.keys(CAMPAIGN_NAVIGATION) as [CampaignId, ...CampaignId[]];
 
+// The part of a cover to keep in view when the hero crops it: horizontal, then vertical.
+const focus = z.string().regex(/^(left|center|right|\d{1,3}%)( (top|center|bottom|\d{1,3}%))?$/, 'Use a horizontal then a vertical position, such as "40% 30%" or "left center".').optional();
+
 const posts = defineCollection({
   loader: glob({ pattern: '**/[^_]*.{md,mdx}', base: './src/content/posts' }),
   schema: z.object({
     title: z.string(),
     description: z.string().optional(),
     cover: z.string().optional().nullable(),
+    focus,
     date: z.union([z.date(), z.string()]),
     tags: z.preprocess(
       (val) => {
@@ -116,6 +120,7 @@ const pages = defineCollection({
   loader: glob({ pattern: '**/[^_]*.{md,mdx}', base: './src/content/pages' }),
   schema: z.object({
     title: z.string(), cover: z.string().nullable().optional(),
+    focus,
     // Link-preview (Open Graph) image, when it should differ from the cover or there is none.
     image: z.string().nullable().optional(),
     description: z.string().optional(), sourceId: z.string().optional(),

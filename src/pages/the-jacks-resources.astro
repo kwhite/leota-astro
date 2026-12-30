@@ -6,7 +6,7 @@ const page = await getEntry('pages', 'the-jacks-resources');
 if (!page) throw new Error('Missing page content: the-jacks-resources');
 const { Content } = await render(page);
 ---
-<PageLayout title={page.data.title} cover={page.data.cover} image={page.data.image} description={page.data.description} campaign={page.data.campaign} subclass="campaign-page">
+<PageLayout title={page.data.title} cover={page.data.cover} focus={page.data.focus} image={page.data.image} description={page.data.description} campaign={page.data.campaign} subclass="campaign-page">
     {page.data.campaignSection && <CampaignNav current={page.data.campaignSection} campaign={page.data.campaign} />}
     <Content />
 </PageLayout>

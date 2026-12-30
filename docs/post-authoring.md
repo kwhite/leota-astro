@@ -55,6 +55,10 @@ We need to decide if we are staying tonight.
 
 Without the inner blank lines, MDX treats the body as a single line of text and Markdown paragraphs or lists will not form.
 
+## Cover focal point
+
+The optional `focus` frontmatter chooses which part of the cover stays in view when it is cropped; see [page-authoring.md](page-authoring.md#cover-focal-point).
+
 ## Alternate blockquotes
 
 Ordinary quotations stay as Markdown `>` blockquotes. Use HTML for the alternate centered serif presentation, in either Markdown or MDX:

@@ -14,14 +14,16 @@ interface Props {
     noindex?: boolean;
     /** Link-preview (Open Graph) image when there is no hero cover, or it should differ. */
     image?: string | null;
+    /** The part of the hero cover to keep in view when it is cropped. */
+    focus?: string;
 }
-const { title, cover, description, subclass, campaign, noindex, image } = Astro.props;
+const { title, cover, description, subclass, campaign, noindex, image, focus } = Astro.props;
 ---
 <Layout title={title} description={description} image={image ?? cover} current="page" campaign={campaign} noindex={noindex} preloadImage={cover}>
     <header class="site-header outer"><div class="inner"><SiteNav current="page" /></div></header>
     <main id="site-main">
         <article class={`leota-article ${subclass || ''}`}>
-            <ArticleHero title={title} cover={cover} description={description} />
+            <ArticleHero title={title} cover={cover} description={description} focus={focus} tallOnPhones={subclass === 'campaign-page'} />
             <section class="leota-content leota-canvas"><slot /></section>
         </article>
     </main>
