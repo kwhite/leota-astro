@@ -51,7 +51,7 @@ cover: /assets/images/2026/12/example-wide.png
 focus: 40% 30%
 ```
 
-It applies at every screen size. Phones mostly crop the sides of wide posters, so the first value matters there; desktop mostly crops the top and bottom of 16:9 art, so the second matters there. On phones, `campaign-page` headers are at least 16:9 and grow with longer text; a 3:1 poster shows about 59% of its width.
+It applies at every screen size. Phones mostly crop the sides of wide posters, so the first value matters there; desktop mostly crops the top and bottom of 16:9 art, so the second matters there. On phones, `campaign-page` headers are at least 16:9 upright and 3:1 sideways, and grow with longer text; a 3:1 poster shows about 59% of its width upright and all of it sideways.
 
 ## Available components
 

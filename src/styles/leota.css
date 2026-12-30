@@ -204,11 +204,14 @@ html .leota .site-footer { background: var(--color-darkmode); padding-block: 48p
     .publication-title img { max-height: 96px; }
     .publication-description { font-size: 2.2rem; margin-top: 12px; }
     .article-hero { min-height: 40vmin; }
-    /* About 16:9 on an upright phone; vmin keeps it from filling the screen in landscape. Longer text still adds height. */
-    .article-hero-tall { min-height: 56.25vmin; }
     .leota-recent-grid { grid-template-columns: 1fr; }
     .leota .site-footer-content { flex-direction: column; text-align: center; }
     .leota .site-footer .publication-links { justify-content: center; }
+}
+/* Campaign heroes on phones: about 16:9 upright, and never wider than 3:1 sideways, so a 3:1 poster
+   keeps its full height. The max-height query catches sideways phones wider than 767px. Longer text still adds height. */
+@media (max-width: 767px), (max-height: 500px) {
+    .article-hero-tall { min-height: max(56.25vmin, 33.34vw); }
 }
 @media (max-width: 650px) {
     .leota-content { font-size: 1.8rem; }
